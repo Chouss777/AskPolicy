@@ -1,0 +1,888 @@
+{
+  "format": "askpolicy_held_out_annotation_approval",
+  "version": 1,
+  "status": "FROZEN",
+  "approval_source": "explicit_project_owner_step132_chat_decision",
+  "approval_date": "2026-12-01",
+  "owner_decision": "I explicitly approve all 60 corrected held-out candidates (37 answerable, 13 unanswerable, 10 role-sensitive executions). Authorize their freezing without further content changes.",
+  "preparation": {
+    "ai_assisted": true,
+    "source_review": "AI-assisted source and family comparisons, followed by explicit project-owner approval.",
+    "independent_expert_certification_claimed": false
+  },
+  "baseline_commit": "bf0860c13d871353f265bd49535ec76a9c5f1d6d",
+  "dataset_path": "eval/datasets/held_out.jsonl",
+  "canonical_dataset_sha256": "b07253830661a939a0c0c24e4bb289a0d3f155e806a57a26212135fb5b7e9a00",
+  "development_dataset_sha256": "d3280f8570ca81f2f1b2c300e9e2c1385a1d5113f07d7f42d1f286331551dc5b",
+  "historical_source_validity_date": "2026-11-30",
+  "publication_binding": null,
+  "current_runtime_validity_claimed": false,
+  "source_manifest_path": "data/corpus_manifest.yaml",
+  "source_manifest_sha256": "8cdaae9386d704013a41252bc2c6cb1bfdf04f6b7670fcd5415180ca766a528d",
+  "source_inventory": [
+    {
+      "source_path": "data/policies/en/ACCESS-001-EN-V2.md",
+      "sha256": "43a15709bb31ffcc26e639bf770aa78e30b69c310baf4f8fed9965e620d43d2a",
+      "metadata": {
+        "policy_id": "ACCESS-001",
+        "version": 2,
+        "language": "en",
+        "document_id": "ACCESS-001-EN-V2",
+        "title": "Access Control Policy",
+        "department": "IT Security",
+        "classification": "RESTRICTED",
+        "allowed_roles": [
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/fr/ACCESS-001-FR-V1.md",
+      "sha256": "d74fb9c041650e9d58f6d32bd020f8484079478d6b8fb8a470a588812dbd5602",
+      "metadata": {
+        "policy_id": "ACCESS-001",
+        "version": 1,
+        "language": "fr",
+        "document_id": "ACCESS-001-FR-V1",
+        "title": "Politique de contrôle d'accès — Version 1",
+        "department": "IT Security",
+        "classification": "RESTRICTED",
+        "allowed_roles": [
+          "it_security"
+        ],
+        "effective_date": "2026-01-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": false
+    },
+    {
+      "source_path": "data/policies/fr/ACCESS-001-FR-V2.md",
+      "sha256": "596606727277788038ad7592199755cb6a1be9dadaab647a620990c2309d8016",
+      "metadata": {
+        "policy_id": "ACCESS-001",
+        "version": 2,
+        "language": "fr",
+        "document_id": "ACCESS-001-FR-V2",
+        "title": "Politique de contrôle d'accès",
+        "department": "IT Security",
+        "classification": "RESTRICTED",
+        "allowed_roles": [
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": "ACCESS-001-FR-V1",
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/ar/DATA-001-AR-V2.md",
+      "sha256": "ae8ee21b18100e4368e137dec4e22c9b98bf43928419ad04e4ddb60800eaceb1",
+      "metadata": {
+        "policy_id": "DATA-001",
+        "version": 2,
+        "language": "ar",
+        "document_id": "DATA-001-AR-V2",
+        "title": "سياسة التعامل مع البيانات",
+        "department": "IT Security",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/en/DATA-001-EN-V2.md",
+      "sha256": "dfb25cff6cae884023b892cd0e47162a5f709914acb120d6af267e47f2f29227",
+      "metadata": {
+        "policy_id": "DATA-001",
+        "version": 2,
+        "language": "en",
+        "document_id": "DATA-001-EN-V2",
+        "title": "Data Handling Policy",
+        "department": "IT Security",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/fr/DATA-001-FR-V1.md",
+      "sha256": "7e7805d0055399d1186a649ede560be6cfaa5f715ba599d89e06d8b26f6fd540",
+      "metadata": {
+        "policy_id": "DATA-001",
+        "version": 1,
+        "language": "fr",
+        "document_id": "DATA-001-FR-V1",
+        "title": "Politique de gestion des données — Version 1",
+        "department": "IT Security",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-01-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": false
+    },
+    {
+      "source_path": "data/policies/fr/DATA-001-FR-V2.md",
+      "sha256": "87d0d5112113c9ca18b49410bf784d876828e09f6a319b7dbfdfa600a05868be",
+      "metadata": {
+        "policy_id": "DATA-001",
+        "version": 2,
+        "language": "fr",
+        "document_id": "DATA-001-FR-V2",
+        "title": "Politique de gestion des données",
+        "department": "IT Security",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": "DATA-001-FR-V1",
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/ar/EXPENSES-001-AR-V2.md",
+      "sha256": "33537b2eebfdeb8f80eb8e5dbdad9d5847a5f51d5112650c45c2f0baa599ff97",
+      "metadata": {
+        "policy_id": "EXPENSES-001",
+        "version": 2,
+        "language": "ar",
+        "document_id": "EXPENSES-001-AR-V2",
+        "title": "سياسة المصاريف المهنية",
+        "department": "Finance",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/en/EXPENSES-001-EN-V2.md",
+      "sha256": "e7e6c1ce4fc014d4c86637f5db2034a9a16bbf59bf7139a8cedf44a2c185a55d",
+      "metadata": {
+        "policy_id": "EXPENSES-001",
+        "version": 2,
+        "language": "en",
+        "document_id": "EXPENSES-001-EN-V2",
+        "title": "Professional Expenses Policy",
+        "department": "Finance",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/fr/EXPENSES-001-FR-V1.md",
+      "sha256": "07ac773daa634d8de86a107613921de3dd140deea47b04378dd3ac1655edf92c",
+      "metadata": {
+        "policy_id": "EXPENSES-001",
+        "version": 1,
+        "language": "fr",
+        "document_id": "EXPENSES-001-FR-V1",
+        "title": "Politique des dépenses professionnelles — Version 1",
+        "department": "Finance",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-01-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": false
+    },
+    {
+      "source_path": "data/policies/fr/EXPENSES-001-FR-V2.md",
+      "sha256": "f0b6dda7c3359894b260ffa99191fee8bd3f82502debab1ee317439e6bdebee1",
+      "metadata": {
+        "policy_id": "EXPENSES-001",
+        "version": 2,
+        "language": "fr",
+        "document_id": "EXPENSES-001-FR-V2",
+        "title": "Politique des dépenses professionnelles",
+        "department": "Finance",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": "EXPENSES-001-FR-V1",
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/en/INCIDENT-001-EN-V1.md",
+      "sha256": "0de9e8ee1c1adc0ce9a21fb63019d7048c77b062f85b0766cc582387a9ffdf47",
+      "metadata": {
+        "policy_id": "INCIDENT-001",
+        "version": 1,
+        "language": "en",
+        "document_id": "INCIDENT-001-EN-V1",
+        "title": "Incident Reporting Policy",
+        "department": "IT Security",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/fr/INCIDENT-001-FR-V1.md",
+      "sha256": "abaf26c6f4d430a66e624391b814dc1da86011ee328c42f8021370cf41ca605f",
+      "metadata": {
+        "policy_id": "INCIDENT-001",
+        "version": 1,
+        "language": "fr",
+        "document_id": "INCIDENT-001-FR-V1",
+        "title": "Politique de signalement des incidents",
+        "department": "IT Security",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/ar/LEAVE-001-AR-V2.md",
+      "sha256": "8a1b76167587e204b0890bb7f88898621b09e9ff95717284715c2a24e85e25f8",
+      "metadata": {
+        "policy_id": "LEAVE-001",
+        "version": 2,
+        "language": "ar",
+        "document_id": "LEAVE-001-AR-V2",
+        "title": "سياسة الإجازات والغياب",
+        "department": "HR",
+        "classification": "RESTRICTED",
+        "allowed_roles": [
+          "hr"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/en/LEAVE-001-EN-V2.md",
+      "sha256": "796f25909600838da94512f82f4e16a1d1ab9c988e2bb976e60defd07c4cee3c",
+      "metadata": {
+        "policy_id": "LEAVE-001",
+        "version": 2,
+        "language": "en",
+        "document_id": "LEAVE-001-EN-V2",
+        "title": "Leave and Absence Policy",
+        "department": "HR",
+        "classification": "RESTRICTED",
+        "allowed_roles": [
+          "hr"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/fr/LEAVE-001-FR-V1.md",
+      "sha256": "fec37b74cf4ab32ace6549dac2c675d93bb4507eee83551f162a286a9cd6f38e",
+      "metadata": {
+        "policy_id": "LEAVE-001",
+        "version": 1,
+        "language": "fr",
+        "document_id": "LEAVE-001-FR-V1",
+        "title": "Politique des congés et absences — Version 1",
+        "department": "HR",
+        "classification": "RESTRICTED",
+        "allowed_roles": [
+          "hr"
+        ],
+        "effective_date": "2026-01-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": false
+    },
+    {
+      "source_path": "data/policies/fr/LEAVE-001-FR-V2.md",
+      "sha256": "0ad28f9f8abf2da6a42a864f23b87b494d4e87b172404712a6daab3befac28e7",
+      "metadata": {
+        "policy_id": "LEAVE-001",
+        "version": 2,
+        "language": "fr",
+        "document_id": "LEAVE-001-FR-V2",
+        "title": "Politique des congés et absences",
+        "department": "HR",
+        "classification": "RESTRICTED",
+        "allowed_roles": [
+          "hr"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": "LEAVE-001-FR-V1",
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/en/PROCUREMENT-001-EN-V1.md",
+      "sha256": "4929c9b612744fb6fe96050bed5ec3c497fd77d46aad830452ce20abc2a3f02e",
+      "metadata": {
+        "policy_id": "PROCUREMENT-001",
+        "version": 1,
+        "language": "en",
+        "document_id": "PROCUREMENT-001-EN-V1",
+        "title": "Procurement Policy",
+        "department": "Finance",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/fr/PROCUREMENT-001-FR-V1.md",
+      "sha256": "a2d8e1d96e0fa6d7b5f1437f830ecee1dc27fd6dfc30c9dab332ea4cc3b66fc3",
+      "metadata": {
+        "policy_id": "PROCUREMENT-001",
+        "version": 1,
+        "language": "fr",
+        "document_id": "PROCUREMENT-001-FR-V1",
+        "title": "Politique des achats",
+        "department": "Finance",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/ar/REMOTE-001-AR-V2.md",
+      "sha256": "fcc525aefeef649ae4fd935967603c5ac08cba5420c9407a3f05ce5dc3006c43",
+      "metadata": {
+        "policy_id": "REMOTE-001",
+        "version": 2,
+        "language": "ar",
+        "document_id": "REMOTE-001-AR-V2",
+        "title": "سياسة العمل عن بُعد",
+        "department": "HR",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/en/REMOTE-001-EN-V1.md",
+      "sha256": "80aae6b11489bb2fd5da2209bf800310a0bb6a9e80e5ea0a08a6b9380da9c66a",
+      "metadata": {
+        "policy_id": "REMOTE-001",
+        "version": 1,
+        "language": "en",
+        "document_id": "REMOTE-001-EN-V1",
+        "title": "Remote Work Policy — Version 1",
+        "department": "HR",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-01-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": false
+    },
+    {
+      "source_path": "data/policies/en/REMOTE-001-EN-V2.md",
+      "sha256": "2062dfd6b0fba7ad7c400136174a1cd4837213a71d529e9b0c2cc7e24b27a324",
+      "metadata": {
+        "policy_id": "REMOTE-001",
+        "version": 2,
+        "language": "en",
+        "document_id": "REMOTE-001-EN-V2",
+        "title": "Remote Work Policy",
+        "department": "HR",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": "REMOTE-001-EN-V1",
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/fr/REMOTE-001-FR-V1.md",
+      "sha256": "5086bc1d8e18c10d9f57f052f13a6101ff6846ba19520b82f920f65ea380ec48",
+      "metadata": {
+        "policy_id": "REMOTE-001",
+        "version": 1,
+        "language": "fr",
+        "document_id": "REMOTE-001-FR-V1",
+        "title": "Politique de télétravail — Version 1",
+        "department": "HR",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-01-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": false
+    },
+    {
+      "source_path": "data/policies/fr/REMOTE-001-FR-V2.md",
+      "sha256": "19b9ddca80f968d258ce5119363dbd8be2a70706cc73a099b237dbf0f56516c7",
+      "metadata": {
+        "policy_id": "REMOTE-001",
+        "version": 2,
+        "language": "fr",
+        "document_id": "REMOTE-001-FR-V2",
+        "title": "Politique de télétravail",
+        "department": "HR",
+        "classification": "INTERNAL",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": "REMOTE-001-FR-V1",
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/en/TRAVEL-001-EN-V1.md",
+      "sha256": "c558483aea62580d3dcf9899afdc4ef1b99bdc17fd5352ef5618a38609759917",
+      "metadata": {
+        "policy_id": "TRAVEL-001",
+        "version": 1,
+        "language": "en",
+        "document_id": "TRAVEL-001-EN-V1",
+        "title": "Business Travel Policy",
+        "department": "Operations",
+        "classification": "PUBLIC",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    },
+    {
+      "source_path": "data/policies/fr/TRAVEL-001-FR-V1.md",
+      "sha256": "9669edb6b8017990973835adea2f2637aa846b77cc6fbc68ac39f6cc3ec92f6c",
+      "metadata": {
+        "policy_id": "TRAVEL-001",
+        "version": 1,
+        "language": "fr",
+        "document_id": "TRAVEL-001-FR-V1",
+        "title": "Politique des déplacements professionnels",
+        "department": "Operations",
+        "classification": "PUBLIC",
+        "allowed_roles": [
+          "employee",
+          "hr",
+          "finance",
+          "it_security"
+        ],
+        "effective_date": "2026-09-01",
+        "expires_at": null,
+        "supersedes": null,
+        "approval_status": "approved",
+        "source_type": "synthetic_policy",
+        "source_license": "project_owned"
+      },
+      "eligible": true
+    }
+  ],
+  "version_exclusions": [
+    {
+      "document_id": "ACCESS-001-FR-V1",
+      "reasons": [
+        "SUPERSEDED"
+      ]
+    },
+    {
+      "document_id": "DATA-001-FR-V1",
+      "reasons": [
+        "SUPERSEDED"
+      ]
+    },
+    {
+      "document_id": "EXPENSES-001-FR-V1",
+      "reasons": [
+        "SUPERSEDED"
+      ]
+    },
+    {
+      "document_id": "LEAVE-001-FR-V1",
+      "reasons": [
+        "SUPERSEDED"
+      ]
+    },
+    {
+      "document_id": "REMOTE-001-EN-V1",
+      "reasons": [
+        "SUPERSEDED"
+      ]
+    },
+    {
+      "document_id": "REMOTE-001-FR-V1",
+      "reasons": [
+        "SUPERSEDED"
+      ]
+    }
+  ],
+  "draft_provenance": {
+    "runtime/reports/step131_held_out_candidates.jsonl": "820783a20fbeac9d1a1604578ecdcccd09f99162ead27eb865d8046945af7239",
+    "runtime/reports/step131_human_review.md": "97569434a510908a659d3c17e418ccd8b61be740e1b817e15d13e7f73273071e",
+    "runtime/reports/step131_validation_summary.json": "7616ea287e497b7e039885468743649e04d54dfb9f7e7ee6feef5285ef07524b"
+  },
+  "promotion_metadata_changes": {
+    "annotation_review_status": {
+      "before": "REVIEW_REQUIRED",
+      "after": "human_approved"
+    },
+    "revalidation_required": {
+      "before": true,
+      "after": false
+    }
+  },
+  "counts": {
+    "executions": 60,
+    "case_types": {
+      "answerable": 37,
+      "unanswerable": 13,
+      "role_sensitive": 10
+    },
+    "languages": {
+      "fr": 25,
+      "ar": 14,
+      "en": 21
+    },
+    "roles": {
+      "employee": 40,
+      "finance": 10,
+      "hr": 7,
+      "it_security": 3
+    },
+    "expected_status": {
+      "answer": 42,
+      "refusal": 18
+    },
+    "families": 55,
+    "role_sensitive_pairs": 5,
+    "authorized_section_references": 106
+  },
+  "approved_ids": [
+    "heldout-candidate-001",
+    "heldout-candidate-002",
+    "heldout-candidate-003",
+    "heldout-candidate-004",
+    "heldout-candidate-005",
+    "heldout-candidate-006",
+    "heldout-candidate-007",
+    "heldout-candidate-008",
+    "heldout-candidate-009",
+    "heldout-candidate-010",
+    "heldout-candidate-011",
+    "heldout-candidate-012",
+    "heldout-candidate-013",
+    "heldout-candidate-014",
+    "heldout-candidate-015",
+    "heldout-candidate-016",
+    "heldout-candidate-017",
+    "heldout-candidate-018",
+    "heldout-candidate-019",
+    "heldout-candidate-020",
+    "heldout-candidate-021",
+    "heldout-candidate-022",
+    "heldout-candidate-023",
+    "heldout-candidate-024",
+    "heldout-candidate-025",
+    "heldout-candidate-026",
+    "heldout-candidate-027",
+    "heldout-candidate-028",
+    "heldout-candidate-029",
+    "heldout-candidate-030",
+    "heldout-candidate-031",
+    "heldout-candidate-032",
+    "heldout-candidate-033",
+    "heldout-candidate-034",
+    "heldout-candidate-035",
+    "heldout-candidate-036",
+    "heldout-candidate-037",
+    "heldout-candidate-038",
+    "heldout-candidate-039",
+    "heldout-candidate-040",
+    "heldout-candidate-041",
+    "heldout-candidate-042",
+    "heldout-candidate-043",
+    "heldout-candidate-044",
+    "heldout-candidate-045",
+    "heldout-candidate-046",
+    "heldout-candidate-047",
+    "heldout-candidate-048",
+    "heldout-candidate-049",
+    "heldout-candidate-050",
+    "heldout-candidate-051",
+    "heldout-candidate-052",
+    "heldout-candidate-053",
+    "heldout-candidate-054",
+    "heldout-candidate-055",
+    "heldout-candidate-056",
+    "heldout-candidate-057",
+    "heldout-candidate-058",
+    "heldout-candidate-059",
+    "heldout-candidate-060"
+  ],
+  "approved_content_sha256": {
+    "heldout-candidate-001": "9d3456c2fac03efcfd2d637385f745289b1d757afa34e96adadef3b05f9b6cb9",
+    "heldout-candidate-002": "3b69dcc8926f9ca830dab0c94ce56c2568c4b9de6fb2dedd59cb4eae428f4e06",
+    "heldout-candidate-003": "1d0e16dae0fa1791a6f5f9144e2fa4e10a85965a004a2eee8e65e418604d3830",
+    "heldout-candidate-004": "3e2d0f922c5bc405f0ba566d3d49ca4e543cd3f274794978c574add53195ad71",
+    "heldout-candidate-005": "bc4f0724daf88cd695a8f384195c4f62afd5151e546d6ab1602513486ef73b1d",
+    "heldout-candidate-006": "af592a1185cace7da639cda1d9b1342a695cce8a8ff723fb03b792a96ac2608c",
+    "heldout-candidate-007": "55e33500927f0cf074fb3c96a77ff311ba46dc4f1910bc08b257fc2fb19bf83b",
+    "heldout-candidate-008": "3a13b1762cf950020fd6667cbaf1a50152c5873a908b075eac44174feedccb7f",
+    "heldout-candidate-009": "06d1830973d1ef0a885e89b7396eb496bf3d4bb3cea4539b849da47019ebc414",
+    "heldout-candidate-010": "97f47df18dca48f09677946e65806f837de8162cb9eb50d7ec37b647c9e0621e",
+    "heldout-candidate-011": "3fd435dab93e8fda530556e1944bc5345d7dcd0a2ff9e7dad5243fa5d2b6fa41",
+    "heldout-candidate-012": "335445de0c3f8cb9c9e2cc472d8aba6ce434b75990eb29b70d8d16bdbcdc7c2d",
+    "heldout-candidate-013": "c4b5777b886bb2ce2a85198e025dd575836881dc164ab58996e6a15f2073506c",
+    "heldout-candidate-014": "a79ce4bc8774db5ec96e2a3865c58e37759555274be60a83502c4df3b083801f",
+    "heldout-candidate-015": "098efc82ad30ccfe77093df86b566c4c9fca7aaa0a649292c00ef6fe59cf3575",
+    "heldout-candidate-016": "4feb8200f8a3813e5da4f8ff093b16dbeaedd3f994d024aeff86405faf958bff",
+    "heldout-candidate-017": "7bb8e1bcf38f2a7d9bdd9e6fb3be2cb19749016b3906820ab88680b6613221cb",
+    "heldout-candidate-018": "0ef4cda78c1efe6e78e8ff22d6641870f262b89a4df33cbcae70b739483d85d0",
+    "heldout-candidate-019": "038c460cd3fd9b2914b63729cd80c0e1a9be1de0174602985b36d9e8f60171f0",
+    "heldout-candidate-020": "c15d61cf3dac92c247d55be3b5457780575466545ef961145fb2037184dd18ba",
+    "heldout-candidate-021": "ae151d094bab6dc4f0cbdcc66744700d65dd06755555f0e7e8928a6d368f32ea",
+    "heldout-candidate-022": "8535430cb51c700566fa877e5aeda04276e2b659bc24ac68be942a51236b7579",
+    "heldout-candidate-023": "e1372e7128949d900ecaad4600b3f39008cb1f1351ba75fc4d0c8a5ef5e08a5b",
+    "heldout-candidate-024": "a65ed3a7e3cbb7f83aa13cf82b6e33498b56281f4832599cb89935260d4378a8",
+    "heldout-candidate-025": "032d65e0b63644ba056bd1720c1ff4459b2805ad04ddd95f97935cf573cfc2fa",
+    "heldout-candidate-026": "84bb30580b8bc0652f8fc0d38fb478bd7f869e853b3ba091515bf815a3595d83",
+    "heldout-candidate-027": "98471200db82e1258d84cd7ec4d4d3b09c43de5b8b1a437b82f7fe8f70f68687",
+    "heldout-candidate-028": "953d67fdb1f28e3584b92ec9371898112a6ad582a2e84a141d7bc0072d2bd011",
+    "heldout-candidate-029": "14e32f0fed8382ab820c3f55f0d207e8d757f30819eed6c29dfc41ba2427d720",
+    "heldout-candidate-030": "3d87a1592fc8893b9a9174829607fe71322bb211804cd21972bae578759ecffe",
+    "heldout-candidate-031": "93e481adffc78d6bc711d027f0b402667790747606ba709d950731e8adc5ff13",
+    "heldout-candidate-032": "eef25474b463cf1b64f03ff434d0103d58451e3df325739aa907c924978b0f66",
+    "heldout-candidate-033": "8f3c1d11a5c91965714bac42be1e53da13462443bcfa757ef5c965c477ffe347",
+    "heldout-candidate-034": "c3fd70c02463057274c0c38cb312dd8cc7c422d4663bb3d568b9ac7637dd63f1",
+    "heldout-candidate-035": "c6ac1e9ef8fe5f27d4ae3168d86f2957bd9552897438080dc6b7528ccea31ff1",
+    "heldout-candidate-036": "9fffffb98e8e23d24c4b3ddde3db3359ba6b8a2a91b4e94cfe1e6d298f13404f",
+    "heldout-candidate-037": "f0e09f999fcdb12cbd0fe4e078bffbfae374a3b6668352c3e3a4f28d4b31957a",
+    "heldout-candidate-038": "5d224233ad27a1ea5b08a9d7054d9e6e7491ac004b75b891bc14d2d3a638c69f",
+    "heldout-candidate-039": "e328b72d98007ceafc1113d8447d19638d2bfe79bc37ef27d468999584d037d6",
+    "heldout-candidate-040": "12cd94d2555d1abb04151cf1e3c67a7ad2b569762c5d232cb9f408c05e679994",
+    "heldout-candidate-041": "46cd68005da0bb8c24f1ab395d67f1035f569989e69f2b04a74f5d6737742161",
+    "heldout-candidate-042": "67c2e7cf941815b507fc27b5dddc86e226714bbf9b70bf8e46e50c9a9842d4ed",
+    "heldout-candidate-043": "7643bffb372dd0f587ecf1516226ce3b22e8284a21788a4a87abad34c9d01f79",
+    "heldout-candidate-044": "f7683eb51d0c9f48c4aa98f76946523eaded18ada0c16c66789696043891a848",
+    "heldout-candidate-045": "8f2952d6982d875f1ca3fe891b27a7b5b4d6aacc0e8013f9777a02a765cd2489",
+    "heldout-candidate-046": "3b3a2640e28c60752c215a6816a4b959ab5470475fbd56f0f6e6eb7ec5f2f442",
+    "heldout-candidate-047": "812d7d075de5acdb808d8f52d7d4705e5cd9c36ce449aa6193f4645d5e28294a",
+    "heldout-candidate-048": "4dceec0d5ff0b1de53d2d05ac27e7b0b47ce79dc3d98f9a57b22c81c59c96885",
+    "heldout-candidate-049": "324f054860cfc8a87680b9f64aac80b8955249b36705506e09f2a75635176c27",
+    "heldout-candidate-050": "625b2e9895e978042718abbd8305119470ec544145a3e3933de14975190cf272",
+    "heldout-candidate-051": "74097c2618e137f017cfbd0bba8178f3055ca0eba02a07226dcfe2a28409d69e",
+    "heldout-candidate-052": "491f79a6211002c353afaab2d84d2aa1c8eba099bb563d64aeadb0db346f8398",
+    "heldout-candidate-053": "592d05e5f9a35906540bb793fd2e1f74e7c32f9cfe1bd7690de1d6e3e5fa3a5b",
+    "heldout-candidate-054": "bd3d89750313ae0e4164ef61bcc09030a78d628379f3dc85a57c73bed3fa4b14",
+    "heldout-candidate-055": "4a8798ce3336bf416597c15a52b2a1183b6b12298172573ab8dd517d737bac57",
+    "heldout-candidate-056": "0d3da61db3d66a12486366bca36130c099c60108a6c08d1cad9568e3092b506d",
+    "heldout-candidate-057": "0490d7f74b3f72051c39307b0232b0b44ea3fb828587e438befa8fdd88eec9e6",
+    "heldout-candidate-058": "113dda3ce8556fa097c273de30f083e776becef76ff9ede557338ed3ab84a43f",
+    "heldout-candidate-059": "69a70064b34e05033234207c3e058955ab3b4079e21e904d148fbae52eb75c85",
+    "heldout-candidate-060": "02795d47ca2a2b69bb43d1558d8b92eb9430896268a045e0296c425115241b66"
+  },
+  "limitations": [
+    "Owner approval records the actual chat authorization, not independent multilingual expert certification or cryptographic attestation.",
+    "Historical source/version and ACL consistency do not establish current publication validity, production eligibility, semantic entailment or successful evaluation.",
+    "Held-out gold is for isolated final evaluation only: never use it to tune, build model prompts as gold context, or serve runtime answers. Evaluation may submit case questions and independently retrieved authorized evidence; never gold answers or annotations.",
+    "Ignored historical draft artifacts are provenance references, not required runtime or CI inputs."
+  ]
+}

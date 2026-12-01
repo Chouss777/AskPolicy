@@ -225,6 +225,8 @@ def test_explicit_lf_attributes_preserve_fresh_checkout_with_autocrlf(tmp_path):
         "eval/datasets/dev_candidates.jsonl",
         "eval/datasets/dev_seed_five.jsonl",
         "eval/datasets/dev_annotation_approval.json",
+        "eval/datasets/held_out.jsonl",
+        "eval/datasets/held_out_annotation_approval.json",
     )
     expected_rules = "".join(f"{path} text eol=lf\n" for path in paths).encode("utf-8")
     assert (ROOT / ".gitattributes").read_bytes() == expected_rules
