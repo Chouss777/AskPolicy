@@ -16,8 +16,7 @@ test:
 	uv run --locked python -m pytest -v
 
 eval-retrieval:
-	@echo Not implemented yet — Phase 7
-	@exit 1
+	uv run --locked --no-sync python eval/frozen_retrieval.py
 
 eval-security:
 	@echo Not implemented yet — Phase 7
