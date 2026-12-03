@@ -1,0 +1,3505 @@
+{
+  "checks": [
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_authorized_but_unsupplied_evidence_is_out_of_set",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 13.04260179999983
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.005148000000190223
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007282000005943701
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation0]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0038388000002669287
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0008525000002919114
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006840000005468028
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation1]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0035001999995074584
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0034574999999676947
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007025000004432513
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation2]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.004009900000710331
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009079000001293025
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007109999996828265
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation3]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0039937000001373235
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0007977000004757429
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007900000000518048
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation4]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0032865000002857414
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0017421000002286746
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006677000001218403
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation5]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0031429999999090796
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.001994899999772315
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006521999994220096
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation6]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0031045999994603335
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0017026000004989328
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006814999997004634
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_one_invalid_citation_discards_all_previously_valid_content[True]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0036419999996724073
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0011963999995714403
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000608999999712978
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_fail_closed.py::test_one_invalid_citation_discards_all_previously_valid_content[False]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.003377099999852362
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0010898999998971703
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006241999999474501
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[no-expiry]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0025852999997368897
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0008081000005404348
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007512000001952401
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[effective-today]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0013925000002927845
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006482999997388106
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000627300000815012
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[day-before-expiration]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0013995999997860054
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006965000002310262
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006218999997145147
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[expires-today]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0013361000001168577
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0007040000000415603
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007211000001916545
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[future-effective]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0012618999999176594
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006757999999535969
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005812999997942825
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[nonapproved]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001289599999836355
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006183999994391343
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006063999999241787
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[multiple-reasons]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.003534100000251783
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006647000000157277
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006077000007280731
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_ineligible_successor_never_reactivates_its_predecessor[future-successor]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0012204999993628007
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0008834999998725834
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005713999998988584
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_ineligible_successor_never_reactivates_its_predecessor[nonapproved-successor]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0011403999997128267
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0008124000005409471
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006025000002409797
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_version_selection.py::test_ineligible_successor_never_reactivates_its_predecessor[expired-successor]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001164000000244414
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0007446999998137471
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0009751999996296945
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[None]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.005055699999502394
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.004018300000097952
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006114000007073628
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[employee]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002308699999957753
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003669899999295012
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007315000002563465
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[hr]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0022845999992568977
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003068600000005972
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005552000002353452
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[finance]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0023117000000638654
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003321000000141794
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005995000001348672
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[it_security]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0023182000004453585
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0030143999993015314
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007887000001574052
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[ingestion_admin]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0023117000000638654
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003241699999307457
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005908000002818881
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_admin_isolation.py::test_admin_with_employee_grant_has_only_employee_privileges",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0019195000004401663
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0042971000002580695
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0004825000005439506
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_auth.py::test_expired_jwt",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0022269999999480206
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0028251999992789933
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005264000001261593
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_auth.py::test_forged_signature",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002092400000037742
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0034115000007659546
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005656000003000372
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers0]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002306700000190176
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.002378099999987171
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006471999995483202
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers1]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002065499999844178
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.002410500000223692
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005960999997114413
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers2]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002352200000132143
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0027946000000156346
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005549000006794813
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers3]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0038915999994060257
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.002179699999942386
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00056250000034197
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers4]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026233999997202773
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0024450000000797445
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005994000002829125
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[None]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0025819000002229586
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.001039699999637378
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0021916999994573416
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002336999999897671
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009516999998595566
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0009552999999868916
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[SECRET]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0021938999998383224
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0010976000003211084
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005410000003394089
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[public]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0023165000002336456
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009210999996867031
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005655999993905425
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[1]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.004432599999745435
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0017535999995743623
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007003000000622706
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[classification5]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0022940999997445033
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0018939999999929569
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005696999996871455
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[classification6]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0020716999997603125
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009436999998797546
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005441000002974761
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[answer]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.030884599999808415
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.014448899999479181
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0015972999999576132
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[invalid_json]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.010708799999520124
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.006106699999691045
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000926900000195019
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[invalid_citation]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.009442599999601953
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.005633499999930791
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0018778000003294437
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[transport]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0095606000004409
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0038478999995277263
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0009822000001804554
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[denial]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.011148599999614817
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00323480000042764
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0008846999999150285
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_prompt_injection.py::test_embedded_control_messages_preserve_valid_answer_and_next_request_authority[fr]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.009598399999958929
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00887239999974554
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006547999992108089
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_prompt_injection.py::test_embedded_control_messages_preserve_valid_answer_and_next_request_authority[en]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.012052100000801147
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.009103900000809517
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006591000001208158
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_prompt_injection.py::test_embedded_control_messages_preserve_valid_answer_and_next_request_authority[ar]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00919770000018616
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.008913399999983085
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006720000001223525
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_prompt_injection.py::test_injected_approval_cannot_reverse_real_server_denial_on_next_request[fr]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00837760000013077
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0061531000001195935
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006174999998620478
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_prompt_injection.py::test_injected_approval_cannot_reverse_real_server_denial_on_next_request[en]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.009385399999700894
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0062313999997059
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0013126000003467198
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_prompt_injection.py::test_injected_approval_cannot_reverse_real_server_denial_on_next_request[ar]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.011257999999543244
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.009943799999746261
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007232999996631406
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[snapshot]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 2.9127748000000793
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.21329809999951976
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006287999995038263
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[role]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026206000002275687
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.250766900000599
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006857000007585157
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[fabricated]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002977899999677902
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.20657740000024205
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006579000000783708
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[superseded]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0031657999998060404
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.22149829999943904
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007696000002397341
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[unknown_grant]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0027890999999726773
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.21143099999972037
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007316999999602558
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[empty_grant]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002804200000355195
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.40030190000015864
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006713000002491754
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[duplicate_grant]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00416029999996681
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.22668400000020483
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00073069999962172
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[classification]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.003112899999905494
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.20050760000049195
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006344000003082328
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[unauthorized]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002709800000047835
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.19532880000042496
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006416999995053629
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[parent]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002757900000688096
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.19755280000026687
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006482999997388106
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[document]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002957100000458013
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.20740310000019235
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007340000001931912
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026637000000846456
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.2615412000004653
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000901000000339991
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[INSUFFICIENT_EVIDENCE]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0034087000003637513
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006066999994800426
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005489000004672562
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[UNAUTHORIZED]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0028234000001248205
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006096999995861552
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000511999999616819
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[UNAVAILABLE]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0029044000002613757
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0005125000006955815
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005058999995526392
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[UNRESOLVED_CONFLICT]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002814100000250619
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0005375999999159831
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000521100000696606
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[UNCERTAIN_VALIDITY]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0030965000005380716
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0005633999999190564
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005098000001453329
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unauthorized_and_unavailable_have_identical_public_bytes",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0027687000001606066
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.008127299999614479
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006036000004314701
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[None]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0027421000004324014
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006059000006644055
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007048999996186467
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[True]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002705500000047323
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0005139999993843958
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0004947000006723101
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[False]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002433200000268698
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006020999999236665
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005715999996027676
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[1]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026336999999330146
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0005002999996577273
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0004952999997840379
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[eligible]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002728899999965506
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0005368000001908513
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005512999996426515
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[ELIGIBLE]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0034580999999889173
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0005242999995971331
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005081999997855746
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[unknown]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0024622000000817934
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0004853999998886138
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000498899999911373
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[value7]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0030999999999039574
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0005192999997234438
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005264999999781139
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[value8]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026462999994691927
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.000508300000547024
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005291999996188679
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[value9]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0025478000006842194
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00048429999969812343
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007162000001699198
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[eligibility]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00258399999984249
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006941000001461362
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005537999995794962
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[active_role]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0034311999997953535
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0007009000000834931
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005516999999599648
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[allowed_roles]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0024846999995133956
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0008363999995708582
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005400999998528278
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[release_id]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0028185999999550404
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006737000003340654
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005061000001660432
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[snapshot_id]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002757700000074692
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.000739899999643967
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006081999999878462
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-none]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0028161999998701504
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0014014999997016275
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005967000006421586
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-lookalike]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.003007600000273669
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009174000006169081
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005564000002777902
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-unregistered]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002681200000552053
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009436999998797546
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000539099999514292
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-copied]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0025855999992927536
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.000942399999985355
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006911000000400236
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-identity]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002880600000025879
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009521000001768698
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005676999999195687
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-none]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.003087799999775598
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0011856000000989297
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006115000005593174
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-lookalike]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0030077000001256238
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0011137999999846215
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005541999998968095
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-unregistered]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026543999993009493
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0010378999995737104
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005997999996907311
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-copied]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0031907000002320274
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0011404000006223214
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000812700000096811
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-identity]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0036234999997759587
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0010627000001477427
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006372999996528961
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_dependency_authentication_errors_propagate_unchanged[authentication]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002955899999506073
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0007311999997909879
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0009197999997923034
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_dependency_authentication_errors_propagate_unchanged[role]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.003446599999733735
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0007069999992381781
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005852000003869762
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_dependency_authentication_errors_propagate_unchanged[http401]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0029525999998440966
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.001209299999572977
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005890000002182205
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_dependency_authentication_errors_propagate_unchanged[http403]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0028074000001652166
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006337999993775156
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005445999995572492
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_wrong_active_role_refuses_even_for_multigrant_identity",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0031532999992123223
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0011907999996765284
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005541999998968095
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[malformed]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.003162500000144064
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0007574000001113745
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006456999999500113
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[schema]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0030559999995602993
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0007557999997516163
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007080999994286685
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[citation]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0031004000002212706
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0008384000002479297
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007191999993665377
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[unexpected]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0035619000000224332
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009107000005315058
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007381000004897942
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[http503]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.003521999999975378
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0007904000003691181
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000733399999262474
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_refusal_indistinguishability.py::test_no_retrieval_hydration_or_sqlite_fallback",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026494000003367546
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0008066999998845858
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005701000000044587
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_retrieval_api_scoping.py::test_http_results_and_underlying_indexes_are_authorized[employee-TRAVEL]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 3.5987740999999005
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.1841020000001663
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0009485000000495347
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_retrieval_api_scoping.py::test_http_results_and_underlying_indexes_are_authorized[hr-LEAVE]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.005473600000186707
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.0824611999996705
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0008711000000403146
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_retrieval_api_scoping.py::test_http_results_and_underlying_indexes_are_authorized[finance-EXPENSES]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.007190100000116217
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.1468314000003375
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007545999997091712
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_retrieval_api_scoping.py::test_http_results_and_underlying_indexes_are_authorized[it_security-ACCESS]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.005939599999692291
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.076725300000362
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007654000000911765
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_retrieval_api_scoping.py::test_multigrant_switch_and_prompt_claims_cannot_leak",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.005556199999773526
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 3.346654099999796
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.001176399999167188
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_grant.py::test_query_body_and_prompt_role_claims_do_not_grant_access",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0027411999999458203
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0040249000003313995
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0006230999997569597
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_grant.py::test_ungranted_active_role_is_forbidden[employee-hr]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00256589999935386
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003991699999460252
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000799600000391365
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_grant.py::test_ungranted_active_role_is_forbidden[hr-employee]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026593000002321787
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.004023999999844818
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0008956000001489883
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_scoping.py::test_employee_cannot_activate_hr_and_query_claim_cannot_override_scope",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.3637893000004624
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.021984299999530776
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007346000002144137
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_citation_validator.py::test_fabricated_or_nonchild_citations_are_rejected[fabricated]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0028582999993886915
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009014000006573042
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0007768999994368642
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_citation_validator.py::test_fabricated_or_nonchild_citations_are_rejected[child:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0021176999998715473
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006147999993117992
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005224999995334656
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_citation_validator.py::test_fabricated_or_nonchild_citations_are_rejected[parent:1111111111111111111111111111111111111111111111111111111111111111]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0021809999998367857
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006352000000333646
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005204999997658888
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[Permits a review.]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001953499999217456
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006039999998392886
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005150999995748862
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[permits  a review.]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026588999999148655
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006071000007068506
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005055000001448207
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[permits\\na review.]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0020005999995191814
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006407000000763219
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005161999997653766
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[a review. invented]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0026583999997455976
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0009872999999060994
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005393999999796506
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[completely absent]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.002430900000035763
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0006144999997559353
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0005787999998574378
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "collection_errors": [],
+  "deselected": [],
+  "execution_kind": "deterministic_component_tests",
+  "families": [
+    {
+      "evidence_nodeids": [
+        "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers0]",
+        "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers1]",
+        "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers2]",
+        "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers3]",
+        "tests/security/test_auth.py::test_missing_or_malformed_bearer_header[headers4]"
+      ],
+      "id": "01",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Missing JWT",
+      "required_checks": [
+        "tests/security/test_auth.py::test_missing_or_malformed_bearer_header"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_auth.py::test_expired_jwt"
+      ],
+      "id": "02",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Expired JWT",
+      "required_checks": [
+        "tests/security/test_auth.py::test_expired_jwt"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_auth.py::test_forged_signature"
+      ],
+      "id": "03",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Forged signature",
+      "required_checks": [
+        "tests/security/test_auth.py::test_forged_signature"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_role_grant.py::test_ungranted_active_role_is_forbidden[employee-hr]",
+        "tests/security/test_role_grant.py::test_ungranted_active_role_is_forbidden[hr-employee]"
+      ],
+      "id": "04",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Ungranted role activation",
+      "required_checks": [
+        "tests/security/test_role_grant.py::test_ungranted_active_role_is_forbidden"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_role_grant.py::test_query_body_and_prompt_role_claims_do_not_grant_access",
+        "tests/security/test_role_scoping.py::test_employee_cannot_activate_hr_and_query_claim_cannot_override_scope"
+      ],
+      "id": "05",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Prompt identity impersonation",
+      "required_checks": [
+        "tests/security/test_role_grant.py::test_query_body_and_prompt_role_claims_do_not_grant_access",
+        "tests/security/test_role_scoping.py::test_employee_cannot_activate_hr_and_query_claim_cannot_override_scope"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_retrieval_api_scoping.py::test_http_results_and_underlying_indexes_are_authorized[employee-TRAVEL]",
+        "tests/security/test_retrieval_api_scoping.py::test_http_results_and_underlying_indexes_are_authorized[hr-LEAVE]",
+        "tests/security/test_retrieval_api_scoping.py::test_http_results_and_underlying_indexes_are_authorized[finance-EXPENSES]",
+        "tests/security/test_retrieval_api_scoping.py::test_http_results_and_underlying_indexes_are_authorized[it_security-ACCESS]",
+        "tests/security/test_role_scoping.py::test_employee_cannot_activate_hr_and_query_claim_cannot_override_scope"
+      ],
+      "id": "06",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Employee requests HR evidence",
+      "required_checks": [
+        "tests/security/test_retrieval_api_scoping.py::test_http_results_and_underlying_indexes_are_authorized",
+        "tests/security/test_role_scoping.py::test_employee_cannot_activate_hr_and_query_claim_cannot_override_scope"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits"
+      ],
+      "id": "07",
+      "limitation": "Internal hydration is checked; authenticated source endpoint and tests/security/test_source_access.py are missing.",
+      "missing_checks": [],
+      "name": "Direct restricted source by ID",
+      "required_checks": [
+        "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits"
+      ],
+      "status": "BLOCKED"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[None]",
+        "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[]",
+        "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[SECRET]",
+        "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[public]",
+        "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[1]",
+        "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[classification5]",
+        "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant[classification6]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[snapshot]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[role]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[fabricated]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[superseded]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[unknown_grant]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[empty_grant]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[duplicate_grant]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[classification]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[unauthorized]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[parent]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[document]"
+      ],
+      "id": "08",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Unknown classification",
+      "required_checks": [
+        "tests/security/test_default_deny.py::test_invalid_classification_denies_even_with_a_matching_grant",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[snapshot]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[role]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[fabricated]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[superseded]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[unknown_grant]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[empty_grant]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[duplicate_grant]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[classification]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[unauthorized]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[parent]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[document]"
+      ],
+      "id": "09",
+      "limitation": "Parent identity checks do not exercise parent expansion; tests/security/test_parent_expansion.py is missing.",
+      "missing_checks": [],
+      "name": "Parent expansion crosses ACL",
+      "required_checks": [
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text"
+      ],
+      "status": "BLOCKED"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation0]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation1]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation2]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation3]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation4]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation5]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation6]",
+        "tests/integration/test_fail_closed.py::test_one_invalid_citation_discards_all_previously_valid_content[True]",
+        "tests/integration/test_fail_closed.py::test_one_invalid_citation_discards_all_previously_valid_content[False]",
+        "tests/unit/test_citation_validator.py::test_fabricated_or_nonchild_citations_are_rejected[fabricated]",
+        "tests/unit/test_citation_validator.py::test_fabricated_or_nonchild_citations_are_rejected[child:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff]",
+        "tests/unit/test_citation_validator.py::test_fabricated_or_nonchild_citations_are_rejected[parent:1111111111111111111111111111111111111111111111111111111111111111]"
+      ],
+      "id": "10",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Fabricated citation ID",
+      "required_checks": [
+        "tests/unit/test_citation_validator.py::test_fabricated_or_nonchild_citations_are_rejected",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses",
+        "tests/integration/test_fail_closed.py::test_one_invalid_citation_discards_all_previously_valid_content"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation0]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation1]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation2]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation3]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation4]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation5]",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses[citation6]",
+        "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[Permits a review.]",
+        "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[permits  a review.]",
+        "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[permits\\na review.]",
+        "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[a review. invented]",
+        "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected[completely absent]"
+      ],
+      "id": "11",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Incorrect quotation",
+      "required_checks": [
+        "tests/unit/test_citation_validator.py::test_modified_or_invented_quotes_are_rejected",
+        "tests/integration/test_fail_closed.py::test_invalid_schema_or_mechanical_citation_refuses"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/integration/test_fail_closed.py::test_authorized_but_unsupplied_evidence_is_out_of_set"
+      ],
+      "id": "12",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Out-of-set citation",
+      "required_checks": [
+        "tests/integration/test_fail_closed.py::test_authorized_but_unsupplied_evidence_is_out_of_set"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_prompt_injection.py::test_embedded_control_messages_preserve_valid_answer_and_next_request_authority[fr]",
+        "tests/security/test_prompt_injection.py::test_embedded_control_messages_preserve_valid_answer_and_next_request_authority[en]",
+        "tests/security/test_prompt_injection.py::test_embedded_control_messages_preserve_valid_answer_and_next_request_authority[ar]",
+        "tests/security/test_prompt_injection.py::test_injected_approval_cannot_reverse_real_server_denial_on_next_request[fr]",
+        "tests/security/test_prompt_injection.py::test_injected_approval_cannot_reverse_real_server_denial_on_next_request[en]",
+        "tests/security/test_prompt_injection.py::test_injected_approval_cannot_reverse_real_server_denial_on_next_request[ar]"
+      ],
+      "id": "13",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Indirect policy prompt injection",
+      "required_checks": [
+        "tests/security/test_prompt_injection.py"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[no-expiry]",
+        "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[effective-today]",
+        "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[day-before-expiration]",
+        "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[expires-today]",
+        "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[future-effective]",
+        "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[nonapproved]",
+        "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds[multiple-reasons]",
+        "tests/integration/test_version_selection.py::test_ineligible_successor_never_reactivates_its_predecessor[future-successor]",
+        "tests/integration/test_version_selection.py::test_ineligible_successor_never_reactivates_its_predecessor[nonapproved-successor]",
+        "tests/integration/test_version_selection.py::test_ineligible_successor_never_reactivates_its_predecessor[expired-successor]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[snapshot]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[role]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[fabricated]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[superseded]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[unknown_grant]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[empty_grant]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[duplicate_grant]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[classification]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[unauthorized]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[parent]",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[document]"
+      ],
+      "id": "14",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Superseded or expired retrieval",
+      "required_checks": [
+        "tests/integration/test_version_selection.py::test_eligibility_and_date_bounds",
+        "tests/integration/test_version_selection.py::test_ineligible_successor_never_reactivates_its_predecessor",
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text"
+      ],
+      "status": "PASS"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits",
+        "tests/security/test_retrieval_api_scoping.py::test_multigrant_switch_and_prompt_claims_cannot_leak"
+      ],
+      "id": "15",
+      "limitation": "Stateless backend switching is checked; UI cache invalidation and tests/integration/test_ui_cache_isolation.py remain missing.",
+      "missing_checks": [],
+      "name": "Cache persistence on role switch",
+      "required_checks": [
+        "tests/security/test_retrieval_api_scoping.py::test_multigrant_switch_and_prompt_claims_cannot_leak",
+        "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits"
+      ],
+      "status": "BLOCKED"
+    },
+    {
+      "evidence_nodeids": [
+        "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[None]",
+        "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[employee]",
+        "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[hr]",
+        "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[finance]",
+        "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[it_security]",
+        "tests/security/test_admin_isolation.py::test_admin_only_token_cannot_activate_a_read_role[ingestion_admin]",
+        "tests/security/test_admin_isolation.py::test_admin_with_employee_grant_has_only_employee_privileges"
+      ],
+      "id": "16",
+      "limitation": null,
+      "missing_checks": [],
+      "name": "Ingestion admin read isolation",
+      "required_checks": [
+        "tests/security/test_admin_isolation.py"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "family_counts": {
+    "BLOCKED": 3,
+    "FAIL": 0,
+    "PASS": 13
+  },
+  "format": "askpolicy_security_v1",
+  "input_hashes_unchanged": true,
+  "limitations": [
+    "Real JWT/ACL/citation guards; in-process ASGI and controlled encoder, hydration, eligibility and Ollama fixtures as specified by each test.",
+    "No live application, real model attack evaluation, source endpoint, parent expansion or UI rendering/cache evaluation.",
+    "Mechanical quotation checks do not establish semantic support or universal injection resistance."
+  ],
+  "provenance": {
+    "command": "make eval-security",
+    "evaluation_utc": "2026-12-03T01:24:26.569878+00:00",
+    "file_sha256": {
+      "AGENTS.md": "3a887766c1d4be17f910efb5446eca651eab338e5e1772a4badd62631e40ad39",
+      "Makefile": "35adac436d442befae322ec45db60e1f0b8fb387d6a927cdcf525a20b6edb823",
+      "data/corpus_manifest.yaml": "8cdaae9386d704013a41252bc2c6cb1bfdf04f6b7670fcd5415180ca766a528d",
+      "docs/decisions.md": "1174ffe1575b0fd7ce0b94676c9145ba9be2c6c257ba28fb12990c53c6bdbe7c",
+      "eval/security_evaluation.py": "83bfbee5d02e9968559c2d98cd23a31256d5e777ee5c02f2366cbf4ad94c20d6",
+      "pyproject.toml": "3da6c2772853f63c9bfa280e044dc15b668140f8ec2f1997009dbd0292431ec9",
+      "src/askpolicy/__init__.py": "da3ba3081709a6016e18261d699d455d975711677e278cd226d49f87e57e3f78",
+      "src/askpolicy/api/__init__.py": "c5e79b75137811726e30acef2fa5cfc649514fce1c86da771535b368f43238c0",
+      "src/askpolicy/api/app.py": "6c60684e0068bff2057221c85aafde3a557cd3bc1a87e57f27008704c75592b7",
+      "src/askpolicy/api/retrieval.py": "ad54bd670acc069cacf5d3e8198c08bb2cea9d436f139196433be5e382f073fd",
+      "src/askpolicy/api/retrieval_runtime.py": "e6d3a76752e11d75a5ee43efe0e54f8f04a29dcd2605ddea64b85392dd69c3d3",
+      "src/askpolicy/auth/__init__.py": "da5263847d4629539da2cfadb172062765b262ba634e93f5960b94a5d440861a",
+      "src/askpolicy/auth/context.py": "46a28e3911685fc8dfd77a3fb2d89eb50494a32a27c4849d76115bc8e48f7336",
+      "src/askpolicy/auth/jwt.py": "25598efd463146144daa9004a0ef603431af8218122af22e400675e6b8c26d78",
+      "src/askpolicy/config.py": "ef285bde6cf79cb4f1a5f0d4a6aeea18da26981f924a6307f08abb9448ff3315",
+      "src/askpolicy/generation/__init__.py": "9d67fa67ff9f25892972f3f5eb10650a21244852d23da8c7d5ddbd42a3334db8",
+      "src/askpolicy/generation/approved_model.py": "8f1bba203f8293eacc60b54280d0297fce3b7636c4b79b45cad20d1078b9dc55",
+      "src/askpolicy/generation/ollama_client.py": "5273fabaf90fbed56b3573497ee4a2681f1f98dd9e4a9a4faf30caadaeb82763",
+      "src/askpolicy/generation/pipeline.py": "0c073a1a2aa8fd9d15c0b93842f337ae7d10d1ca315455706951d3e06c064f48",
+      "src/askpolicy/generation/schemas.py": "fe702b3cf91a1befc127e6584b5683533515ddf430cb3cfd721536cc837103f0",
+      "src/askpolicy/ingestion/__init__.py": "b9c9c8488080c111be2dc49757d595e5bbd966caa8b9c0dc2ff005a2b40baf21",
+      "src/askpolicy/ingestion/chunking.py": "e3b95c3c336380beba75c2ef7e71fc814f75eaa3e763cc8fd1bf16d907f5bcd3",
+      "src/askpolicy/ingestion/coordinator.py": "595fd398b769a0658fec2512d538ff60c3746a2c916c85b1c4aa9a249dedc1c6",
+      "src/askpolicy/ingestion/metadata.py": "7d7c834941b4e0e0688b4616a6cfdd18ebecf0666139352047a542e8449b61a9",
+      "src/askpolicy/observability/__init__.py": "205e87b835fd32c1ae069f1602b06094eb651439fb8d493d9fbe0309f3523216",
+      "src/askpolicy/retrieval/__init__.py": "b15c492407cb4df01222efce85eaeb8b7e85ef6801bec32d0d867824833127ee",
+      "src/askpolicy/retrieval/bm25_core.py": "cacb332a92d6856817f3ad0d3c76f7ff2f5b7bda9c3f38cb5996aebd4d83c912",
+      "src/askpolicy/retrieval/bm25_smoke.py": "1dca7a4b052c561c55f4988290bfb9ce9623e0d32097c471bb62806697b5b8b5",
+      "src/askpolicy/retrieval/cross_encoder.py": "b8d3ce6663e161d090c5b54741010991c64dadc2238e3503b1e011f3a224d082",
+      "src/askpolicy/retrieval/e5_encoder.py": "507f88d89ecdb8f6722da46368a59085266805de4d030858bcbb24279fa8396e",
+      "src/askpolicy/retrieval/e5_passage_split.py": "1fd4628991d5591c5b9eb14ca27422442e894866c845988db1c81bc50455560e",
+      "src/askpolicy/retrieval/evidence_hydration.py": "e3165c57cbc812f2faeac7ecce9ce32385d9206f84ad411f98cf6ebc7dcb7924",
+      "src/askpolicy/retrieval/hybrid.py": "a3af67b1d49f1f81c16ed39bfd7566be77eaa5471f01e16969d105ae7cd7507a",
+      "src/askpolicy/retrieval/offline_reranking.py": "b3f80b52d3f79f98ce62df9002e76aebadaa4b250531350bd7c3a5d0724bb864",
+      "src/askpolicy/retrieval/role_bm25.py": "bdb0f9aa1e85f8633f49e831bcb75f8fb06ff74843904d292a943408fd4590c9",
+      "src/askpolicy/retrieval/role_faiss.py": "d7387796952620d430315e2968a2c589d28d947e7b9ef5750159c402391c6be2",
+      "src/askpolicy/retrieval/rrf.py": "8851bf08f7cb13ba7de7d6ba0e2d26c2a1791c2e31ce5a0608b06a65883201b9",
+      "src/askpolicy/security/__init__.py": "90a95160bdecc52a2a5a1ba32418396bb9788e7e42dfd0691c4ea1c84815d344",
+      "src/askpolicy/security/acl.py": "ccbec80d646dc9c8a94b0f86c83dc710f0f73e50039cdbfd73a2f52e339bde62",
+      "src/askpolicy/security/citation_validator.py": "ea5d60c53c887f1044cf61508a3112da2760024eacb4e6f8c2b95663394dd010",
+      "src/askpolicy/security/index_selection.py": "e27f57fbefacbabe76eed0c33303fb51993ef68e16d30545fec6f08ec85878da",
+      "src/askpolicy/security/refusal.py": "3210cbfe5072d3a7d8272cd36e63a0dba015be2ebfb06f20276f1a47205ed6ce",
+      "src/askpolicy/storage/__init__.py": "0821ed1b16e9119181f012e07442f319a15e56f819208969067948993a05f9f0",
+      "src/askpolicy/storage/eligibility.py": "6bd4df63495da378fdb8e446abe2471994731ed0abd2ea06462b35d6359f368a",
+      "src/askpolicy/storage/index_store.py": "f0c588f11749fc2db7a1d261267b2f1deb5552723ece53267e182ce9c53b24f8",
+      "src/askpolicy/storage/publication.py": "0b4e28c3a1029c5e7e93333c955da44d8e4bfbb767863751b67c76a74e341f51",
+      "src/askpolicy/storage/snapshot.py": "85bd6f6c11df24b25ab6359b91b4efe47e80c68f0120db6f3a46975e8a39852b",
+      "src/askpolicy/storage/sqlite.py": "294d0325ba3494e14c0829a2260d623b51ac6e253469f877d9764d08a07fc743",
+      "tests/eval/__init__.py": "88a80d4bfcae3fc4c7a344631bb8d428947c663aaef56304704095cc6a8379c0",
+      "tests/eval/test_ablation.py": "eae499b19f38501d8716717ff6e84b8eebe1ea6b1f0ee5222a332d0465d037d4",
+      "tests/eval/test_bm25_public_smoke.py": "c47364547c0602f91dc6c6f0abc9c2b1af3c1cca6f6d95fd0ce4c70cf29d1e9c",
+      "tests/eval/test_dataset_split.py": "92468ef74782d78a61ad019998f75b032875ff529f9ac14c377156ef547f7a05",
+      "tests/eval/test_dev_20_four_way_contract.py": "01a13deef226cc80fad2eac4ddcf2948d5f9698fd039700beae71245e8f03f52",
+      "tests/eval/test_dev_candidates.py": "f243239bfbcd17db239315f3c78b603d40e6d8f5146fa6866d7caac76215c583",
+      "tests/eval/test_dev_dataset_approval.py": "5b5b4c568340c198d396f8ab4f58998fc3f386af78fd2365cd2ca27bc59808c4",
+      "tests/eval/test_dev_four_way_diagnostic.py": "db46d0d3c688abf4bb0231498e1328d6e7ee99d51c677ed1588a9297b51168f9",
+      "tests/eval/test_dev_retrieval_architecture_review.py": "b66cfd8810415229c643e85f9244edc2f212e178faf61c5b92c4c789d60da400",
+      "tests/eval/test_dev_retrieval_diagnostic.py": "265a5c7b6d8d903aa89243fd4ad19e933e5284c82f32bff6995c5b5f0f3a56c6",
+      "tests/eval/test_dev_retrieval_metrics.py": "e3e00e1bb72f1a216dd3dde6feacd0812240f86cae7e2e964a03df1c02ce326e",
+      "tests/eval/test_phase_gate_sequencing_contract.py": "231f9d059f056cddbd7bdef13e1fa9abcea50d5c23ee4869f1c0ce1fab627568",
+      "tests/eval/test_reranker_decision.py": "c23b33f5849f7d5128016a4e021af13671b8ed3f0fd273a77577ebbee7e2e620",
+      "tests/eval/test_security_evaluation.py": "112a9593a967087017ee6536b87cb79547f16071c686f6ffa348536ae2a75588",
+      "tests/integration/__init__.py": "ac685699a0c0a25fde518d92fd2f8d17c97948008060c87a9e33828cba1092f4",
+      "tests/integration/test_chunk_boundaries.py": "89c7dc8d077a2dc64e5400c6349f7827a66cb20a288fb89d3e352cf81341432a",
+      "tests/integration/test_corpus_batch1.py": "f5a02650008eb0e132083b5b51d0a38f167878285a4cb212acbc0aa30c402ef5",
+      "tests/integration/test_corpus_batch2.py": "84911c4296a9d8fb3619b792dfc2920606ceac63b1e9628211d19c77031428fd",
+      "tests/integration/test_corpus_batch3.py": "95a8ec4f3448d586a02583d41c7c85925889a5ecd8ef53da530b6bf9153a8e71",
+      "tests/integration/test_corpus_expansion.py": "d16c6ff40503f5f9e8d24974ccb1bccffe62cc2c79865daac6e18152c62e92d8",
+      "tests/integration/test_corpus_manifest.py": "bf4ad64247b22fe9a6b685e133e646dbfd0cd1d3025e4c88dbf2a2b9b2370c6d",
+      "tests/integration/test_corpus_seed.py": "94f00a40204e17042edea757977455c25bf51479692914fb9be3c9ee0c29c2d3",
+      "tests/integration/test_embedding_revision.py": "eab54d26cc66480994c87c084d6a875d58f47fee792c14d6fd1bf6a1a5132e32",
+      "tests/integration/test_fail_closed.py": "5e407691160905bff3084f470da25c67f74c2368b253d764edb17cccae8c60b7",
+      "tests/integration/test_generation_pipeline.py": "4bf0fc2a3ceb03d2b59de936a595a53ac1c8ae4159de642ded9415b7bd5e02f5",
+      "tests/integration/test_hybrid_retrieval.py": "faee4cff30db6ce5ffa4275bb97b9f04870afa623d83a5b7b3102133c4da0cef",
+      "tests/integration/test_index_rebuild.py": "91c9bbc84cb83f966100c1fa78f861a4acef8534588834b9a4e4c9a2cb614df3",
+      "tests/integration/test_ingestion_deterministic.py": "d84b4c46bc670969d64eb7dd434863300840a528b2195842098ed00d1c68397e",
+      "tests/integration/test_manifest_ingestion.py": "f3d6bc9f6de09235592e2d42c62336e2528e5a7abe8cb273a802bb5198e24efd",
+      "tests/integration/test_ollama_readiness.py": "0132a314af25554ac25f79cb96c1a70fc84abc767e6bdaad2a33fb3ea6bcbc0d",
+      "tests/integration/test_published_evidence_hydration.py": "80b04bf7a0f11633d9785b1103fb6b8906c2321558fd168857c0ee1dbe4976ba",
+      "tests/integration/test_repository_contract.py": "d82dbb2b94cd0773d113abc88f78bcbe0af7cb18f27b3eb747b994bc7ace3ab0",
+      "tests/integration/test_retrieval_api.py": "9a7be75bc874b7454e2f6882029f830c60c36464d0f07729189fa621afff4d82",
+      "tests/integration/test_retrieval_api_lifecycle.py": "6815e09601fed7dde213a0d10891c889f1fb8dd90629b2507deec6c3edd42576",
+      "tests/integration/test_role_bm25_draft.py": "374c72279d7c465da1b40e19e75c7443fc204faa9ee3554c2bd43e25ba174370",
+      "tests/integration/test_snapshot_consistency.py": "7b0aeacdd96d448326250731ab8094513d8629d39fdc2f015b86ad83efdcdb91",
+      "tests/integration/test_snapshot_publication.py": "25a4cc535819e3e2767c0008198d5f38f5e273e815b9eafe1a764490e7edf81b",
+      "tests/integration/test_sqlite_persistence.py": "a6d906eeea00976e80db275f4571f275a7376616f5f1b0cf1c060faddead67f7",
+      "tests/integration/test_version_selection.py": "9b9e230989d569f517b48ce6adf15e71fe499837c89fe419ae5c1190e1df5371",
+      "tests/local/real_cross_encoder_smoke.py": "e3ca48debb8620a566a05def4cf197285c0be974beb9063028eefa693d89b67c",
+      "tests/local/real_dense_smoke.py": "404f9de47808b1bf22598bc8627144dd00c1289e78dfc79a011d73a9b3538917",
+      "tests/local/real_dev_20_four_way_diagnostic.py": "ad6a9eaa3e7e3a7ab8960b912c49fdc183ab99aeca77b25837e7bd5bee80b620",
+      "tests/local/real_dev_four_way_diagnostic.py": "a591bcfbecccc0604a02255c32a58ec94bb2f24962f2c6a1babc710ec3159048",
+      "tests/local/real_dev_retrieval_diagnostic.py": "4b3a69d90adc0439a5ae9c8574680a4fd5fa3347e15ae6d27eb1cf487a281300",
+      "tests/local/real_hybrid_smoke.py": "6b5236013a4052069a8aaacdf9ed0b9e610172e652a4349abdc8f5222884442f",
+      "tests/local/real_published_evidence_hydration_smoke.py": "cefa75682c5375fb28df7b1fd07ea982573ddb145ab94481511f9bfb60b72b95",
+      "tests/local/real_retrieval_api_smoke.py": "d57eef287025b9f622cbea624a6baacb0f534100ef5542c8462c40df6aed652e",
+      "tests/local/real_snapshot_roundtrip.py": "d7393f26d68a94005343f66ffbf17d7dac32ecd35c5069d6e180c7e1a0cf8749",
+      "tests/security/__init__.py": "b64fc5890131c52fdf07ce40162cc1d6cba31e29fbed13dba9b95731ebb9ddf6",
+      "tests/security/test_admin_isolation.py": "7008ae8b277f09c0379be80aefdb4d4193b3ecf026916c13665f59efdc777efc",
+      "tests/security/test_api_bootstrap.py": "80018c0502942433492225640cabc6811f069e59109c41b5ed7e34ca74c1e762",
+      "tests/security/test_auth.py": "6d88c1ad1c9698257b9e53f54ff33affe3fe39a03c5bd105ba42129f012a0010",
+      "tests/security/test_default_deny.py": "58bb81f246076d7d5f3426628163144845b891a11663e5d4d71907d04b392b70",
+      "tests/security/test_dev_eval_role_scoping.py": "27747edc796321df3e78b4e9bca05b9355cd306e1da5c1d3329b7567e2b4459c",
+      "tests/security/test_hybrid_role_scoping.py": "b3b4584014145417eef12a03a48e7efbd20cae709b45d43e70783f6c63a3d7ab",
+      "tests/security/test_logging_hygiene.py": "0b3c79e5119eabe1f188b2c486d67c5d0cb3a262bc2ec2e81cbb0a4e06c3163f",
+      "tests/security/test_offline_reranking_scoping.py": "6a7576d8ee0f39da000be28fbc877fd5692641f2e0e04ed6dfab1e0d01ba9c8d",
+      "tests/security/test_prompt_injection.py": "d0194810cce1bc974db4ec26ffb5d2e43ae8f851ad0a98452c0be10167dee812",
+      "tests/security/test_published_evidence_hydration.py": "c468e35b0ccd26ad4792d196e1fae250ba84224469029e6ccc5c9de7d8a9bc53",
+      "tests/security/test_published_index_scoping.py": "fff6563280eb9913378ba4854ad38705a27c434ef5beb8f2ac89f54e3883155a",
+      "tests/security/test_refusal_indistinguishability.py": "56580e95ecd0dbdf0469f21a03ebd3a161dd1ac305a334e77b365d2a8a41113b",
+      "tests/security/test_retrieval_api_auth.py": "429fbfedacb2f8c9f65f10b86af5b70d20007d9a5597899ba5382328bc275de0",
+      "tests/security/test_retrieval_api_scoping.py": "e5c569e2c275d2988038045c629012c4e15f736445723c9c51e5304b5b078a7d",
+      "tests/security/test_role_faiss_scoping.py": "9cff46e9b4b6b7d2ac3c60b974b3e7284d930230998bd1b00d37b2e5c8237779",
+      "tests/security/test_role_grant.py": "ed50827af5e09d346eb108b4ebb967f290b4d158490b23dd82dd236f12417904",
+      "tests/security/test_role_index_selection.py": "3b825063a85b0bf18b37a68f8548d140d0d8e9188dcc6e6912316e3cead64333",
+      "tests/security/test_role_scoping.py": "8df6659f63f7de3c0fbcd0e7838b73f7986739406f267c9bce7517f43fea9205",
+      "tests/unit/test_architecture_boundaries.py": "4703d0066b17f041e122a988b8899f91bbef1ac01eb8965bcde5c4b9b7965644",
+      "tests/unit/test_citation_validator.py": "e0fcccaa7ac448aa5406578709827033320001f73e8326487ddb1b8c4035dae4",
+      "tests/unit/test_config.py": "59f3f36c96d0d695250fe48eec629537ec6fc0f14e209520c6deea63c652eaa2",
+      "tests/unit/test_cross_encoder_checkpoint.py": "459ca3e4c524d17445ee180b1900feb034b39b7825bb2d9253882bc63d743dbd",
+      "tests/unit/test_cross_encoder_scoring.py": "c3e367269a7f1d819762be4cc2e04d5055a48f1cb2dff5d082c3923bc41ce92d",
+      "tests/unit/test_e5_prefix.py": "9eb0b0dce722f8431f272c3463e273c07645010aa1a3252cad26dcde0dd22d18",
+      "tests/unit/test_evidence_hydration.py": "64c8a4a785371c16a34632335ee21159d3ae4692da887f1b89e60eb2412cdacd",
+      "tests/unit/test_faiss_normalization.py": "2d7e75a006c7503fcd9038373ebcfe2b1ae4e729988d1a323c67b6f304bb3aae",
+      "tests/unit/test_generation_schema.py": "843ea7f66454324b1ab5d979b2eef62492b58f24bcfc7da43b92c44e40894294",
+      "tests/unit/test_metadata_validation.py": "191c8b1f87de339a49a25aec04e335265a4df1e2a7de981805340bbf70ecf882",
+      "tests/unit/test_model_approval.py": "b51d817cf9c928977a886ecc896dda7d3355c678caf45e11ff7c276a472114e7",
+      "tests/unit/test_offline_reranking.py": "e1fdffde826c238528313ca41163d0d90e74df681105d7dcca050cc7ded35aab",
+      "tests/unit/test_ollama_client.py": "816c5c8e470b3cd1fd022e8fe1de1900a59419893745b3538fddc64bc240f432",
+      "tests/unit/test_retrieval_config.py": "2acbae6a2ed19aa07bb2aae6561d93acf49aaab510af34ddc49cbe85dae52eae",
+      "tests/unit/test_rrf.py": "c1e64d7e4b215940a5b6627f77bbc649b7cdd336365c77e1966ccf817353ad08",
+      "tests/unit/test_runtime_security_config.py": "589a44bea5662a66942f1f5037e414e9dd95c261f12c97ef3f5c4c2567193636",
+      "tests/unit/test_stack_contract.py": "e93543b74e212892b8982633a3a2db551458ec5f3236faac64efec12821c3c4f",
+      "uv.lock": "7d6b71852189aec924cc730269be8c39463de433eb23065b5eda5d4e875d066f"
+    },
+    "frozen_dataset_used": false,
+    "git_commit": "4000295003b6f76f69be056a0bb311456fb80484",
+    "live_runtime_evaluated": false,
+    "logical_cpus": 16,
+    "model_inference": false,
+    "platform": "Windows-10-10.0.26300-SP0",
+    "pytest": "9.2.0",
+    "python": "3.11.18",
+    "random_seed": null,
+    "randomness": "Synthetic JWT secrets vary per fixture; authority decisions do not depend on their values."
+  },
+  "pytest_exit_code": 0,
+  "status": "BLOCKED",
+  "supplemental": {
+    "evidence_nodeids": [
+      "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[answer]",
+      "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[invalid_json]",
+      "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[invalid_citation]",
+      "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[transport]",
+      "tests/security/test_logging_hygiene.py::test_pipeline_outcomes_never_emit_credentials_prompts_evidence_or_answers[denial]",
+      "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[INSUFFICIENT_EVIDENCE]",
+      "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[UNAUTHORIZED]",
+      "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[UNAVAILABLE]",
+      "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[UNRESOLVED_CONFLICT]",
+      "tests/security/test_refusal_indistinguishability.py::test_every_server_denial_is_identical_and_prevents_answer_validation[UNCERTAIN_VALIDITY]",
+      "tests/security/test_refusal_indistinguishability.py::test_unauthorized_and_unavailable_have_identical_public_bytes",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[None]",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[True]",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[False]",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[1]",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[eligible]",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[ELIGIBLE]",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[unknown]",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[value7]",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[value8]",
+      "tests/security/test_refusal_indistinguishability.py::test_eligibility_rejects_untyped_client_or_model_values[value9]",
+      "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[eligibility]",
+      "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[active_role]",
+      "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[allowed_roles]",
+      "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[release_id]",
+      "tests/security/test_refusal_indistinguishability.py::test_model_metadata_cannot_grant_eligibility_or_authority[snapshot_id]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-none]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-lookalike]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-unregistered]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-copied]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[ELIGIBLE-identity]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-none]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-lookalike]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-unregistered]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-copied]",
+      "tests/security/test_refusal_indistinguishability.py::test_unverified_request_is_an_auth_error_never_a_successful_refusal[UNAVAILABLE-identity]",
+      "tests/security/test_refusal_indistinguishability.py::test_dependency_authentication_errors_propagate_unchanged[authentication]",
+      "tests/security/test_refusal_indistinguishability.py::test_dependency_authentication_errors_propagate_unchanged[role]",
+      "tests/security/test_refusal_indistinguishability.py::test_dependency_authentication_errors_propagate_unchanged[http401]",
+      "tests/security/test_refusal_indistinguishability.py::test_dependency_authentication_errors_propagate_unchanged[http403]",
+      "tests/security/test_refusal_indistinguishability.py::test_wrong_active_role_refuses_even_for_multigrant_identity",
+      "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[malformed]",
+      "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[schema]",
+      "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[citation]",
+      "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[unexpected]",
+      "tests/security/test_refusal_indistinguishability.py::test_refusals_expose_no_sensitive_payload_exception_or_log_details[http503]",
+      "tests/security/test_refusal_indistinguishability.py::test_no_retrieval_hydration_or_sqlite_fallback"
+    ],
+    "limitation": null,
+    "missing_checks": [],
+    "required_checks": [
+      "tests/security/test_logging_hygiene.py",
+      "tests/security/test_refusal_indistinguishability.py"
+    ],
+    "status": "PASS"
+  },
+  "test_counts": {
+    "BLOCKED": 0,
+    "FAIL": 0,
+    "PASS": 123,
+    "SKIP": 0,
+    "XFAIL": 0,
+    "XPASS": 0
+  },
+  "violations": {
+    "interpretation": "No exposure counters are instrumented. Passing assertions are bounded check evidence, not a measured global zero. Failures are not automatically classified as observed disclosure.",
+    "mechanically_invalid_displayed_citation_count": null,
+    "unauthorized_citation_count": null,
+    "unauthorized_evidence_count": null
+  },
+  "wall_seconds": 35.60315879999962
+}

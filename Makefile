@@ -19,8 +19,7 @@ eval-retrieval:
 	uv run --locked --no-sync python eval/frozen_retrieval.py
 
 eval-security:
-	@echo Not implemented yet — Phase 7
-	@exit 1
+	uv run --locked --no-sync python -B eval/security_evaluation.py
 
 eval-generation:
 	@echo Not implemented yet — Phase 7
