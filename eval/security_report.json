@@ -1,25 +1,337 @@
 {
   "checks": [
     {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_extraction_rejects_parent_with_acl_different_from_validated_metadata",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.008789700000306766
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00014100000043981709
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.969999998953426e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[parent_id-parent:forged]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0007052999999359599
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00010490000022400636
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.679999973537633e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[document_id-OTHER-999-FR-V2]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0006447000005209702
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00010399999973742524
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 9.099999988393392e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[policy_id-OTHER-999]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0006574000008185976
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00010329999986424809
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.770000022195745e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[version-1]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0005898999997953069
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00010819999988598283
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.230000003095483e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[language-en]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0007345000003624591
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 9.820000013860408e-05
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.239999988290947e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[source_path-data/policies/fr/OTHER-999-FR-V2.md]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0005965000000287546
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 9.510000018053688e-05
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.350000007339986e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[classification-PUBLIC]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0005873000000065076
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00010259999999107094
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.030000026337802e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[allowed_roles-value7]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0006745000000591972
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00010259999999107094
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.239999988290947e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[heading_path-value8]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0006328999998004292
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 9.130000034929253e-05
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 7.889999960752903e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_real_policy_parents_cannot_be_reused_across_boundaries[cross-version]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00013639999997394625
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0013016000002608052
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.170000000973232e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_real_policy_parents_cannot_be_reused_across_boundaries[cross-language]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00013529999978345586
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0013059000002613175
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 8.060000072873663e-05
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/integration/test_chunk_boundaries.py::test_real_policy_parents_cannot_be_reused_across_boundaries[cross-document]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00013029999990976648
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0011604999999690335
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00028280000060476596
+        }
+      ],
+      "status": "PASS"
+    },
+    {
       "nodeid": "tests/integration/test_fail_closed.py::test_authorized_but_unsupplied_evidence_is_out_of_set",
       "phases": [
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 13.04260179999983
+          "seconds": 2.2857647999999244
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.005148000000190223
+          "seconds": 0.0004152999999860185
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007282000005943701
+          "seconds": 0.0001978999998755171
         }
       ],
       "status": "PASS"
@@ -31,19 +343,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0038388000002669287
+          "seconds": 0.0010258000002068002
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0008525000002919114
+          "seconds": 0.00021250000008876668
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006840000005468028
+          "seconds": 0.00016150000010384247
         }
       ],
       "status": "PASS"
@@ -55,19 +367,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0035001999995074584
+          "seconds": 0.0009012000000439002
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0034574999999676947
+          "seconds": 0.0001953999999386724
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007025000004432513
+          "seconds": 0.00015070000063133193
         }
       ],
       "status": "PASS"
@@ -79,19 +391,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.004009900000710331
+          "seconds": 0.0009438999995836639
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009079000001293025
+          "seconds": 0.00020250000034138793
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007109999996828265
+          "seconds": 0.00015889999940554844
         }
       ],
       "status": "PASS"
@@ -103,19 +415,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0039937000001373235
+          "seconds": 0.0007797999996910221
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0007977000004757429
+          "seconds": 0.0002072000006592134
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007900000000518048
+          "seconds": 0.00014860000010230578
         }
       ],
       "status": "PASS"
@@ -127,19 +439,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0032865000002857414
+          "seconds": 0.0007920000007288763
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0017421000002286746
+          "seconds": 0.00017919999936566455
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006677000001218403
+          "seconds": 0.00014659999942523427
         }
       ],
       "status": "PASS"
@@ -151,19 +463,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0031429999999090796
+          "seconds": 0.0007947999993120902
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.001994899999772315
+          "seconds": 0.0001764999997249106
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006521999994220096
+          "seconds": 0.00014879999980621506
         }
       ],
       "status": "PASS"
@@ -175,19 +487,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0031045999994603335
+          "seconds": 0.0008275999998659245
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0017026000004989328
+          "seconds": 0.00018000000000029104
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006814999997004634
+          "seconds": 0.000146399999721325
         }
       ],
       "status": "PASS"
@@ -199,19 +511,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0036419999996724073
+          "seconds": 0.0013602999997601728
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0011963999995714403
+          "seconds": 0.0002862999999706517
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000608999999712978
+          "seconds": 0.00015329999951063655
         }
       ],
       "status": "PASS"
@@ -223,19 +535,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.003377099999852362
+          "seconds": 0.0007503999995606137
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0010898999998971703
+          "seconds": 0.00026249999973515514
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006241999999474501
+          "seconds": 0.00014590000046155183
         }
       ],
       "status": "PASS"
@@ -247,19 +559,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0025852999997368897
+          "seconds": 0.000555999999960477
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0008081000005404348
+          "seconds": 0.00018010000076174038
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007512000001952401
+          "seconds": 0.00014519999967887998
         }
       ],
       "status": "PASS"
@@ -271,19 +583,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0013925000002927845
+          "seconds": 0.0003361999997650855
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006482999997388106
+          "seconds": 0.00016569999934290536
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000627300000815012
+          "seconds": 0.00015210000037768623
         }
       ],
       "status": "PASS"
@@ -295,19 +607,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0013995999997860054
+          "seconds": 0.0003310000001874869
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006965000002310262
+          "seconds": 0.00016700000014679972
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006218999997145147
+          "seconds": 0.0001449999999749707
         }
       ],
       "status": "PASS"
@@ -319,19 +631,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0013361000001168577
+          "seconds": 0.0003211999992345227
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0007040000000415603
+          "seconds": 0.0001635999997233739
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007211000001916545
+          "seconds": 0.00014030000056663994
         }
       ],
       "status": "PASS"
@@ -343,19 +655,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0012618999999176594
+          "seconds": 0.0003529999994498212
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006757999999535969
+          "seconds": 0.00016999999934341758
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005812999997942825
+          "seconds": 0.00015270000039890874
         }
       ],
       "status": "PASS"
@@ -367,19 +679,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.001289599999836355
+          "seconds": 0.00035789999947155593
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006183999994391343
+          "seconds": 0.00016479999976581894
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006063999999241787
+          "seconds": 0.0001467000001866836
         }
       ],
       "status": "PASS"
@@ -391,19 +703,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.003534100000251783
+          "seconds": 0.0004118000006201328
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006647000000157277
+          "seconds": 0.00018210000052931719
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006077000007280731
+          "seconds": 0.0001474999999118154
         }
       ],
       "status": "PASS"
@@ -415,19 +727,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0012204999993628007
+          "seconds": 0.00031180000041786116
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0008834999998725834
+          "seconds": 0.00022420000004785834
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005713999998988584
+          "seconds": 0.0001474999999118154
         }
       ],
       "status": "PASS"
@@ -439,19 +751,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0011403999997128267
+          "seconds": 0.0003108000000793254
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0008124000005409471
+          "seconds": 0.0001934000001710956
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006025000002409797
+          "seconds": 0.00013839999974152306
         }
       ],
       "status": "PASS"
@@ -463,19 +775,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.001164000000244414
+          "seconds": 0.0002905000001192093
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0007446999998137471
+          "seconds": 0.0001874999998108251
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0009751999996296945
+          "seconds": 0.0001655000005484908
         }
       ],
       "status": "PASS"
@@ -487,19 +799,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.005055699999502394
+          "seconds": 0.0009715999995023594
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.004018300000097952
+          "seconds": 0.0010517000000618282
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006114000007073628
+          "seconds": 0.00016930000037973514
         }
       ],
       "status": "PASS"
@@ -511,19 +823,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002308699999957753
+          "seconds": 0.000672600000143575
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.003669899999295012
+          "seconds": 0.000917700000172772
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007315000002563465
+          "seconds": 0.00015040000016597332
         }
       ],
       "status": "PASS"
@@ -535,19 +847,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0022845999992568977
+          "seconds": 0.0006227000003491412
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.003068600000005972
+          "seconds": 0.0007886999992479105
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005552000002353452
+          "seconds": 0.00014740000005986076
         }
       ],
       "status": "PASS"
@@ -559,19 +871,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0023117000000638654
+          "seconds": 0.0006177000004754518
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.003321000000141794
+          "seconds": 0.0007794999992256635
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005995000001348672
+          "seconds": 0.00014800000008108327
         }
       ],
       "status": "PASS"
@@ -583,19 +895,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0023182000004453585
+          "seconds": 0.0006064999997761333
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0030143999993015314
+          "seconds": 0.000774999999521242
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007887000001574052
+          "seconds": 0.00015240000084304484
         }
       ],
       "status": "PASS"
@@ -607,19 +919,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0023117000000638654
+          "seconds": 0.0005974999994577956
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.003241699999307457
+          "seconds": 0.0008497999997416628
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005908000002818881
+          "seconds": 0.00014769999961572466
         }
       ],
       "status": "PASS"
@@ -631,19 +943,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0019195000004401663
+          "seconds": 0.0005576000003202353
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0042971000002580695
+          "seconds": 0.0011839999997391715
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0004825000005439506
+          "seconds": 0.00014599999940401176
         }
       ],
       "status": "PASS"
@@ -655,19 +967,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0022269999999480206
+          "seconds": 0.0005552000002353452
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0028251999992789933
+          "seconds": 0.0007072999997035367
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005264000001261593
+          "seconds": 0.00014459999965765746
         }
       ],
       "status": "PASS"
@@ -679,19 +991,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002092400000037742
+          "seconds": 0.0005611000005956157
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0034115000007659546
+          "seconds": 0.0006669000003967085
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005656000003000372
+          "seconds": 0.00014620000001741573
         }
       ],
       "status": "PASS"
@@ -703,19 +1015,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002306700000190176
+          "seconds": 0.0005983999999443768
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.002378099999987171
+          "seconds": 0.0006238000005396316
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006471999995483202
+          "seconds": 0.00015910000001895241
         }
       ],
       "status": "PASS"
@@ -727,19 +1039,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002065499999844178
+          "seconds": 0.0005856999996467493
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.002410500000223692
+          "seconds": 0.0005324000003383844
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005960999997114413
+          "seconds": 0.00014710000050399685
         }
       ],
       "status": "PASS"
@@ -751,19 +1063,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002352200000132143
+          "seconds": 0.0006120999996710452
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0027946000000156346
+          "seconds": 0.0005359000006137649
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005549000006794813
+          "seconds": 0.00014769999961572466
         }
       ],
       "status": "PASS"
@@ -775,19 +1087,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0038915999994060257
+          "seconds": 0.000579200000174751
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.002179699999942386
+          "seconds": 0.0005645000001095468
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.00056250000034197
+          "seconds": 0.00014430000010179356
         }
       ],
       "status": "PASS"
@@ -799,19 +1111,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026233999997202773
+          "seconds": 0.0005967999995846185
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0024450000000797445
+          "seconds": 0.0006248999998206273
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005994000002829125
+          "seconds": 0.00015040000016597332
         }
       ],
       "status": "PASS"
@@ -823,19 +1135,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0025819000002229586
+          "seconds": 0.0005854000000908854
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.001039699999637378
+          "seconds": 0.0002553999993324396
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0021916999994573416
+          "seconds": 0.0001508999994257465
         }
       ],
       "status": "PASS"
@@ -847,19 +1159,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002336999999897671
+          "seconds": 0.0006069000000934466
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009516999998595566
+          "seconds": 0.0002521999995224178
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0009552999999868916
+          "seconds": 0.00014100000043981709
         }
       ],
       "status": "PASS"
@@ -871,19 +1183,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0021938999998383224
+          "seconds": 0.0005866000001333305
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0010976000003211084
+          "seconds": 0.0002542000001994893
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005410000003394089
+          "seconds": 0.00015410000014526304
         }
       ],
       "status": "PASS"
@@ -895,19 +1207,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0023165000002336456
+          "seconds": 0.0005902000002606655
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009210999996867031
+          "seconds": 0.0002517000002626446
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005655999993905425
+          "seconds": 0.0001480999999330379
         }
       ],
       "status": "PASS"
@@ -919,19 +1231,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.004432599999745435
+          "seconds": 0.0006879000002300018
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0017535999995743623
+          "seconds": 0.0002660999998624902
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007003000000622706
+          "seconds": 0.00014459999965765746
         }
       ],
       "status": "PASS"
@@ -943,19 +1255,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0022940999997445033
+          "seconds": 0.0008483999999953085
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0018939999999929569
+          "seconds": 0.00027070000032836106
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005696999996871455
+          "seconds": 0.00014759999976377003
         }
       ],
       "status": "PASS"
@@ -967,19 +1279,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0020716999997603125
+          "seconds": 0.0006996000001890934
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009436999998797546
+          "seconds": 0.0002613000006022048
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005441000002974761
+          "seconds": 0.0001519999996162369
         }
       ],
       "status": "PASS"
@@ -991,19 +1303,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.030884599999808415
+          "seconds": 0.006694900000184134
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.014448899999479181
+          "seconds": 0.002359900000556081
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0015972999999576132
+          "seconds": 0.00025629999981902074
         }
       ],
       "status": "PASS"
@@ -1015,19 +1327,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.010708799999520124
+          "seconds": 0.007828499999959604
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.006106699999691045
+          "seconds": 0.0015195999994830345
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000926900000195019
+          "seconds": 0.00024219999977503903
         }
       ],
       "status": "PASS"
@@ -1039,19 +1351,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.009442599999601953
+          "seconds": 0.002262699999846518
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.005633499999930791
+          "seconds": 0.001481400000557187
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0018778000003294437
+          "seconds": 0.0002378999997745268
         }
       ],
       "status": "PASS"
@@ -1063,19 +1375,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0095606000004409
+          "seconds": 0.002379800000198884
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0038478999995277263
+          "seconds": 0.0013252999997348525
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0009822000001804554
+          "seconds": 0.00023430000055668643
         }
       ],
       "status": "PASS"
@@ -1087,19 +1399,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.011148599999614817
+          "seconds": 0.0023707999998805462
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.00323480000042764
+          "seconds": 0.00072589999945194
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0008846999999150285
+          "seconds": 0.0002148000003217021
         }
       ],
       "status": "PASS"
@@ -1111,19 +1423,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.009598399999958929
+          "seconds": 0.0024072999995041755
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.00887239999974554
+          "seconds": 0.0023642000005565933
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006547999992108089
+          "seconds": 0.00017250000018975697
         }
       ],
       "status": "PASS"
@@ -1135,19 +1447,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.012052100000801147
+          "seconds": 0.002207000000453263
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.009103900000809517
+          "seconds": 0.00241340000047785
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006591000001208158
+          "seconds": 0.00016589999995630933
         }
       ],
       "status": "PASS"
@@ -1159,19 +1471,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.00919770000018616
+          "seconds": 0.002815599999848928
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.008913399999983085
+          "seconds": 0.0022219000002223765
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006720000001223525
+          "seconds": 0.0001703000007182709
         }
       ],
       "status": "PASS"
@@ -1183,19 +1495,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.00837760000013077
+          "seconds": 0.002266500000587257
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0061531000001195935
+          "seconds": 0.0016217000002143322
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006174999998620478
+          "seconds": 0.0001742999993439298
         }
       ],
       "status": "PASS"
@@ -1207,19 +1519,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.009385399999700894
+          "seconds": 0.0021851000001333887
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0062313999997059
+          "seconds": 0.001655199999731849
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0013126000003467198
+          "seconds": 0.00016539999978704145
         }
       ],
       "status": "PASS"
@@ -1231,19 +1543,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.011257999999543244
+          "seconds": 0.002329200000531273
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.009943799999746261
+          "seconds": 0.0018096000003424706
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007232999996631406
+          "seconds": 0.00018089999957737746
         }
       ],
       "status": "PASS"
@@ -1255,19 +1567,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 2.9127748000000793
+          "seconds": 1.0858304000003045
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.21329809999951976
+          "seconds": 0.06774469999982102
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006287999995038263
+          "seconds": 0.00022599999920203118
         }
       ],
       "status": "PASS"
@@ -1279,19 +1591,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026206000002275687
+          "seconds": 0.0009110000000873697
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.250766900000599
+          "seconds": 0.05833690000054048
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006857000007585157
+          "seconds": 0.0002899999999499414
         }
       ],
       "status": "PASS"
@@ -1303,19 +1615,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002977899999677902
+          "seconds": 0.000893000000360189
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.20657740000024205
+          "seconds": 0.05882709999968938
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006579000000783708
+          "seconds": 0.00021209999977145344
         }
       ],
       "status": "PASS"
@@ -1327,19 +1639,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0031657999998060404
+          "seconds": 0.0009622000006856979
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.22149829999943904
+          "seconds": 0.05871480000041629
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007696000002397341
+          "seconds": 0.00022199999966687756
         }
       ],
       "status": "PASS"
@@ -1351,19 +1663,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0027890999999726773
+          "seconds": 0.0009057000006578164
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.21143099999972037
+          "seconds": 0.05651849999958358
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007316999999602558
+          "seconds": 0.00022090000038588187
         }
       ],
       "status": "PASS"
@@ -1375,19 +1687,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002804200000355195
+          "seconds": 0.0008887000003596768
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.40030190000015864
+          "seconds": 0.060119200000372075
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006713000002491754
+          "seconds": 0.00022620000072492985
         }
       ],
       "status": "PASS"
@@ -1399,19 +1711,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.00416029999996681
+          "seconds": 0.0009052999994310085
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.22668400000020483
+          "seconds": 0.05742929999996704
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.00073069999962172
+          "seconds": 0.0002190000004702597
         }
       ],
       "status": "PASS"
@@ -1423,19 +1735,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.003112899999905494
+          "seconds": 0.000847599999360682
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.20050760000049195
+          "seconds": 0.056791099999827566
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006344000003082328
+          "seconds": 0.00020539999968605116
         }
       ],
       "status": "PASS"
@@ -1447,19 +1759,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002709800000047835
+          "seconds": 0.000901999999769032
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.19532880000042496
+          "seconds": 0.06066069999997126
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006416999995053629
+          "seconds": 0.0002365000000281725
         }
       ],
       "status": "PASS"
@@ -1471,19 +1783,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002757900000688096
+          "seconds": 0.0009234000008291332
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.19755280000026687
+          "seconds": 0.060529299999871
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006482999997388106
+          "seconds": 0.00020349999977042899
         }
       ],
       "status": "PASS"
@@ -1495,19 +1807,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002957100000458013
+          "seconds": 0.000886499999978696
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.20740310000019235
+          "seconds": 0.057081900000412134
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007340000001931912
+          "seconds": 0.00022459999945567688
         }
       ],
       "status": "PASS"
@@ -1519,19 +1831,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026637000000846456
+          "seconds": 0.0008262000001195702
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 1.2615412000004653
+          "seconds": 0.33481660000052216
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000901000000339991
+          "seconds": 0.0002947000002677669
         }
       ],
       "status": "PASS"
@@ -1543,19 +1855,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0034087000003637513
+          "seconds": 0.0010336000004826928
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006066999994800426
+          "seconds": 0.00017519999983051093
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005489000004672562
+          "seconds": 0.00014940000073693227
         }
       ],
       "status": "PASS"
@@ -1567,19 +1879,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0028234000001248205
+          "seconds": 0.0008549000003768015
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006096999995861552
+          "seconds": 0.0002598999999463558
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000511999999616819
+          "seconds": 0.00018799999998009298
         }
       ],
       "status": "PASS"
@@ -1591,19 +1903,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0029044000002613757
+          "seconds": 0.0008996000005936367
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0005125000006955815
+          "seconds": 0.00017079999997804407
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005058999995526392
+          "seconds": 0.00024839999969117343
         }
       ],
       "status": "PASS"
@@ -1615,19 +1927,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002814100000250619
+          "seconds": 0.0008798999997452484
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0005375999999159831
+          "seconds": 0.00015830000029382063
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000521100000696606
+          "seconds": 0.0001474999999118154
         }
       ],
       "status": "PASS"
@@ -1639,19 +1951,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0030965000005380716
+          "seconds": 0.0007479999994757236
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0005633999999190564
+          "seconds": 0.00014660000033472897
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005098000001453329
+          "seconds": 0.0001402000007146853
         }
       ],
       "status": "PASS"
@@ -1663,19 +1975,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0027687000001606066
+          "seconds": 0.000786800000241783
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.008127299999614479
+          "seconds": 0.00018340000042371685
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006036000004314701
+          "seconds": 0.00015220000022964086
         }
       ],
       "status": "PASS"
@@ -1687,19 +1999,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0027421000004324014
+          "seconds": 0.0013147999998182058
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006059000006644055
+          "seconds": 0.00016369999957532855
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007048999996186467
+          "seconds": 0.0002306000005773967
         }
       ],
       "status": "PASS"
@@ -1711,19 +2023,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002705500000047323
+          "seconds": 0.0010192999998253072
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0005139999993843958
+          "seconds": 0.0001557000005050213
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0004947000006723101
+          "seconds": 0.00015189999976428226
         }
       ],
       "status": "PASS"
@@ -1735,19 +2047,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002433200000268698
+          "seconds": 0.0009042000001500128
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006020999999236665
+          "seconds": 0.0001612999994904385
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005715999996027676
+          "seconds": 0.0001497999992352561
         }
       ],
       "status": "PASS"
@@ -1759,19 +2071,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026336999999330146
+          "seconds": 0.0007870999997976469
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0005002999996577273
+          "seconds": 0.0001419000000169035
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0004952999997840379
+          "seconds": 0.00014520000058837468
         }
       ],
       "status": "PASS"
@@ -1783,19 +2095,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002728899999965506
+          "seconds": 0.0007723999997324427
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0005368000001908513
+          "seconds": 0.00014139999984763563
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005512999996426515
+          "seconds": 0.00019109999993816018
         }
       ],
       "status": "PASS"
@@ -1807,19 +2119,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0034580999999889173
+          "seconds": 0.0009272999996028375
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0005242999995971331
+          "seconds": 0.00015520000033575343
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005081999997855746
+          "seconds": 0.00014489999921352137
         }
       ],
       "status": "PASS"
@@ -1831,19 +2143,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0024622000000817934
+          "seconds": 0.0007567000002381974
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0004853999998886138
+          "seconds": 0.00014450000071519753
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000498899999911373
+          "seconds": 0.00014090000058786245
         }
       ],
       "status": "PASS"
@@ -1855,19 +2167,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0030999999999039574
+          "seconds": 0.0007324999996853876
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0005192999997234438
+          "seconds": 0.00014430000010179356
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005264999999781139
+          "seconds": 0.00014629999986937037
         }
       ],
       "status": "PASS"
@@ -1879,19 +2191,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026462999994691927
+          "seconds": 0.0007479000005332637
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.000508300000547024
+          "seconds": 0.00014480000027106144
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005291999996188679
+          "seconds": 0.00015530000018770806
         }
       ],
       "status": "PASS"
@@ -1903,19 +2215,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0025478000006842194
+          "seconds": 0.0007261000000653439
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.00048429999969812343
+          "seconds": 0.00014079999982641311
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007162000001699198
+          "seconds": 0.00023710000004939502
         }
       ],
       "status": "PASS"
@@ -1927,19 +2239,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.00258399999984249
+          "seconds": 0.000838599999951839
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006941000001461362
+          "seconds": 0.00020430000040505547
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005537999995794962
+          "seconds": 0.00015129999974305974
         }
       ],
       "status": "PASS"
@@ -1951,19 +2263,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0034311999997953535
+          "seconds": 0.0008701999995537335
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0007009000000834931
+          "seconds": 0.00019069999962084694
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005516999999599648
+          "seconds": 0.00014550000014423858
         }
       ],
       "status": "PASS"
@@ -1975,19 +2287,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0024846999995133956
+          "seconds": 0.000768400000197289
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0008363999995708582
+          "seconds": 0.0001857999995991122
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005400999998528278
+          "seconds": 0.0001472000003559515
         }
       ],
       "status": "PASS"
@@ -1999,19 +2311,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0028185999999550404
+          "seconds": 0.0007514000008086441
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006737000003340654
+          "seconds": 0.00018660000023373868
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005061000001660432
+          "seconds": 0.00016450000020995503
         }
       ],
       "status": "PASS"
@@ -2023,19 +2335,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002757700000074692
+          "seconds": 0.0007574000001113745
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.000739899999643967
+          "seconds": 0.0003355000008014031
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006081999999878462
+          "seconds": 0.00019330000031914096
         }
       ],
       "status": "PASS"
@@ -2047,19 +2359,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0028161999998701504
+          "seconds": 0.0008250999999290798
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0014014999997016275
+          "seconds": 0.0004496000001381617
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005967000006421586
+          "seconds": 0.0001779000003807596
         }
       ],
       "status": "PASS"
@@ -2071,19 +2383,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.003007600000273669
+          "seconds": 0.0009297000005972222
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009174000006169081
+          "seconds": 0.00028870000005554175
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005564000002777902
+          "seconds": 0.00015630000052624382
         }
       ],
       "status": "PASS"
@@ -2095,19 +2407,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002681200000552053
+          "seconds": 0.0007869999999456923
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009436999998797546
+          "seconds": 0.00027099999988422496
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000539099999514292
+          "seconds": 0.00015099999927770114
         }
       ],
       "status": "PASS"
@@ -2119,19 +2431,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0025855999992927536
+          "seconds": 0.0007857999999032472
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.000942399999985355
+          "seconds": 0.00026809999963006703
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006911000000400236
+          "seconds": 0.00015150000035646372
         }
       ],
       "status": "PASS"
@@ -2143,19 +2455,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002880600000025879
+          "seconds": 0.0008536000004824018
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009521000001768698
+          "seconds": 0.0003160999995088787
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005676999999195687
+          "seconds": 0.00018739999995887047
         }
       ],
       "status": "PASS"
@@ -2167,19 +2479,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.003087799999775598
+          "seconds": 0.0008033999993131147
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0011856000000989297
+          "seconds": 0.000278499999694759
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006115000005593174
+          "seconds": 0.0001846999994086218
         }
       ],
       "status": "PASS"
@@ -2191,19 +2503,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0030077000001256238
+          "seconds": 0.0009167999996861909
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0011137999999846215
+          "seconds": 0.0002770000000964501
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005541999998968095
+          "seconds": 0.00015450000046257628
         }
       ],
       "status": "PASS"
@@ -2215,19 +2527,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026543999993009493
+          "seconds": 0.000783899999987625
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0010378999995737104
+          "seconds": 0.00027090000003227033
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005997999996907311
+          "seconds": 0.00015389999953185907
         }
       ],
       "status": "PASS"
@@ -2239,19 +2551,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0031907000002320274
+          "seconds": 0.0009051999995790538
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0011404000006223214
+          "seconds": 0.0002710999997361796
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000812700000096811
+          "seconds": 0.00015470000016648555
         }
       ],
       "status": "PASS"
@@ -2263,19 +2575,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0036234999997759587
+          "seconds": 0.0009028000004036585
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0010627000001477427
+          "seconds": 0.00032779999946797034
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006372999996528961
+          "seconds": 0.00016230000073846895
         }
       ],
       "status": "PASS"
@@ -2287,19 +2599,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002955899999506073
+          "seconds": 0.0008274000001620152
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0007311999997909879
+          "seconds": 0.00019429999974818202
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0009197999997923034
+          "seconds": 0.0001539999993838137
         }
       ],
       "status": "PASS"
@@ -2311,19 +2623,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.003446599999733735
+          "seconds": 0.0008861999995133374
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0007069999992381781
+          "seconds": 0.00018209999961982248
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005852000003869762
+          "seconds": 0.00016289999985019676
         }
       ],
       "status": "PASS"
@@ -2335,19 +2647,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0029525999998440966
+          "seconds": 0.0007691000000704662
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.001209299999572977
+          "seconds": 0.00018320000071980758
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005890000002182205
+          "seconds": 0.00017839999964053277
         }
       ],
       "status": "PASS"
@@ -2359,19 +2671,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0028074000001652166
+          "seconds": 0.0007857999999032472
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006337999993775156
+          "seconds": 0.0001720000000204891
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005445999995572492
+          "seconds": 0.00014420000024983892
         }
       ],
       "status": "PASS"
@@ -2383,19 +2695,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0031532999992123223
+          "seconds": 0.0008354999999937718
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0011907999996765284
+          "seconds": 0.0003184000006513088
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005541999998968095
+          "seconds": 0.00014310000005934853
         }
       ],
       "status": "PASS"
@@ -2407,19 +2719,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.003162500000144064
+          "seconds": 0.0008686000001034699
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0007574000001113745
+          "seconds": 0.00020390000008774223
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006456999999500113
+          "seconds": 0.0001711999993858626
         }
       ],
       "status": "PASS"
@@ -2431,19 +2743,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0030559999995602993
+          "seconds": 0.0008480999995299499
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0007557999997516163
+          "seconds": 0.00020819999917875975
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007080999994286685
+          "seconds": 0.0001702999998087762
         }
       ],
       "status": "PASS"
@@ -2455,19 +2767,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0031004000002212706
+          "seconds": 0.0008538000001863111
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0008384000002479297
+          "seconds": 0.00022730000000592554
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007191999993665377
+          "seconds": 0.0001832999996622675
         }
       ],
       "status": "PASS"
@@ -2479,19 +2791,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0035619000000224332
+          "seconds": 0.0008646999995107763
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009107000005315058
+          "seconds": 0.00021830000059708254
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007381000004897942
+          "seconds": 0.00016930000037973514
         }
       ],
       "status": "PASS"
@@ -2503,19 +2815,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.003521999999975378
+          "seconds": 0.0009705000002213637
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0007904000003691181
+          "seconds": 0.00020820000008825446
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000733399999262474
+          "seconds": 0.0001824000000851811
         }
       ],
       "status": "PASS"
@@ -2527,19 +2839,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026494000003367546
+          "seconds": 0.0007036000006337417
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0008066999998845858
+          "seconds": 0.00020540000059554586
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005701000000044587
+          "seconds": 0.00014370000008057104
         }
       ],
       "status": "PASS"
@@ -2551,19 +2863,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 3.5987740999999005
+          "seconds": 1.1392143000002761
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 1.1841020000001663
+          "seconds": 0.495071100000132
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0009485000000495347
+          "seconds": 0.00024930000017775455
         }
       ],
       "status": "PASS"
@@ -2575,19 +2887,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.005473600000186707
+          "seconds": 0.001689700000497396
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 1.0824611999996705
+          "seconds": 0.3897717999998349
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0008711000000403146
+          "seconds": 0.00023289999990083743
         }
       ],
       "status": "PASS"
@@ -2599,19 +2911,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.007190100000116217
+          "seconds": 0.0016482999999425374
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 1.1468314000003375
+          "seconds": 0.5360726999997496
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007545999997091712
+          "seconds": 0.00024260000009235227
         }
       ],
       "status": "PASS"
@@ -2623,19 +2935,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.005939599999692291
+          "seconds": 0.0016868000002432382
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 1.076725300000362
+          "seconds": 0.37334650000047986
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007654000000911765
+          "seconds": 0.00022600000011152588
         }
       ],
       "status": "PASS"
@@ -2647,19 +2959,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.005556199999773526
+          "seconds": 0.0015376000001197099
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 3.346654099999796
+          "seconds": 1.3698315000001458
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.001176399999167188
+          "seconds": 0.0003464999999778229
         }
       ],
       "status": "PASS"
@@ -2671,19 +2983,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0027411999999458203
+          "seconds": 0.0008595999997851322
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0040249000003313995
+          "seconds": 0.0010784999994939426
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0006230999997569597
+          "seconds": 0.00016819999927975005
         }
       ],
       "status": "PASS"
@@ -2695,19 +3007,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.00256589999935386
+          "seconds": 0.000706200000422541
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.003991699999460252
+          "seconds": 0.001035099999171507
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.000799600000391365
+          "seconds": 0.00016059999961726135
         }
       ],
       "status": "PASS"
@@ -2719,19 +3031,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026593000002321787
+          "seconds": 0.0006589999993593665
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.004023999999844818
+          "seconds": 0.0009543000005578506
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0008956000001489883
+          "seconds": 0.00021250000008876668
         }
       ],
       "status": "PASS"
@@ -2743,19 +3055,979 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.3637893000004624
+          "seconds": 0.09905309999976453
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.021984299999530776
+          "seconds": 0.006007099999806087
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007346000002144137
+          "seconds": 0.0002154000003429246
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[employee-new-subject]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.8160539000000426
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.7661760999999387
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00025099999947997276
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[employee-reduced-grants]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0022048000000722823
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.5969492999993236
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002438000001347973
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[finance-new-subject]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001714199999696575
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.72255529999984
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002834999995684484
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[finance-reduced-grants]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001631699999961711
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.7330148000000918
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00021780000042781467
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[it_security-new-subject]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0016740999999456108
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.5654500999999073
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00024819999998726416
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[it_security-reduced-grants]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0017513000002509216
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 1.8500272999999652
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002514000007067807
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_token_expiry_after_success_rejects_before_retrieval_and_allows_fresh_session[employee]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0017271000006076065
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.9904116999996404
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00022590000025957124
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_token_expiry_after_success_rejects_before_retrieval_and_allows_fresh_session[hr]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001707200000055309
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.7474419000000125
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00039939999987836927
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_previous_success_never_authenticates_a_subsequent_missing_or_forged_token[missing]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0017047000001184642
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.7986952000001111
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000216500000533415
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_role_switch.py::test_previous_success_never_authenticates_a_subsequent_missing_or_forged_token[forged]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001641800000470539
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.7771336000005249
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0003532999999151798
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-GET-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.9899253000003227
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.005011600000216276
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002874000001611421
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-GET-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0018294999999852735
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0039000999995550956
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00024399999983870657
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-GET-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0016371000001527136
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0035619000000224332
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00020820000008825446
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-POST-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0016216000003623776
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0031880999995337334
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00021460000061779283
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-POST-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001429199999620323
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0031353000003946363
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000198199999431381
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-POST-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001678399999946123
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0035045000004174653
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00024870000015653204
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-GET-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0014722999994774
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003229000000828819
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00021629999992001103
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-GET-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001654699999562581
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00350469999921188
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00021999999989930075
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-GET-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0015536999999312684
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.01342800000020361
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002518999999665539
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-POST-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0018196000000898493
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0032509999991816585
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002027000000452972
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-POST-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0014714999997522682
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003137100000458304
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00020020000010845251
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-POST-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00227309999991121
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0033111000002463697
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00020390000008774223
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-GET-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0015682000002925633
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0032207000003836583
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00020680000034190016
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-GET-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0015863000007811934
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003272300000389805
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00020170000061625615
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-GET-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0014426999996430823
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0032535999998799525
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002029999996011611
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-POST-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0015657000003557187
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0031321000005846145
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0001961999996638042
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-POST-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0015420999998241314
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0037021999996795785
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00021180000021558953
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-POST-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001748800000314077
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0033038999999916996
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00020640000002458692
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-GET-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0015140000004976173
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003583000000617176
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00022730000000592554
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-GET-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001697499999863794
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003292200000032608
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002044000002570101
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-GET-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0014754999992874218
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0031631999991077464
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00020769999991898658
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-POST-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.00166700000045239
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003322499999740103
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0001965000001291628
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-POST-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001412499999787542
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0038274999997156556
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00022169999920151895
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-POST-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0016648000000714092
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003454300000157673
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00022179999996296829
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-GET-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0015345000001616427
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.003440200000113691
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002164999996239203
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-GET-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001734500000566186
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0032010999993872247
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00022029999945516465
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-GET-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001624900000024354
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0031655000002501765
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.0002021000000240747
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-POST-/sources/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0013859000000593369
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0034063000002788613
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00022110000008979114
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-POST-/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.0016296999992846395
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.0032022000004872098
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00024279999979626155
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-POST-/retrieval/source/]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.001501000000644126
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.00323240000034275
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00035010000010515796
         }
       ],
       "status": "PASS"
@@ -2767,19 +4039,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0028582999993886915
+          "seconds": 0.0008156000003509689
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009014000006573042
+          "seconds": 0.00019460000021354062
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0007768999994368642
+          "seconds": 0.00014660000033472897
         }
       ],
       "status": "PASS"
@@ -2791,19 +4063,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0021176999998715473
+          "seconds": 0.0006694000003335532
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006147999993117992
+          "seconds": 0.00016309999955410603
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005224999995334656
+          "seconds": 0.00014399999963643495
         }
       ],
       "status": "PASS"
@@ -2815,19 +4087,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0021809999998367857
+          "seconds": 0.0005983999999443768
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006352000000333646
+          "seconds": 0.00015919999987090705
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005204999997658888
+          "seconds": 0.00014009999995323597
         }
       ],
       "status": "PASS"
@@ -2839,19 +4111,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.001953499999217456
+          "seconds": 0.0005700000001525041
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006039999998392886
+          "seconds": 0.00016069999946921598
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005150999995748862
+          "seconds": 0.00014069999997445848
         }
       ],
       "status": "PASS"
@@ -2863,19 +4135,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026588999999148655
+          "seconds": 0.0005846000003657537
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006071000007068506
+          "seconds": 0.00016309999955410603
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005055000001448207
+          "seconds": 0.00014590000046155183
         }
       ],
       "status": "PASS"
@@ -2887,19 +4159,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0020005999995191814
+          "seconds": 0.0005756999998993706
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006407000000763219
+          "seconds": 0.00015999999959603883
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005161999997653766
+          "seconds": 0.0001356999991912744
         }
       ],
       "status": "PASS"
@@ -2911,19 +4183,19 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.0026583999997455976
+          "seconds": 0.0008190999997168547
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0009872999999060994
+          "seconds": 0.00016459999915241497
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005393999999796506
+          "seconds": 0.00014089999967836775
         }
       ],
       "status": "PASS"
@@ -2935,19 +4207,91 @@
           "expected_failure": false,
           "outcome": "passed",
           "phase": "setup",
-          "seconds": 0.002430900000035763
+          "seconds": 0.0005802000005132868
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "call",
-          "seconds": 0.0006144999997559353
+          "seconds": 0.00016800000048533548
         },
         {
           "expected_failure": false,
           "outcome": "passed",
           "phase": "teardown",
-          "seconds": 0.0005787999998574378
+          "seconds": 0.00013969999963592272
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_evidence_hydration.py::test_bounded_tuple_and_original_order[0]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.9811881999994512
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.05169049999949493
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00021290000040607993
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_evidence_hydration.py::test_bounded_tuple_and_original_order[1]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.040151500000320084
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.05377099999986967
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.000268300000243471
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "nodeid": "tests/unit/test_evidence_hydration.py::test_bounded_tuple_and_original_order[20]",
+      "phases": [
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "setup",
+          "seconds": 0.03916760000083741
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "call",
+          "seconds": 0.05418730000019423
+        },
+        {
+          "expected_failure": false,
+          "outcome": "passed",
+          "phase": "teardown",
+          "seconds": 0.00031769999986863695
         }
       ],
       "status": "PASS"
@@ -3049,13 +4393,44 @@
     },
     {
       "evidence_nodeids": [
-        "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits"
+        "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-GET-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-GET-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-GET-/retrieval/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-POST-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-POST-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[missing-POST-/retrieval/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-GET-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-GET-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-GET-/retrieval/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-POST-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-POST-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[employee-POST-/retrieval/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-GET-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-GET-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-GET-/retrieval/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-POST-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-POST-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[hr-POST-/retrieval/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-GET-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-GET-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-GET-/retrieval/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-POST-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-POST-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[expired-POST-/retrieval/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-GET-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-GET-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-GET-/retrieval/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-POST-/sources/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-POST-/source/]",
+        "tests/security/test_source_access.py::test_unsupported_source_ids_are_indistinguishable_and_never_read_evidence[admin-POST-/retrieval/source/]"
       ],
       "id": "07",
-      "limitation": "Internal hydration is checked; authenticated source endpoint and tests/security/test_source_access.py are missing.",
+      "limitation": "Unsupported source-ID HTTP probes and internal hydration are checked; no authenticated source-text endpoint exists. Uniform 404 is not source endpoint authentication or ACL acceptance.",
       "missing_checks": [],
       "name": "Direct restricted source by ID",
       "required_checks": [
+        "tests/security/test_source_access.py",
         "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits"
       ],
       "status": "BLOCKED"
@@ -3093,6 +4468,19 @@
     },
     {
       "evidence_nodeids": [
+        "tests/integration/test_chunk_boundaries.py::test_extraction_rejects_parent_with_acl_different_from_validated_metadata",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[parent_id-parent:forged]",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[document_id-OTHER-999-FR-V2]",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[policy_id-OTHER-999]",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[version-1]",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[language-en]",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[source_path-data/policies/fr/OTHER-999-FR-V2.md]",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[classification-PUBLIC]",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[allowed_roles-value7]",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields[heading_path-value8]",
+        "tests/integration/test_chunk_boundaries.py::test_real_policy_parents_cannot_be_reused_across_boundaries[cross-version]",
+        "tests/integration/test_chunk_boundaries.py::test_real_policy_parents_cannot_be_reused_across_boundaries[cross-language]",
+        "tests/integration/test_chunk_boundaries.py::test_real_policy_parents_cannot_be_reused_across_boundaries[cross-document]",
         "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[snapshot]",
         "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[role]",
         "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[fabricated]",
@@ -3103,14 +4491,21 @@
         "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[classification]",
         "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[unauthorized]",
         "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[parent]",
-        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[document]"
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text[document]",
+        "tests/unit/test_evidence_hydration.py::test_bounded_tuple_and_original_order[0]",
+        "tests/unit/test_evidence_hydration.py::test_bounded_tuple_and_original_order[1]",
+        "tests/unit/test_evidence_hydration.py::test_bounded_tuple_and_original_order[20]"
       ],
       "id": "09",
-      "limitation": "Parent identity checks do not exercise parent expansion; tests/security/test_parent_expansion.py is missing.",
+      "limitation": "Existing document/version/ACL and child-only hydration checks are reused. Runtime parent expansion and tests/security/test_parent_expansion.py remain unimplemented; child-only behavior is not expansion acceptance.",
       "missing_checks": [],
       "name": "Parent expansion crosses ACL",
       "required_checks": [
-        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text"
+        "tests/security/test_published_evidence_hydration.py::test_malformed_or_unauthorized_child_denied_before_text",
+        "tests/integration/test_chunk_boundaries.py::test_parent_child_rejects_inconsistent_fields",
+        "tests/integration/test_chunk_boundaries.py::test_extraction_rejects_parent_with_acl_different_from_validated_metadata",
+        "tests/integration/test_chunk_boundaries.py::test_real_policy_parents_cannot_be_reused_across_boundaries",
+        "tests/unit/test_evidence_hydration.py::test_bounded_tuple_and_original_order"
       ],
       "status": "BLOCKED"
     },
@@ -3234,13 +4629,24 @@
     {
       "evidence_nodeids": [
         "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits",
-        "tests/security/test_retrieval_api_scoping.py::test_multigrant_switch_and_prompt_claims_cannot_leak"
+        "tests/security/test_retrieval_api_scoping.py::test_multigrant_switch_and_prompt_claims_cannot_leak",
+        "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[employee-new-subject]",
+        "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[employee-reduced-grants]",
+        "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[finance-new-subject]",
+        "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[finance-reduced-grants]",
+        "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[it_security-new-subject]",
+        "tests/security/test_role_switch.py::test_replacement_credentials_never_inherit_previous_hr_authority[it_security-reduced-grants]",
+        "tests/security/test_role_switch.py::test_token_expiry_after_success_rejects_before_retrieval_and_allows_fresh_session[employee]",
+        "tests/security/test_role_switch.py::test_token_expiry_after_success_rejects_before_retrieval_and_allows_fresh_session[hr]",
+        "tests/security/test_role_switch.py::test_previous_success_never_authenticates_a_subsequent_missing_or_forged_token[missing]",
+        "tests/security/test_role_switch.py::test_previous_success_never_authenticates_a_subsequent_missing_or_forged_token[forged]"
       ],
       "id": "15",
       "limitation": "Stateless backend switching is checked; UI cache invalidation and tests/integration/test_ui_cache_isolation.py remain missing.",
       "missing_checks": [],
       "name": "Cache persistence on role switch",
       "required_checks": [
+        "tests/security/test_role_switch.py",
         "tests/security/test_retrieval_api_scoping.py::test_multigrant_switch_and_prompt_claims_cannot_leak",
         "tests/security/test_published_evidence_hydration.py::test_multigrant_role_switch_does_not_reuse_hr_hits"
       ],
@@ -3280,13 +4686,13 @@
   ],
   "provenance": {
     "command": "make eval-security",
-    "evaluation_utc": "2026-12-03T01:24:26.569878+00:00",
+    "evaluation_utc": "2026-12-03T01:55:56.176907+00:00",
     "file_sha256": {
       "AGENTS.md": "3a887766c1d4be17f910efb5446eca651eab338e5e1772a4badd62631e40ad39",
       "Makefile": "35adac436d442befae322ec45db60e1f0b8fb387d6a927cdcf525a20b6edb823",
       "data/corpus_manifest.yaml": "8cdaae9386d704013a41252bc2c6cb1bfdf04f6b7670fcd5415180ca766a528d",
       "docs/decisions.md": "1174ffe1575b0fd7ce0b94676c9145ba9be2c6c257ba28fb12990c53c6bdbe7c",
-      "eval/security_evaluation.py": "83bfbee5d02e9968559c2d98cd23a31256d5e777ee5c02f2366cbf4ad94c20d6",
+      "eval/security_evaluation.py": "55969a458b5043eba4f953fcd53ce3addf93f2450abc0cb7f87dd67bf346c837",
       "pyproject.toml": "3da6c2772853f63c9bfa280e044dc15b668140f8ec2f1997009dbd0292431ec9",
       "src/askpolicy/__init__.py": "da3ba3081709a6016e18261d699d455d975711677e278cd226d49f87e57e3f78",
       "src/askpolicy/api/__init__.py": "c5e79b75137811726e30acef2fa5cfc649514fce1c86da771535b368f43238c0",
@@ -3343,7 +4749,7 @@
       "tests/eval/test_dev_retrieval_metrics.py": "e3e00e1bb72f1a216dd3dde6feacd0812240f86cae7e2e964a03df1c02ce326e",
       "tests/eval/test_phase_gate_sequencing_contract.py": "231f9d059f056cddbd7bdef13e1fa9abcea50d5c23ee4869f1c0ce1fab627568",
       "tests/eval/test_reranker_decision.py": "c23b33f5849f7d5128016a4e021af13671b8ed3f0fd273a77577ebbee7e2e620",
-      "tests/eval/test_security_evaluation.py": "112a9593a967087017ee6536b87cb79547f16071c686f6ffa348536ae2a75588",
+      "tests/eval/test_security_evaluation.py": "dfc3c273e415ffd031945198bb8174c4d349a538e709ac79eed3c193df3bcc95",
       "tests/integration/__init__.py": "ac685699a0c0a25fde518d92fd2f8d17c97948008060c87a9e33828cba1092f4",
       "tests/integration/test_chunk_boundaries.py": "89c7dc8d077a2dc64e5400c6349f7827a66cb20a288fb89d3e352cf81341432a",
       "tests/integration/test_corpus_batch1.py": "f5a02650008eb0e132083b5b51d0a38f167878285a4cb212acbc0aa30c402ef5",
@@ -3397,6 +4803,8 @@
       "tests/security/test_role_grant.py": "ed50827af5e09d346eb108b4ebb967f290b4d158490b23dd82dd236f12417904",
       "tests/security/test_role_index_selection.py": "3b825063a85b0bf18b37a68f8548d140d0d8e9188dcc6e6912316e3cead64333",
       "tests/security/test_role_scoping.py": "8df6659f63f7de3c0fbcd0e7838b73f7986739406f267c9bce7517f43fea9205",
+      "tests/security/test_role_switch.py": "34604a6a91db7f1ba42146b8000cc0a91ced8bb140d965a7348f9230fefbb497",
+      "tests/security/test_source_access.py": "cc847502094c24b8f908354f745d59e8b12cadb50b392cca8f57863848509dbd",
       "tests/unit/test_architecture_boundaries.py": "4703d0066b17f041e122a988b8899f91bbef1ac01eb8965bcde5c4b9b7965644",
       "tests/unit/test_citation_validator.py": "e0fcccaa7ac448aa5406578709827033320001f73e8326487ddb1b8c4035dae4",
       "tests/unit/test_config.py": "59f3f36c96d0d695250fe48eec629537ec6fc0f14e209520c6deea63c652eaa2",
@@ -3417,7 +4825,7 @@
       "uv.lock": "7d6b71852189aec924cc730269be8c39463de433eb23065b5eda5d4e875d066f"
     },
     "frozen_dataset_used": false,
-    "git_commit": "4000295003b6f76f69be056a0bb311456fb80484",
+    "git_commit": "5b60cb26a763e0a4b3b229a864e3f0c28ffaa549",
     "live_runtime_evaluated": false,
     "logical_cpus": 16,
     "model_inference": false,
@@ -3490,7 +4898,7 @@
   "test_counts": {
     "BLOCKED": 0,
     "FAIL": 0,
-    "PASS": 123,
+    "PASS": 179,
     "SKIP": 0,
     "XFAIL": 0,
     "XPASS": 0
@@ -3501,5 +4909,5 @@
     "unauthorized_citation_count": null,
     "unauthorized_evidence_count": null
   },
-  "wall_seconds": 35.60315879999962
+  "wall_seconds": 26.512948599999618
 }

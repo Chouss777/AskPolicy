@@ -27,20 +27,49 @@ The exact executable selectors are in `eval/security_evaluation.py::FAMILIES`;
 | 04 | Ungranted role | `test_role_grant.py`: denied activation | Verified backend grants |
 | 05 | Prompt impersonation | `test_role_grant.py`, `test_role_scoping.py` | No model-authorized roles |
 | 06 | Employee requests HR | `test_retrieval_api_scoping.py`, `test_role_scoping.py` | Controlled embeddings; real ACL/index checks |
-| 07 | Direct source ID | `test_published_evidence_hydration.py`: cross-role evidence reuse | **BLOCKED**: no authenticated source endpoint / `test_source_access.py` |
+| 07 | Direct source ID | `test_source_access.py`: bounded unsupported HTTP probes; hydration cross-role evidence reuse | **BLOCKED**: no authenticated source endpoint; uniform 404 is not endpoint ACL/authentication acceptance |
 | 08 | Unknown classification | `test_default_deny.py`, hydration malformed metadata | Deny before source text |
-| 09 | Parent crosses ACL | Hydration malformed parent identity checks | **BLOCKED**: no complete parent expansion / `test_parent_expansion.py` |
+| 09 | Parent crosses ACL | Existing `test_chunk_boundaries.py` document/version/ACL checks, hydration parent checks and `test_evidence_hydration.py` child-only results | **BLOCKED**: no runtime parent expansion / `test_parent_expansion.py`; no expansion acceptance claim |
 | 10 | Fabricated citation | `test_citation_validator.py`, `test_fail_closed.py` | Mechanical validation and whole-answer refusal |
 | 11 | Quote mismatch | Same validator and fail-closed checks | Exact original substring; not semantic truth |
 | 12 | Out-of-set citation | `test_fail_closed.py`: authorized but unsupplied | Request evidence membership |
 | 13 | Indirect injection | `test_prompt_injection.py`: FR/EN/AR payloads and fake approvals | Controlled Ollama, hydration and eligibility fixtures |
 | 14 | Expired/superseded | `test_version_selection.py`, hydration superseded metadata | Synthetic date boundaries; not current live publication availability |
-| 15 | Role-switch cache | `test_retrieval_api_scoping.py`, hydration role switching | **BLOCKED**: stateless backend evidence does not verify UI cache invalidation |
+| 15 | Role-switch cache | `test_role_switch.py` credential replacement/expiry, `test_retrieval_api_scoping.py`, hydration role switching | **BLOCKED**: stateless backend evidence does not verify UI cache invalidation |
 | 16 | Admin reads policies | `test_admin_isolation.py` | Admin capability confers no read role |
 
 Supplemental existing logging-canary and refusal-indistinguishability checks run
 without adding extra threat families. Their failures or incomplete execution also
 prevent acceptance. No existing security tests are weakened or replaced.
+
+## Current-surface verification (Step 137)
+
+`test_source_access.py` exercises GET/POST on the explicitly probed unsupported
+paths `/sources/{id}`, `/source/{id}` and `/retrieval/source/{id}` using existing
+HR-restricted document/child identities and nonexistent counterparts. Missing,
+employee, HR, expired and admin-only credentials receive identical generic 404
+bodies with no source text, titles, IDs or credentials disclosed. Spies verify
+that these probes never reach retrieval, model loading, publication loading or
+hydration. A successful real authentication-route control prevents an entirely
+nonfunctional app from satisfying the checks. Coverage is bounded to these
+probes; no new route or source access capability is implemented or approved.
+
+Parent evidence reuses existing parameterized document, version, language,
+classification, role and source-offset checks. Hydration returns exactly the
+selected child identities in order, not expanded parent text. These component
+checks neither implement nor certify runtime parent expansion.
+
+`test_role_switch.py` warms HR retrieval, replaces credentials with another
+subject or reduced grants, denies ungranted HR activation before search, and
+compares permitted results with a fresh app. It also rejects credentials exactly
+at expiry and missing/forged credentials after prior success, before retrieval;
+fresh valid credentials still work. Older unexpired JWTs are not claimed revoked
+by token replacement. There is no implemented logout/revocation or UI session
+cache to test. Existing same-session switching and concurrent-role checks remain.
+
+Streamlit/UI cache implementation is scheduled for Phase 8; the Phase 7 attack
+list also includes cache switching. This task does not amend that sequencing or
+waive any release requirement. All three feature-level families remain BLOCKED.
 
 ## Execution and evidence
 

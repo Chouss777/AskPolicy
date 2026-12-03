@@ -110,6 +110,37 @@ def test_known_gap_stays_blocked_despite_passing_supporting_checks():
     assert result["status"] == result["families"][0]["status"] == "BLOCKED"
 
 
+@pytest.mark.parametrize("identity", ["07", "09", "15"])
+def test_actual_feature_gap_remains_blocked_when_every_mapped_check_passes(identity):
+    family = next(f for f in runner.FAMILIES if f.id == identity)
+    evidence = runner.Evidence()
+    for selector in family.checks:
+        node = selector if "::" in selector else selector + "::test_synthetic_surface"
+        evidence.collected.append(node)
+        for phase in ("setup", "call", "teardown"):
+            evidence.pytest_runtest_logreport(observed(phase=phase, node=node))
+    result = runner.summarize(evidence, 0, (family,), ())
+    assert result["test_counts"]["PASS"] == len(family.checks)
+    assert result["families"][0]["missing_checks"] == []
+    assert result["status"] == result["families"][0]["status"] == "BLOCKED"
+    assert result["families"][0]["limitation"] == family.gap
+    # All-or-nothing evidence: an actual failing surface probe still takes
+    # precedence over BLOCKED, without inventing a disclosure classification.
+    evidence.phases[evidence.collected[0]][1]["outcome"] = "failed"
+    assert runner.summarize(evidence, 1, (family,), ())["families"][0]["status"] == "FAIL"
+
+
+def test_surface_and_existing_parent_checks_are_selected_without_replacing_feature_gaps():
+    by_id = {f.id: f for f in runner.FAMILIES}
+    assert "tests/security/test_source_access.py" in by_id["07"].checks
+    assert "tests/security/test_role_switch.py" in by_id["15"].checks
+    assert runner.check("integration/test_chunk_boundaries", "test_parent_child_rejects_inconsistent_fields") in by_id["09"].checks
+    assert runner.check("integration/test_chunk_boundaries", "test_extraction_rejects_parent_with_acl_different_from_validated_metadata") in by_id["09"].checks
+    assert runner.check("integration/test_chunk_boundaries", "test_real_policy_parents_cannot_be_reused_across_boundaries") in by_id["09"].checks
+    assert runner.check("unit/test_evidence_hydration", "test_bounded_tuple_and_original_order") in by_id["09"].checks
+    assert all(by_id[i].gap for i in ("07", "09", "15"))
+
+
 def test_supplemental_logging_failure_is_not_ignored():
     result = runner.summarize(recorded(), 0, FAMILY, ("tests/test_fixture.py::test_missing",))
     assert result["supplemental"]["status"] == result["status"] == "BLOCKED"
