@@ -329,6 +329,50 @@ Refuse for insufficient authorized evidence, unresolved conflicts, version uncer
 
 **Tests:** `tests/unit/test_citation_validator.py`, `tests/integration/test_fail_closed.py`, `tests/unit/test_generation_schema.py`, `tests/security/test_refusal_indistinguishability.py`, `tests/eval/test_e2e.py`.
 
+### Step 138 owner decision — synthetic eligibility fixtures only
+
+**No production eligibility rules are approved.** The default assessor has an
+empty rule set and refuses without publication/model I/O. Nonempty rules are
+explicit `synthetic_fixture` reviews configured by trusted server-side test code;
+their references start with `synthetic-fixture:` and are not production approvals.
+No Travel eligibility, completeness/conflict attestation, runtime activation or
+new policy interpretation is authorized. Frozen evaluation labels are never
+runtime eligibility inputs.
+
+`generation/eligibility.py` implements the existing pipeline callable. Question
+normalization trims leading/trailing whitespace only; language, role, case,
+internal spacing and Unicode remain exact. Immutable fixture review pins bind
+the complete active role-visible source inventory and hashes, the raw source
+manifest hash, original provision hits and exact hydrated text, required child
+identities, explicit conflict clearance, review reference, publication manifest
+hash, release ID, snapshot ID and validity date. A digest detects record changes;
+it does not prove a review occurred or confer approval.
+
+The assessor reloads the active publication through the existing verified loader
+for the trusted server date and rehydrates the original reviewed provision
+references. It performs no query inference or search, invents no ranking, and
+does not add evidence to the model input. Ranking values never establish
+eligibility. Every required provision must appear unchanged in the exact
+model-supplied subset. Other supplied passages must also match the reviewed,
+rehydrated provision allowlist; unreviewed extras refuse conservatively. Source
+inventory/hash changes, stale or mismatched identities/dates, missing/ambiguous
+reviews or evidence, altered text, unauthorized evidence and unresolved conflict
+all refuse. Only existing explicit supersession establishes version precedence;
+no cross-policy or cross-language precedence is invented.
+
+The pipeline interface, first-five selection, retrieval budgets, generator pin,
+context limits, citation validation and controlled refusals remain unchanged.
+Existing authentication/role errors and HTTP 401/403 propagate unchanged; the
+assessor is not a replacement authentication boundary.
+Mechanical citations do not establish semantic entailment. Synthetic positive
+tests establish bounded component behavior, never production eligibility or
+successful live RAG. Production rule approval and operational integration remain
+separate owner decisions.
+
+Enforcement: `tests/unit/test_evidence_eligibility.py` and
+`tests/integration/test_evidence_eligibility.py`, with existing pipeline,
+hydration, version-selection, citation and refusal regressions preserved.
+
 ---
 
 ## 9. Security Threat Model
