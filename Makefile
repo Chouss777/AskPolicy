@@ -22,8 +22,7 @@ eval-security:
 	uv run --locked --no-sync python -B eval/security_evaluation.py
 
 eval-generation:
-	@echo Not implemented yet — Phase 7
-	@exit 1
+	uv run --locked --no-sync python -B eval/frozen_generation.py
 
 run:
 	@echo Not implemented yet — Phase 8
