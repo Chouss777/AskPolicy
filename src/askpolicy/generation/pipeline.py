@@ -125,6 +125,18 @@ def _prompts(question: str, language: Language, evidence: tuple[AuthorizedPassag
     return system, user
 
 
+def _ranked_prefix(question: str, language: Language, passages: tuple[AuthorizedPassage, ...]):
+    """Keep the longest fitting whole prefix; fit never establishes eligibility."""
+    for count in range(min(5, len(passages)), 0, -1):
+        evidence = passages[:count]
+        try:
+            system, user = _prompts(question, language, evidence)
+        except ValueError:
+            continue
+        return evidence, system, user
+    raise ValueError
+
+
 @dataclass(frozen=True, slots=True)
 class GenerationPipeline:
     """Trusted process configuration; no user-specific evidence or answer cache.
@@ -176,8 +188,7 @@ class GenerationPipeline:
                 return _refuse(context)
             passages = hydrate_published_hits(snapshot, context, hits, release_root=self.release_root, validity_date=day)
             _bound_evidence(passages, hits, context=context, release_id=release_id, snapshot_id=snapshot_id)
-            evidence = passages[:5]
-            system, user = _prompts(question, language, evidence)
+            evidence, system, user = _ranked_prefix(question, language, passages)
             decision = self.assess_eligibility(
                 context=context, question=question, language=language, evidence=evidence,
                 release_id=release_id, snapshot_id=snapshot_id, validity_date=day,

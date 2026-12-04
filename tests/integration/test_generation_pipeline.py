@@ -557,7 +557,7 @@ def test_french_budget_boundary_uses_utf8_bytes_and_never_clips_evidence(flow, t
         assert flow.local.state.calls == flow.state.decisions == []
 
 
-def test_extra_whole_evidence_still_overflows_without_dropping_or_reordering(flow):
+def test_overflowing_extra_passage_keeps_prefix_but_still_requires_eligibility(flow):
     texts = tuple(text for _, text in TRAVEL_PROMPT_VECTOR) + ("Additional synthetic evidence.",)
     flow.seed(texts)
     data = {"question": PILOT_QUESTION, "language": "fr", "evidence": [
@@ -565,10 +565,76 @@ def test_extra_whole_evidence_still_overflows_without_dropping_or_reordering(flo
     ]}
     user = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     assert _serialized_bound(flow.module, FRENCH_SYSTEM, user) > 4096
+    flow.state.decision = flow.module.EvidenceEligibility.INSUFFICIENT_EVIDENCE
     assert flow.run(question=PILOT_QUESTION, language="fr").model_dump() == REFUSAL
     assert tuple(p.text for p in flow.state.passages) == texts
     assert len(flow.state.hits) == len(flow.state.passages) == 4
-    assert flow.local.state.calls == flow.state.decisions == []
+    assert len(flow.state.decisions) == 1
+    assert flow.state.decisions[0]["evidence"] == flow.state.passages[:3]
+    assert flow.local.state.calls == []
+
+
+@pytest.mark.parametrize("count", [1, 2, 3, 4, 5])
+@pytest.mark.parametrize("target", [4096, 4097])
+@pytest.mark.parametrize("character", ["x", "é", "ع"])
+def test_longest_ranked_prefix_boundaries_preserve_exact_subset(flow, monkeypatch, count, target, character):
+    question = "Question synthétique ?"
+    texts = [f"Synthetic fact {n}." for n in range(count - 1)] + [character]
+    flow.seed(tuple(texts))
+    system, user = flow.module._prompts(question, "fr", flow.state.passages)
+    padding = target - _serialized_bound(flow.module, system, user)
+    repeats, remainder = divmod(padding, len(character.encode("utf-8")))
+    texts[-1] += character * repeats + "x" * remainder
+    # Smaller later hits must never replace or leapfrog the overflowing passage.
+    texts += ["Small later fact.", "Another small later fact."]
+    flow.seed(tuple(texts))
+    before = tuple((p.child_id, p.text.encode()) for p in flow.state.passages)
+    raw_user = flow.module._json({"question": question, "language": "fr", "evidence": [
+        {"chunk_id": p.child_id, "text": p.text} for p in flow.state.passages[:count]]})
+    assert _serialized_bound(flow.module, system, raw_user) == target
+    expected_count = count if target == 4096 else count - 1
+    expected = flow.state.passages[:expected_count]
+    output = {"status": "answer", "answer": "Synthetic fixture answer.", "citations": [
+        {"chunk_id": p.child_id, "quote": p.text} for p in expected]}
+    flow.state.raw = json.dumps(output, ensure_ascii=False)
+    guarded = []
+    guard = flow.module.guard_generation_response
+    def checked(raw, **kwargs):
+        guarded.append(kwargs)
+        return guard(raw, **kwargs)
+    monkeypatch.setattr(flow.module, "guard_generation_response", checked)
+    result = flow.run(question=question, language="fr")
+    assert tuple((p.child_id, p.text.encode()) for p in flow.state.passages) == before
+    if not expected:
+        assert result.model_dump() == REFUSAL
+        assert flow.state.decisions == flow.local.state.calls == []
+        return
+    assert result.model_dump() == output
+    assert len(flow.state.decisions) == 1
+    assert flow.state.decisions[0]["evidence"] == expected
+    assert guarded[0]["evidence"] is flow.state.decisions[0]["evidence"]
+    chat, = [json.loads(c["body"]) for c in flow.local.state.calls if c["path"] == "/api/chat"]
+    wire = json.loads(chat["messages"][1]["content"])["evidence"]
+    assert wire == [{"chunk_id": p.child_id, "text": p.text} for p in expected]
+    assert _serialized_bound(flow.module, *[m["content"] for m in chat["messages"]]) <= 4096
+    assert all(call[2] == flow.state.hits for call in flow.state.hydrations)
+
+
+@pytest.mark.parametrize("defect", ["omitted_citation", "wrong_role"])
+def test_prefix_cannot_hide_unselected_citations_or_cross_role_evidence(flow, defect):
+    flow.seed(("Synthetic allowed fact.", "X" * 5000, "Small later fact."))
+    if defect == "wrong_role":
+        flow.state.passages = (*flow.state.passages[:2], replace(flow.state.passages[2], active_role="hr"))
+    else:
+        flow.state.raw = json.dumps({"status": "answer", "answer": "PARTIAL_CANARY", "citations": [
+            {"chunk_id": p.child_id, "quote": p.text} for p in flow.state.passages[:2]]})
+    result = flow.run()
+    assert result.model_dump() == REFUSAL and "PARTIAL_CANARY" not in result.model_dump_json()
+    if defect == "wrong_role":
+        assert flow.state.decisions == flow.local.state.calls == []
+    else:
+        assert flow.state.decisions[0]["evidence"] == flow.state.passages[:1]
+        assert len([c for c in flow.local.state.calls if c["path"] == "/api/chat"]) == 1
 
 
 def test_french_pilot_question_does_not_supply_missing_eligibility(flow):

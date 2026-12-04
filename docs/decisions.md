@@ -373,6 +373,40 @@ Enforcement: `tests/unit/test_evidence_eligibility.py` and
 `tests/integration/test_evidence_eligibility.py`, with existing pipeline,
 hydration, version-selection, citation and refusal regressions preserved.
 
+### Step 144 owner approval — budget-aware ranked-prefix selection
+
+The owner approves replacing fixed first-five generation selection with the
+longest fitting contiguous prefix of ranks 1–5. This supersedes only Step 138's
+preservation of fixed first-five selection. Step 143's development-only analysis
+used verified historical Step 112 rankings and unchanged source chunks: all 14
+answer-expected first-five selections overflowed the conservative 4,096 bound;
+candidate 011's first four calculate to 4,006 and candidate 017's to 3,977.
+These calculations establish fit opportunities, not current runtime validity,
+semantic completeness, conflict clearance or production eligibility approval.
+
+Use the existing production prompt/budget check without changing wording,
+serialization, schema, 1,024 template reserve, 512 output reserve or 4,096 limit.
+Preserve complete passage identities, text and rank order; never skip an earlier
+passage, truncate, reorder, fetch replacements or select beyond rank five. If
+rank one cannot fit, refuse before eligibility or inference. Verify hydration
+and bindings for all retrieved hits before prefix selection, retaining existing
+post-inference integrity and date checks.
+
+Call the trusted eligibility assessor once on exactly the selected prefix;
+the model input and citation guard must use that same subset. Missing required
+provisions, unreviewed extras, absent approval or any failed security validation
+still refuse. Do not retry eligibility with different subsets to obtain approval.
+No production rule, Travel attestation, publication, reranking, retrieval-budget
+change, frozen-label change or new model configuration is approved. Retrieval
+rankings and the frozen four-way retrieval baseline remain unchanged.
+
+Acceptance and enforcement: `tests/integration/test_generation_pipeline.py`
+checks longest-prefix/max-five behavior, exact and multibyte budget boundaries,
+oversized-first refusal, subset/citation identity and role isolation;
+`tests/integration/test_evidence_eligibility.py` checks the real synthetic review
+boundary, omitted-required/unreviewed-evidence refusals and positive composition.
+Synthetic tests do not establish production approval or live generation success.
+
 ---
 
 ## 9. Security Threat Model

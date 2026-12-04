@@ -140,3 +140,67 @@ def test_assessor_dependency_http_auth_errors_propagate_through_pipeline(compose
     with pytest.raises(HTTPException) as caught:
         run()
     assert caught.value is error and local.state.calls == []
+
+
+@pytest.mark.parametrize("defect", [None, "omitted_required", "unreviewed_extra", "no_approval", "invalid_citation", "role"])
+def test_budget_prefix_preserves_real_review_and_citation_boundary(composed, monkeypatch, secured, defect):
+    from askpolicy.generation import pipeline as generation
+    from askpolicy.storage.index_store import PublishedSnapshot
+
+    case, local, pipeline, payload, run = composed
+    # Original real published fixture hits/passages remain unchanged. Hold the
+    # search result fixed while varying only the synthetic reviewed question's
+    # byte length, so four passages fit exactly and the fifth cannot fit.
+    assert set(case.rule.required_child_ids) <= {p.child_id for p in case.evidence[:4]}
+    question = case.rule.question
+    system, user = generation._prompts(question, "en", case.evidence[:4])
+    bound = (len(system.encode()) + len(user.encode())
+             + len(generation._json(generation.GenerationOutput.model_json_schema()).encode())
+             + generation.TEMPLATE_TOKEN_RESERVE + generation.NUM_PREDICT)
+    question += "q" * (generation.NUM_CTX - bound)
+    generation._prompts(question, "en", case.evidence[:4])
+    with pytest.raises(ValueError):
+        generation._prompts(question, "en", case.evidence)
+    rule = replace(case.rule, question=question)
+    if defect == "omitted_required":
+        rule = replace(rule, required_child_ids=(*rule.required_child_ids, case.evidence[4].child_id))
+    elif defect == "unreviewed_extra":
+        optional = next(p.child_id for p in case.evidence[:4] if p.child_id not in rule.required_child_ids)
+        rule = replace(rule, provisions=tuple(p for p in rule.provisions if p.passage.child_id != optional))
+    assessor = case.assessor_for(rule)
+    if defect == "no_approval":
+        assessor = replace(assessor, reviews=())
+    decisions = []
+    def assess(**request):
+        result = assessor(**request)
+        decisions.append((request, result))
+        return result
+    monkeypatch.setattr(PublishedSnapshot, "search", lambda *args, **kwargs: case.hits)
+    authority = case.context
+    if defect == "role":
+        authority = secured.authenticate(secured.sign(roles=["hr"]), "hr")
+    output = json.loads(json.dumps(payload))
+    if defect == "invalid_citation":
+        omitted = case.evidence[4]
+        output["citations"].append({"chunk_id": omitted.child_id, "quote": omitted.text})
+    before = tuple((p.child_id, p.text.encode()) for p in case.evidence)
+    result = run(configured=replace(pipeline, assess_eligibility=assess), question=question,
+                 authority=authority, output=output)
+    assert tuple((p.child_id, p.text.encode()) for p in case.evidence) == before
+    assert case.context.active_role == "employee"
+    if defect == "role":
+        assert decisions == local.state.calls == []
+    else:
+        assert len(decisions) == 1 and decisions[0][0]["evidence"] == case.evidence[:4]
+        if defect in ("omitted_required", "unreviewed_extra", "no_approval"):
+            assert decisions[0][1] is not module.Decision.ELIGIBLE
+            assert local.state.calls == []
+        else:
+            assert decisions[0][1] is module.Decision.ELIGIBLE
+            chat, = [c for c in local.state.calls if c["path"] == "/api/chat"]
+            wire = json.loads(json.loads(chat["body"])["messages"][1]["content"])
+            assert wire["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in case.evidence[:4]]
+    if defect is None:
+        assert result.model_dump() == payload
+    else:
+        assert result.model_dump() == REFUSAL
