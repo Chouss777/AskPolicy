@@ -451,6 +451,51 @@ Enforcement: `tests/unit/test_evidence_eligibility.py` and
 configuration, exact ordered subsets, immutable pins, malformed/forged records,
 request and source/date/release mismatches, and refusal before inference.
 
+### Step 148 owner approval — trusted configuration support, no activation
+
+The owner accepts Candidate 011's Step 145 technical evidence review as review
+material only. Formal owner completeness/conflict attestation, a genuine pinned
+production approval and production activation remain pending. No Candidate 011
+record, signature, publication or runtime/evaluator wiring is created here.
+
+`generation/approved_evidence.py` provides the explicit server-side factory
+`get_evidence_approval_provider()`. Its immutable default configuration contains
+zero records and zero authorizations and returns the existing default-deny
+provider without I/O. It never reads requests, environment approval flags,
+model output, evaluation labels, runtime dossiers or arbitrary configuration files.
+
+Trusted operators must independently verify the actual owner decision before
+explicitly installing both an `OwnerApprovedReview` and its matching immutable
+`OwnerAuthorization` (complete review SHA-256 and exact owner-reference string).
+This is one decision recorded consistently, not a second approval authority or
+a cryptographic signature scheme. Neither copying a digest/reference from an
+unapproved record nor constructing these types establishes human authorization.
+No real authorizations or production records are installed by the module.
+
+Configuration rejects missing/orphan/duplicate authorization entries, mutable or
+malformed records, rehashed reference/order changes without matching trusted
+authorization, ambiguous request identities, legacy fixture references, invalid
+review structures, stale UTC dates, mismatched raw source manifests and unresolved
+conflict. The existing provider validates the complete pinned record and exact
+ordered evidence; release/snapshot/publication-manifest/inventory/ACL and source
+integrity checks remain mandatory on every request. Factory construction alone
+does not establish actual publication readiness or semantic support. Changed
+bindings require an explicitly authorized replacement record, never auto-renewal.
+
+The factory accepts only the existing trusted root, manifest bytes, encoder,
+configuration and server clock; it is passed through the existing pipeline
+assessor interface explicitly. GenerationPipeline, frozen evaluator, selection,
+model pins, source documents, gold labels and security guards remain unchanged.
+Synthetic positive tests simulate trusted configuration over disposable fixture
+sources; they are not production approvals or live Ollama evidence.
+
+Acceptance: `tests/unit/test_approved_evidence.py` enforces the empty default,
+explicit matching authorization, immutable pin/schema/date/manifest consistency,
+forged-reference rejection and content-free errors;
+`tests/integration/test_evidence_eligibility.py` enforces synthetic positive
+composition and missing/forged/stale/altered/cross-role refusals before inference,
+with invalid citations still producing controlled refusal without partial output.
+
 ---
 
 ## 9. Security Threat Model

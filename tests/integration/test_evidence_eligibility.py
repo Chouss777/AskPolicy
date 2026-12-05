@@ -11,6 +11,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from unit.test_evidence_eligibility import fixture_publication, eligibility_case, production_case, dense_env, secured, module, DAY
+from unit.test_approved_evidence import configured_evidence
 from unit.test_ollama_client import local
 
 REFUSAL = {"status": "refusal", "answer": None, "citations": []}
@@ -275,3 +276,47 @@ def test_production_approval_revalidates_trusted_publication(composed, productio
         assessor = replace(assessor, source_manifest=case.env.manifest+b" ")
     assert run(configured=replace(pipeline, release_root=copied, assess_eligibility=assessor)).model_dump() == REFUSAL
     assert local.state.calls == []
+
+
+@pytest.mark.parametrize("defect", [None, "missing_authorization", "forged_reference", "expired_date", "stale_publication",
+    "altered_evidence", "wrong_role", "missing_required", "invalid_citation"])
+def test_trusted_configuration_connects_provider_to_unchanged_pipeline(composed, configured_evidence, monkeypatch, secured, defect):
+    from askpolicy.generation import approved_evidence as config
+    from askpolicy.storage.index_store import PublishedSnapshot
+
+    case, local, pipeline, payload, run = composed
+    p, configuration, build = configured_evidence
+    if defect in ("missing_authorization", "forged_reference", "expired_date"):
+        kwargs = {}
+        if defect == "missing_authorization": configuration = replace(configuration, authorizations=())
+        elif defect == "forged_reference":
+            authorization = replace(configuration.authorizations[0], approval_reference="request-supplied-owner-claim")
+            configuration = replace(configuration, authorizations=(authorization,))
+        else: kwargs["clock"] = lambda: DAY+timedelta(days=1)
+        with pytest.raises(config.EvidenceApprovalConfigurationError): build(configuration, **kwargs)
+        assert local.state.calls == []
+        return
+    provider = build()
+    if defect == "stale_publication":
+        provider = replace(provider, release_root=case.env.root / "missing")
+    selected = case.hits[:5]
+    if defect == "altered_evidence":
+        provision = configuration.records[0].review.provisions[0]
+        altered = replace(provision.hit, child=replace(provision.hit.child, start=provision.hit.child.start+1))
+        selected = (altered, *selected[1:])
+    elif defect == "missing_required":
+        selected = tuple(h for h in selected if h.child.child_id != p.review.required_child_ids[0])
+    monkeypatch.setattr(PublishedSnapshot, "search", lambda *a, **k: selected)
+    authority = case.context if defect != "wrong_role" else secured.authenticate(secured.sign(roles=["hr"]), "hr")
+    output = json.loads(json.dumps(payload))
+    if defect == "invalid_citation": output["citations"][0]["quote"] = "Invented quote"
+    result = run(configured=replace(pipeline, assess_eligibility=provider), authority=authority, output=output)
+    if defect is None:
+        assert result.model_dump() == payload
+        chat, = [c for c in local.state.calls if c["path"] == "/api/chat"]
+        wire = json.loads(json.loads(chat["body"])["messages"][1]["content"])
+        assert wire["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in case.evidence]
+        assert provider.reviews is configuration.records
+    else:
+        assert result.model_dump() == REFUSAL
+        assert len([c for c in local.state.calls if c["path"] == "/api/chat"]) == (1 if defect == "invalid_citation" else 0)
