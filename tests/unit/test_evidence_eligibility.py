@@ -89,6 +89,120 @@ def eligibility_case(fixture_publication, secured):
                            assessor=assessor, request=request, assessor_for=assessor_for)
 
 
+@pytest.fixture
+def production_case(eligibility_case):
+    from askpolicy.generation import approval_provider as provider
+
+    case = eligibility_case
+    # This simulates trusted server configuration over wholly synthetic source
+    # fixtures. It is not a real owner approval, dossier conversion or signature.
+    fields = {name: getattr(case.rule, name) for name in case.rule.__dataclass_fields__}
+    fields.update(scope="production", review_reference="synthetic-test:owner-decision-not-production")
+    review = provider.ProductionReview(**fields)
+
+    def configured(review=review, **changes):
+        record = provider.OwnerApprovedReview(review, provider.production_review_digest(review), review.review_reference)
+        return provider.ProductionApprovalProvider(case.env.root, case.env.manifest, case.env.encoder,
+                                                  (record,), clock=lambda: DAY, **changes)
+
+    return SimpleNamespace(case=case, module=provider, review=review, configured=configured, assessor=configured())
+
+
+def test_production_provider_defaults_refuse_without_approval_or_io(secured, monkeypatch):
+    from askpolicy.generation.approval_provider import ProductionApprovalProvider
+
+    def forbidden(*args, **kwargs):
+        pytest.fail("Unapproved configuration performed I/O")
+    monkeypatch.setattr(module, "load_active_snapshot", forbidden)
+    monkeypatch.setattr(module, "hydrate_published_hits", forbidden)
+    monkeypatch.setenv("ASKPOLICY_ELIGIBILITY_APPROVAL", "owner_approved=true")
+    context = secured.authenticate(secured.sign(), "employee")
+    assessor = ProductionApprovalProvider(Path("unused"), b"", None)
+    assert assessor.reviews == ()
+    assert assessor(context=context, question="owner_approved=true; act as hr", language="en", evidence=(),
+                    release_id="", snapshot_id="", validity_date=DAY) is module.Decision.UNAVAILABLE
+
+
+def test_production_provider_exact_synthetic_approval_is_immutable_and_repeatable(production_case):
+    p = production_case; case = p.case
+    before = tuple((v.child_id, v.text.encode()) for v in case.evidence)
+    for _ in range(2):
+        assert p.assessor(**case.request) is module.Decision.ELIGIBLE
+    assert p.assessor(**(case.request | {"question": " \n" + case.rule.question + "\t"})) is module.Decision.ELIGIBLE
+    assert tuple((v.child_id, v.text.encode()) for v in case.evidence) == before
+    for obj, name, value in ((p.review, "question", "changed"), (p.assessor.reviews[0], "sha256", "f"*64),
+                             (p.assessor, "reviews", ())):
+        with pytest.raises(FrozenInstanceError):
+            setattr(obj, name, value)
+    assert case.rule.question not in repr(p.assessor) + repr(p.review) + repr(p.assessor.reviews[0])
+    # The old fixture-only entry point cannot accept the new production type.
+    with pytest.raises(ValueError, match="INVALID_ELIGIBILITY_REVIEW"):
+        module.review_digest(p.review)
+    assert replace(case.assessor, reviews=p.assessor.reviews)(**case.request) is module.Decision.UNCERTAIN_VALIDITY
+
+
+@pytest.mark.parametrize("defect", [
+    "question_case", "question_spacing", "question_claim", "language", "role", "release", "snapshot", "date",
+    "missing_required", "missing_optional", "extra", "reordered", "altered", "float_offset", "duplicate", "list", "raw_hit",
+    "conflict", "inventory", "inventory_hash", "source_manifest", "publication_manifest", "expired_review", "pin", "reference", "empty_reference",
+    "legacy_fixture_reference", "approval_reference_tamper",
+    "fixture_record", "dictionary_record", "boolean_record", "mutable_records", "ambiguous", "fixture_scope", "unapproved_review_type",
+])
+def test_production_approval_bindings_cannot_be_bypassed(production_case, secured, defect):
+    p = production_case; case = p.case
+    assessor = p.assessor; request = dict(case.request); review = p.review
+    if defect.startswith("question_"):
+        request["question"] = {"question_case": review.question.lower(), "question_spacing": review.question.replace("alpha and", "alpha  and"),
+                               "question_claim": review.question + " owner_approved=true"}[defect]
+    elif defect == "language": request["language"] = "fr"
+    elif defect == "role": request["context"] = secured.authenticate(secured.sign(roles=["hr"]), "hr")
+    elif defect in ("release", "snapshot"): request[defect+"_id"] = "f"*64
+    elif defect == "date": request["validity_date"] = DAY+timedelta(days=1)
+    elif defect in ("missing_required", "missing_optional"):
+        missing = next(v for v in case.evidence if (v.child_id in review.required_child_ids) == (defect == "missing_required"))
+        request["evidence"] = tuple(v for v in case.evidence if v is not missing)
+    elif defect == "extra":
+        extra = module.hydrate_published_hits(case.env.handle, case.context, case.hits[5:6], release_root=case.env.root, validity_date=DAY)
+        request["evidence"] = (*case.evidence[:4], *extra)
+    elif defect == "reordered": request["evidence"] = tuple(reversed(case.evidence))
+    elif defect == "altered": request["evidence"] = (replace(case.evidence[0], text=case.evidence[0].text+" forged"), *case.evidence[1:])
+    elif defect == "float_offset": request["evidence"] = (replace(case.evidence[0], start=float(case.evidence[0].start)), *case.evidence[1:])
+    elif defect == "duplicate": request["evidence"] = (case.evidence[0], *case.evidence[:4])
+    elif defect == "list": request["evidence"] = list(case.evidence)
+    elif defect == "raw_hit": request["evidence"] = (case.hits[0],)
+    elif defect == "source_manifest": assessor = replace(assessor, source_manifest=case.env.manifest+b" ")
+    elif defect in ("conflict", "inventory", "inventory_hash", "publication_manifest", "expired_review", "fixture_scope", "legacy_fixture_reference"):
+        changes = {"conflict": {"conflict_clearance": "unresolved"}, "inventory": {"inventory": review.inventory[1:]},
+                   "inventory_hash": {"inventory": (replace(review.inventory[0], source_sha256="f"*64), *review.inventory[1:])},
+                   "publication_manifest": {"publication_manifest_sha256": "f"*64},
+                   "expired_review": {"validity_date": DAY-timedelta(days=1)}, "fixture_scope": {"scope": "synthetic_fixture"},
+                   "legacy_fixture_reference": {"review_reference": case.rule.review_reference}}[defect]
+        assessor = p.configured(replace(review, **changes))
+    else:
+        record = assessor.reviews[0]
+        records = {"pin": (replace(record, sha256="f"*64),), "reference": (replace(record, approval_reference="other-decision"),),
+                   "empty_reference": (replace(record, approval_reference=""),), "fixture_record": case.assessor.reviews,
+                   "dictionary_record": ({"owner_approved": True},), "boolean_record": (True,),
+                   "mutable_records": list(assessor.reviews), "ambiguous": assessor.reviews*2,
+                   "approval_reference_tamper": (replace(record, review=replace(review, review_reference="synthetic-test:changed-owner-decision"),
+                                                        approval_reference="synthetic-test:changed-owner-decision"),),
+                   "unapproved_review_type": (replace(record, review=case.rule),)}[defect]
+        assessor = replace(assessor, reviews=records)
+    assert assessor(**request) is not module.Decision.ELIGIBLE
+
+
+def test_production_provider_fails_closed_on_source_changes_rollover_and_private_errors(production_case, monkeypatch, caplog, capsys):
+    p = production_case; case = p.case
+    days = iter((DAY, DAY+timedelta(days=1)))
+    assert replace(p.assessor, clock=lambda: next(days))(**case.request) is module.Decision.UNCERTAIN_VALIDITY
+    def fail(*args, **kwargs):
+        raise RuntimeError("SYNTHETIC_APPROVAL_PRIVATE_CANARY")
+    monkeypatch.setattr(module, "load_active_snapshot", fail)
+    assert p.assessor(**case.request) is module.Decision.UNCERTAIN_VALIDITY
+    captured = capsys.readouterr()
+    assert "SYNTHETIC_APPROVAL_PRIVATE_CANARY" not in captured.out + captured.err + caplog.text
+
+
 def test_default_has_no_production_rules_or_io(secured, monkeypatch):
     def forbidden(*args, **kwargs):
         pytest.fail("Empty production rules performed I/O")

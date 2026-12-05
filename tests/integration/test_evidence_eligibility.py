@@ -10,7 +10,7 @@ import sys
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from unit.test_evidence_eligibility import fixture_publication, eligibility_case, dense_env, secured, module, DAY
+from unit.test_evidence_eligibility import fixture_publication, eligibility_case, production_case, dense_env, secured, module, DAY
 from unit.test_ollama_client import local
 
 REFUSAL = {"status": "refusal", "answer": None, "citations": []}
@@ -204,3 +204,74 @@ def test_budget_prefix_preserves_real_review_and_citation_boundary(composed, mon
         assert result.model_dump() == payload
     else:
         assert result.model_dump() == REFUSAL
+
+
+@pytest.mark.parametrize("defect", [None, "no_approval", "missing_optional", "reordered", "extra", "role", "invalid_citation"])
+def test_opt_in_production_provider_preserves_pipeline_guards(composed, production_case, monkeypatch, secured, defect):
+    from askpolicy.storage.index_store import PublishedSnapshot
+
+    case, local, pipeline, payload, run = composed
+    assessor = production_case.assessor
+    selected = case.hits[:5]
+    if defect == "missing_optional":
+        optional = next(h for h in selected if h.child.child_id not in production_case.review.required_child_ids)
+        selected = tuple(h for h in selected if h is not optional)
+    elif defect == "reordered": selected = tuple(reversed(selected))
+    elif defect == "extra": selected = (*selected[:4], case.hits[5])
+    elif defect == "no_approval": assessor = replace(assessor, reviews=())
+    monkeypatch.setattr(PublishedSnapshot, "search", lambda *a, **k: selected)
+    authority = case.context if defect != "role" else secured.authenticate(secured.sign(roles=["hr"]), "hr")
+    output = json.loads(json.dumps(payload))
+    if defect == "invalid_citation":
+        output["citations"].append({"chunk_id": case.hits[5].child.child_id, "quote": "Not supplied"})
+    result = run(configured=replace(pipeline, assess_eligibility=assessor), authority=authority, output=output)
+    assert pipeline.assess_eligibility is case.assessor  # No default/runtime configuration was changed.
+    if defect is None:
+        assert result.model_dump() == payload
+        chat, = [c for c in local.state.calls if c["path"] == "/api/chat"]
+        wire = json.loads(json.loads(chat["body"])["messages"][1]["content"])
+        assert wire["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in case.evidence]
+    else:
+        assert result.model_dump() == REFUSAL
+        assert len([c for c in local.state.calls if c["path"] == "/api/chat"]) == (1 if defect == "invalid_citation" else 0)
+
+
+@pytest.mark.parametrize("approve_selected_prefix", [False, True])
+def test_production_approval_binds_exact_budget_selected_prefix(composed, production_case, monkeypatch, approve_selected_prefix):
+    from askpolicy.generation import pipeline as generation
+    from askpolicy.storage.index_store import PublishedSnapshot
+
+    case, local, pipeline, payload, run = composed
+    assert set(case.rule.required_child_ids) <= {p.child_id for p in case.evidence[:4]}
+    system, user = generation._prompts(case.rule.question, "en", case.evidence[:4])
+    bound = len(system.encode()) + len(user.encode()) + len(generation._json(generation.GenerationOutput.model_json_schema()).encode()) + generation.TEMPLATE_TOKEN_RESERVE + generation.NUM_PREDICT
+    question = case.rule.question + "q" * (4096 - bound)
+    review = replace(production_case.review, question=question)
+    if approve_selected_prefix:
+        review = replace(review, provisions=review.provisions[:4])
+    assessor = production_case.configured(review)
+    monkeypatch.setattr(PublishedSnapshot, "search", lambda *a, **k: case.hits)
+    result = run(configured=replace(pipeline, assess_eligibility=assessor), question=question)
+    if approve_selected_prefix:
+        assert result.model_dump() == payload
+        chat, = [c for c in local.state.calls if c["path"] == "/api/chat"]
+        wire = json.loads(json.loads(chat["body"])["messages"][1]["content"])
+        assert wire["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in case.evidence[:4]]
+    else:
+        # Retaining every required fact is not permission to alter the complete
+        # selected subset bound by a different trusted owner approval record.
+        assert result.model_dump() == REFUSAL and local.state.calls == []
+
+
+@pytest.mark.parametrize("defect", ["artifact", "source_manifest"])
+def test_production_approval_revalidates_trusted_publication(composed, production_case, tmp_path, defect):
+    case, local, pipeline, payload, run = composed
+    copied = tmp_path / "approval-publication"
+    shutil.copytree(case.env.root, copied)
+    assessor = replace(production_case.assessor, release_root=copied)
+    if defect == "artifact":
+        (copied / "releases" / case.rule.release_id / "sqlite/corpus.sqlite").write_bytes(b"altered synthetic image")
+    else:
+        assessor = replace(assessor, source_manifest=case.env.manifest+b" ")
+    assert run(configured=replace(pipeline, release_root=copied, assess_eligibility=assessor)).model_dump() == REFUSAL
+    assert local.state.calls == []

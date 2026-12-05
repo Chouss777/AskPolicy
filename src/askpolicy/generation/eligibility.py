@@ -1,9 +1,10 @@
-"""Narrow reviewed-fixture eligibility; NO production rules are approved.
+"""Shared bound-review checks and the restricted synthetic-fixture assessor.
 
 Trusted server/test code supplies immutable review pins, never request data or
 evaluation labels. A digest proves record integrity, not human review. The only
-accepted review scope is explicitly synthetic_fixture. Defaults perform no I/O
-and always refuse. No configuration loader or production activation is provided.
+accepted scope of TrustedEligibilityAssessor is synthetic_fixture. Defaults
+perform no I/O and refuse. The opt-in production provider is separate; no actual
+production rules, configuration loader or runtime activation are provided.
 """
 
 from collections.abc import Callable
@@ -67,6 +68,11 @@ def review_digest(rule: ReviewedFixtureRule) -> str:
     """Fingerprint all review data; this does not confer approval or authority."""
     if type(rule) is not ReviewedFixtureRule:
         raise ValueError("INVALID_ELIGIBILITY_REVIEW")
+    return _review_digest(rule)
+
+
+def _review_digest(rule) -> str:
+    """Shared fingerprint mechanics; callers enforce their own record types."""
     provisions = []
     for provision in rule.provisions:
         hit = provision.hit
@@ -115,7 +121,15 @@ def _check_review(pin):
         or type(rule.review_reference) is not str
         or not rule.review_reference.startswith("synthetic-fixture:")
         or not rule.review_reference.removeprefix("synthetic-fixture:").strip()
-        or rule.question != normalize_question(rule.question)
+    ):
+        raise ValueError
+    return _check_review_fields(rule, pin.sha256)
+
+
+def _check_review_fields(rule, expected_digest):
+    """Validate a typed caller's complete immutable review, without approval inference."""
+    if (
+        rule.question != normalize_question(rule.question)
         or type(rule.language) is not str or rule.language not in ("fr", "en", "ar")
         or type(rule.active_role) is not str or rule.active_role not in READ_ROLES
         or type(rule.validity_date) is not date
@@ -132,7 +146,7 @@ def _check_review(pin):
         or type(rule.required_child_ids) is not tuple or not rule.required_child_ids
         or any(type(cid) is not str for cid in rule.required_child_ids)
         or len(set(rule.required_child_ids)) != len(rule.required_child_ids)
-        or review_digest(rule) != pin.sha256
+        or _review_digest(rule) != expected_digest
     ):
         raise ValueError
     ids = tuple(p.passage.child_id for p in rule.provisions)
@@ -148,7 +162,8 @@ class TrustedEligibilityAssessor:
     Empty reviews are the production default. Nonempty reviews are synthetic
     fixtures only. No owner approval is inferred from hashes, type, source_type,
     a rule reference, or an ELIGIBLE value. Future production rules need a new
-    explicit owner decision and configuration; no production rule path exists.
+    explicit owner decision and trusted configuration through the separate
+    production provider; this fixture assessor never accepts production records.
     """
 
     release_root: Path
@@ -156,6 +171,14 @@ class TrustedEligibilityAssessor:
     encoder: object = field(repr=False)
     reviews: tuple[ReviewPin, ...] = ()
     clock: Callable[[], date] = field(default=_today, repr=False)
+
+    def _validated_reviews(self):
+        return tuple(_check_review(pin) for pin in self.reviews)
+
+    def _matches_selected_subset(self, rule, evidence, verified):
+        # Fixture reviews permit any already-validated subset containing all
+        # required provisions. Production approval requires exact ordered equality.
+        return True
 
     def __call__(self, *, context: AuthenticatedContext, question: str, language: str,
                  evidence: tuple[AuthorizedPassage, ...], release_id: str,
@@ -179,7 +202,7 @@ class TrustedEligibilityAssessor:
             return Decision.UNCERTAIN_VALIDITY
         if not self.reviews:
             return Decision.UNAVAILABLE
-        rules = tuple(_check_review(pin) for pin in self.reviews)
+        rules = self._validated_reviews()
         day = self.clock()
         if (type(language) is not str or type(validity_date) is not date or type(day) is not date
             or not valid_id(release_id) or not valid_id(snapshot_id)
@@ -236,6 +259,8 @@ class TrustedEligibilityAssessor:
             seen.add(passage.child_id)
         if not set(rule.required_child_ids) <= seen:
             return Decision.INSUFFICIENT_EVIDENCE
+        if not self._matches_selected_subset(rule, evidence, verified):
+            return Decision.UNCERTAIN_VALIDITY
         final_day = self.clock()
         if type(final_day) is not date or final_day != validity_date:
             return Decision.UNCERTAIN_VALIDITY

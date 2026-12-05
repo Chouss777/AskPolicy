@@ -407,6 +407,50 @@ oversized-first refusal, subset/citation identity and role isolation;
 boundary, omitted-required/unreviewed-evidence refusals and positive composition.
 Synthetic tests do not establish production approval or live generation success.
 
+### Step 146 owner approval — opt-in production approval provider
+
+The owner authorizes provider infrastructure only. **No production eligibility
+record is approved or installed**, including Candidate 011. Step 145 is an
+AI-assisted review dossier and technical feasibility evidence, not an owner
+signature, completeness/conflict approval or runtime authorization.
+
+`generation/approval_provider.py` supplies an opt-in `ProductionApprovalProvider`
+using the existing assessor callable and shared verified publication, inventory,
+hydration, role/date and fail-closed checks. Its empty immutable configuration
+refuses without I/O. The existing `TrustedEligibilityAssessor` remains restricted
+to synthetic-fixture records; its existing subset behavior is preserved.
+
+Only trusted server configuration may explicitly supply `OwnerApprovedReview`
+records following a real independent owner decision. The frozen record binds a
+distinct immutable `ProductionReview`, its full SHA-256 and the matching owner
+decision reference. A type, reference string or matching digest does not prove
+human approval. Configuration operators must verify that external decision
+before installing a record; this module neither verifies nor fabricates a human
+signature. There is no request/model/environment/dataset/dossier loader, Boolean
+approval switch or automatic discovery. Synthetic test records simulate this
+trusted configuration over disposable synthetic policies and approve no real case.
+Legacy `synthetic-fixture:` review references cannot serve as owner decisions.
+
+Each review binds the exact question (outer whitespace trimming only), language,
+active role, complete active role-visible source inventory/hashes, required
+provisions, complete ordered selected evidence, conflict clearance, release and
+snapshot identities, raw source/publication manifest hashes, validity date and
+owner reference. Recheck the fingerprint and all existing published-source/ACL
+bindings on every request. Production acceptance additionally requires exact
+ordered equality with the complete reviewed selected subset: even an omitted
+optional passage or reordered evidence requires a separately reviewed record.
+Missing/ambiguous approval, missing/altered/additional evidence, source or identity
+changes, wrong request/role, stale dates and unresolved conflict all refuse.
+
+No provider is wired into runtime or evaluation by this task. The existing
+evaluation preflight still rejects the fixture-assessor hierarchy; separate
+owner-reviewed integration would be needed. No ranking, selection budget,
+generation prompt, citation guard, production rule or default approval changes.
+Enforcement: `tests/unit/test_evidence_eligibility.py` and
+`tests/integration/test_evidence_eligibility.py` exercise synthetic positive
+configuration, exact ordered subsets, immutable pins, malformed/forged records,
+request and source/date/release mismatches, and refusal before inference.
+
 ---
 
 ## 9. Security Threat Model
