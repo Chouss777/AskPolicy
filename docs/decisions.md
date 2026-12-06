@@ -825,6 +825,220 @@ or assertion is rewritten to create a passing result.
 
 ---
 
+### Phase 8 — bounded Sovereign Dossier interface
+
+The owner's Phase 8 request authorizes the offline Streamlit presentation layer,
+Docker integration and security verification under the existing architecture.
+Steps 150–154 above remain unchanged. This implementation uses only the existing
+`GET /auth/verify` and `POST /retrieval/search` HTTP contracts. The backend exposes
+neither password login, verified subject/display-name metadata, generated answers,
+source text nor section titles. The UI must state those limits, display no
+invented publication details and never upgrade ranked IDs into validated evidence.
+No answer/source endpoint, runtime parent expansion, eligibility activation,
+publication, model inference or architecture amendment is authorized here.
+
+Acceptance: `ui/` imports no backend/storage/model/permission machinery and makes
+only bounded, nonredirecting local HTTP requests; backend JWT/role enforcement
+remains authoritative. Session state belongs to one Streamlit WebSocket. Clear
+token/question/results before identity/role transitions, logout, failed authority
+checks and detected expiry, and reject late results with a session/epoch ticket.
+Verify the token before rendering retained data and before/after retrieval; a
+two-second fragment rechecks connected sessions (not token revocation or a promise
+of instantaneous clearing in a suspended browser). Dynamic content uses text/code
+elements only, never HTML interpolation. No user-specific global caches exist.
+Positive ruling views are exercised only in isolated synthetic fixtures whose
+outputs passed the existing backend guard; normal UI has no fixture activation
+switch and no positive-answer HTTP adapter. Display aliases preserve canonical
+IDs and confer no citation authority.
+
+Under Step 154's explicit absent-capability alternative, new security evaluation
+may accept families 07/09 only as **verified absent surfaces**, requiring an exact
+API route inventory with no mounted fallback, negative source/expansion probes,
+rejection of expansion flags and HTTP-only UI/no-source behavior. All original
+ACL/hydration/version checks remain mandatory. This is not authentication or
+security acceptance of a source/expansion implementation; any future exposure
+must satisfy its full contract. Historical 13 PASS / 3 BLOCKED reports are
+preserved. Family 15 remains BLOCKED pending complete authenticated-browser and
+deployment acceptance; real Streamlit script tests and limited browser checks
+must be labeled with their controlled/unauthenticated scope.
+
+Enforcement: `tests/integration/test_ui_api_boundary.py`,
+`tests/integration/test_ui_cache_isolation.py`,
+`tests/integration/test_ui_rendering.py`,
+`tests/integration/test_compose_contract.py`,
+`tests/security/test_parent_expansion.py`, existing
+`tests/security/test_source_access.py` and
+`tests/eval/test_security_evaluation.py`. New evaluator mappings retain failure,
+missing-check and skipped/xfail rejection. The Docker deployment keeps the three
+locked services/ports and named volumes, no UI storage mounts, non-root API/UI,
+disabled access logs and no automatic model provisioning or snapshot activation.
+An unconfigured retrieval backend remains fail-closed with 503.
+
+`docs/phase8-ui-acceptance.md` records actual execution and remaining blockers.
+Component tests, a conditional Phase 7 decision and fixture positives do not
+establish Phase 8 completion, full positive-generation evaluation, live security
+certification or portfolio-release readiness. No release gate is silently waived.
+
+---
+
+### Phase 8B owner authorization — authenticated generation display contract
+
+The owner explicitly authorizes extending the existing query/session response
+contract to display backend-validated answers, safe refusal reasons, canonical
+citations with exact quotations and available document/section metadata, plus
+authenticated display identity in the Streamlit UI. This records the genuine
+project-chat decision, not a signature or production eligibility approval.
+Steps 150–154 and the Phase 8 findings above remain unchanged historical records.
+
+Compatibility: the route inventory remains `GET /auth/verify` and
+`POST /retrieval/search`, sharing the existing single JWT dependency/verifier.
+Default session verification and `{query: ...}` retrieval retain their original
+response shapes. `GET /auth/verify?display_identity=true` additionally returns
+`display_identity` from the backend-verified JWT subject, never request/model
+claims. A query explicitly selecting `response_mode: generation` must include
+`language: fr|en|ar`; all other request fields remain forbidden, including roles,
+source IDs, dates, expansion flags and approval assertions.
+
+The generation response contains active role, verified display identity, status,
+validation status, answer/refusal reason, citations and release/snapshot fields.
+Answers require `validation_status: validated`, nonblank text and canonical
+`child:<sha256>` citations with verbatim quote, document ID/title and nullable
+original section heading. Metadata comes only from the exact selected, hydrated
+evidence bound to the existing guarded pipeline result, never global ID lookup
+or model metadata. Recheck citation/role/release/snapshot/date bindings and JWT
+expiry/grants after blocking work before returning the response. The original
+pipeline `answer()` projection remains compatible; its server-only receipt
+interface is not a model/request approval or public source reader.
+
+Every controlled refusal uses `refusal_reason: unavailable`, null answer and
+release/snapshot, empty citations and no document/section metadata. Missing
+configuration/eligibility and unavailable/unauthorized/conflicting evidence must
+not disclose different source identities or explanations. Normal API construction
+contains no configured positive pipeline/assessor and refuses before model or
+publication I/O. No environment/request fixture switch is introduced. Positive
+tests may explicitly inject synthetic trusted server fixtures into an isolated
+factory; this grants no production rule, publication or live Ollama permission.
+
+The UI consumes the typed backend contract without reading sources or deciding
+ACLs/eligibility. Dynamic identity/answer/quote/metadata remains text-only. E aliases
+are display labels derived from canonical citations. Generation work runs outside
+the Streamlit script thread, with per-session epoch/identity binding so logout,
+role/user changes and expiry can discard delayed responses immediately. No global
+user-data executor/cache is introduced; logout does not claim JWT revocation.
+
+Enforcement: `tests/unit/test_generation_response.py`,
+`tests/integration/test_generation_api.py`, existing pipeline/citation/refusal and
+authentication tests, plus the Phase 8 UI/session/negative-surface tests. Strict
+response schema tests execute before endpoint implementation. Source-ID access
+and runtime parent expansion remain absent; returning already-authorized citation
+quotations is not an arbitrary source or parent endpoint. Full future-exposure
+contracts remain mandatory. Isolated Docker smoke/browser fixtures must preserve
+existing named volumes/runtime data and stop with `down` without `-v`.
+
+The Phase 8B section of `docs/phase8-ui-acceptance.md` and
+`runtime/reports/phase8b_verification.json` record actual PASS/FAIL/BLOCKED evidence.
+Prior Phase 8 verification is preserved. Broader multi-case positive-generation
+evaluation and all remaining release obligations remain incomplete until measured;
+this authorization neither tunes held-out data nor closes Phase 8 automatically.
+
+---
+
+### Phase 8C factual verification — three-service deployment, closure BLOCKED
+
+The owner authorized an isolated deployment verification only, without production
+behavior changes, model provisioning, inference, eligibility activation or closure
+approval. Historical Steps 150–154 and Phase 8/8B records remain unchanged.
+
+The locked host ports were verified available by actual local socket binding.
+Ephemeral strong JWT configuration was supplied only in child-process environment
+for Compose configuration, startup, checks and teardown; no values were printed
+or persisted to files. The locked API, UI and Ollama services all built/started
+and reached running/healthy state. API/UI endpoints and API-container HTTP access
+to Ollama's internal /api/version and /api/tags succeeded. This establishes network
+and daemon readiness, not configured generation or inference readiness.
+
+The fresh isolated Ollama named volume contains zero installed models.
+`ollama show qwen3:4b-instruct` failed because the model is absent. The approved
+full digest remains the Step 125 pin; no installed digest can be confirmed and no
+pull, copy, replacement or substitution was performed. Explicit owner approval
+for provisioning and a subsequent exact-digest check are required. Isolation does
+not claim access to the native Windows model cache or any unrelated named volume.
+
+Actual deployed API checks passed for authenticated employee/HR identities,
+ungranted role HTTP 403, missing/expired token HTTP 401 and non-disclosing default-
+deny generation refusals (empty citations, null answer/publication, no-store).
+The fresh UI rendered sign-in, but its authenticated smoke was BLOCKED by the
+paste-only synthetic credential handoff. A clipboard-read action was rejected by
+automatic approval review and not bypassed. The nine Phase 8B authenticated
+browser-isolation scenarios remain valid historical evidence for unchanged
+sources, not newly executed Phase 8C cases. No fixture bypass was introduced.
+
+Both isolated Compose attempts were stopped without -v; existing named volumes
+were retained, no own containers remained, and ephemeral environment values were
+cleared after teardown. The first attempt's disposal harness incorrectly treated
+HTTP header names as case-sensitive; the corrected harness's actual responses
+confirmed `cache-control: no-store`. No product code or assertion was weakened.
+
+Phase 8 technical/security closure recommendation remains BLOCKED by approved-
+model provisioning/readiness and the fresh authenticated UI smoke limitation.
+Broader multi-case positive generation/semantic/latency evaluation remains
+incomplete under the Step 154 conditional acceptance. Default-deny eligibility,
+source/parent absent-surface obligations and remaining delivery/release gates are
+not waived. Internal HTTP connectivity is not approval to change the existing
+Ollama client's loopback-only contract. No Phase 8 closure, production eligibility
+or portfolio-release readiness is claimed. Exact commands, outcomes, preservation
+hashes and security counts are in runtime/reports/phase8c_verification.json and
+the clearly identified Phase 8C acceptance section.
+
+### Phase 8D factual verification — exact-pin provisioning and isolated smoke
+
+The owner explicitly authorized provisioning only qwen3:4b-instruct into the
+isolated Compose Ollama named volume and an in-memory synthetic-credential UI/API
+smoke. This authorizes neither live inference nor production eligibility or owner
+closure. All Steps 150–154 and Phase 8/8B/8C records remain historical evidence.
+
+The full three-service stack was built and checked with strong ephemeral JWT
+settings retained for the whole Compose lifecycle. Actual model pull exit:
+0; installed digest match: true.
+Independent on-container manifest verification: PASS. The approved
+digest remains the unchanged Step 125 pin. No model substitution was performed.
+Model/daemon availability does not establish inference or semantic readiness.
+The local tag manifest wraps the original immutable manifest; its own byte hash
+differs from the approved original. The original embedded bytes hash exactly to
+the pin, its configuration/layers match, and all five referenced artifacts were
+independently size/hash verified. The same six hashes were confirmed after down
+using a network-disabled helper and a read-only named-volume mount.
+
+Actual browser smoke: PASS. A disposable read-only mounted test
+wrapper generated synthetic JWTs in its isolated server process and populated the
+existing login widget in memory; the unchanged UI submitted them to the real JWT
+verifier. No clipboard or tool-visible credential values were used. This test-only
+issuer configuration and the existing Phase 8B mocked model/hydration factory
+were not included in the production image or normal application configuration.
+Normal entrypoint default-deny checks were executed separately. Positive fixture
+rendering is not a real-model or real-publication answer claim.
+
+Security evaluation: 327 PASS / 0 FAIL / 0 SKIP /
+0 XFAIL; families 16 PASS / 0 FAIL /
+0 BLOCKED; exit 0. Unchanged Phase 8B full-suite
+evidence (2815 PASS, no FAIL/SKIP/XFAIL) is reused, not rerun. No runtime source,
+dependency, test or enforced behavior changed in this task. The exact two source/
+parent-absent routes and default-deny production eligibility remain unchanged.
+
+Both fixture overrides and synthetic issuer settings were confined to the isolated
+verification stack; down completed without -v, preserved the model and all prior
+named volumes, and no own containers remained. JWT variables were cleared only
+after teardown. No live model inference or new publication was executed.
+
+Phase 8 technical/security recommendation: PASS_RECOMMENDATION_PENDING_OWNER_CLOSURE. This is an evidence-backed
+recommendation only, not a fabricated owner acceptance or automatic closure.
+Broader multi-case positive-generation evaluation and independent semantic/latency
+evidence remain incomplete under Step 154. No full evaluation completion,
+production eligibility or portfolio-release readiness is certified. Remaining
+delivery and future live-client integration obligations are not silently waived.
+Exact commands, evidence scope and unresolved issues are recorded in
+runtime/reports/phase8d_verification.json and the Phase 8D acceptance section.
+
 ## 9. Security Threat Model
 
 | Threat | Enforced safeguard |

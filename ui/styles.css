@@ -1,0 +1,26 @@
+/* Offline system fonts only. Static selectors, never interpolated user text. */
+:root { --ink:#181A1F; --navy:#1B365D; --paper:#F6F4EF; --card:#FDFCF9; }
+.stApp { background:var(--paper); color:var(--ink); }
+[data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"], #MainMenu, footer { display:none; }
+[data-testid="stHeader"] { background:transparent; }
+.st-key-dossier h1, .st-key-dossier h2, .st-key-dossier h3 { font-family:Georgia,'Times New Roman',serif; letter-spacing:-.025em; }
+.st-key-dossier { max-width:1360px; margin:auto; }
+.st-key-signin,.st-key-inquiry,.st-key-exhibit,.st-key-masthead { background:var(--card); border:1px solid #D8D5CD; border-radius:6px; padding:1.25rem; }
+.st-key-signin { margin-top:2rem; border-top:4px solid var(--navy); }
+.st-key-masthead { border-top:3px solid var(--navy); margin-bottom:1.25rem; }
+.st-key-role_employee,.st-key-role_hr,.st-key-role_finance,.st-key-role_it_security { border-radius:999px; padding:.2rem .75rem; font-weight:600; }
+.st-key-role_employee { background:#E5EDF6; color:#1B365D; }
+.st-key-role_hr { background:#EFE7F5; color:#503369; }
+.st-key-role_finance { background:#E4EEE7; color:#245A3B; }
+.st-key-role_it_security { background:#E8EDF0; color:#263E4E; }
+.st-key-protected { background:#FEF3C7; color:#763500; border-left:4px solid #B45309; border-radius:6px; padding:1rem; }
+.st-key-ruling { background:#FDFCF9; border-top:4px solid #126147; border-radius:6px; padding:1rem; }
+.st-key-verification { color:#126147; background:#E6F2EB; border-radius:6px; padding:.4rem .7rem; }
+.st-key-exhibit [class*="st-key-evidence_"] { border-top:1px solid #D8D5CD; padding:.8rem 0; }
+.st-key-dossier pre,.st-key-dossier code { font-family:Consolas,'Courier New',monospace; overflow-wrap:anywhere; white-space:pre-wrap; }
+.st-key-dossier button { border-radius:6px; }
+.st-key-dossier button:focus-visible,.st-key-dossier input:focus-visible,.st-key-dossier textarea:focus-visible { outline:3px solid #1B365D; outline-offset:3px; }
+body:has(#rtl-marker) .st-key-dossier { direction:rtl; text-align:right; }
+body:has(#rtl-marker) .st-key-dossier input,body:has(#rtl-marker) .st-key-dossier textarea { direction:rtl; }
+body:has(#rtl-marker) .st-key-dossier pre { direction:ltr; text-align:left; }
+@media (max-width:760px) { .st-key-dossier [data-testid="stHorizontalBlock"] { flex-wrap:wrap; } .st-key-dossier [data-testid="stColumn"] { min-width:100% !important; } .st-key-signin { margin-top:0; } }

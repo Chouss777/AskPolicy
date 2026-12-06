@@ -5,10 +5,12 @@ from typing import Annotated
 
 from fastapi import Depends, HTTPException, Request
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
+from starlette.concurrency import run_in_threadpool
 
 from ..auth.context import AuthenticatedContext
 from ..auth.jwt import ReadRole
 from .retrieval_runtime import QueryLimitError
+from .generation_response import GenerationQuery, QueryResponse
 
 
 Digest = Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]
@@ -75,25 +77,42 @@ class RetrievalNoStore:
         await self.app(scope, receive, no_store)
 
 
-def register_retrieval(app, require_context, runtime) -> None:
-    async def validated_query(request: Request, context: AuthenticatedContext = Depends(require_context)) -> SearchQuery:
+def register_retrieval(app, require_context, runtime, generation_runtime) -> None:
+    async def validated_query(request: Request, context: AuthenticatedContext = Depends(require_context)) -> SearchQuery | GenerationQuery:
         try:
             raw = bytearray()
             async for chunk in request.stream():
                 if len(raw) + len(chunk) > 32768:
                     raise ValueError("REQUEST_TOO_LARGE")
                 raw.extend(chunk)
-            return SearchQuery.model_validate(json.loads(raw))
+            def unique(pairs):
+                value = {}
+                for key,item in pairs:
+                    if key in value:
+                        raise ValueError
+                    value[key] = item
+                return value
+            value = json.loads(raw,object_pairs_hook=unique)
+            model = GenerationQuery if type(value) is dict and value.get('response_mode') == 'generation' else SearchQuery
+            return model.model_validate(value)
         except Exception:
             raise HTTPException(status_code=422, detail="Invalid query") from None
 
-    @app.post("/retrieval/search", response_model=SearchResponse)
-    def search(
+    @app.post("/retrieval/search", response_model=SearchResponse | QueryResponse)
+    async def search(
+        request: Request,
         context: AuthenticatedContext = Depends(require_context),
-        payload: SearchQuery = Depends(validated_query),
-    ) -> SearchResponse:
+        payload: SearchQuery | GenerationQuery = Depends(validated_query),
+    ) -> SearchResponse | QueryResponse:
+        if type(payload) is GenerationQuery:
+            result = await run_in_threadpool(generation_runtime.respond,context,payload)
+            # Expiry/signature/grants are checked again after blocking work.
+            fresh = await require_context(request)
+            if (fresh.subject,fresh.active_role,fresh.grants) != (context.subject,context.active_role,context.grants):
+                raise HTTPException(status_code=403,detail='Access denied')
+            return result
         try:
-            return runtime.search(context, payload.query)
+            return await run_in_threadpool(runtime.search, context, payload.query)
         except QueryLimitError:
             raise HTTPException(status_code=422, detail="Invalid query") from None
         except Exception:

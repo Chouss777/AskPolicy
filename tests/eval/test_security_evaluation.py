@@ -40,7 +40,12 @@ def summary(e, code=0):
 def test_contract_has_sixteen_unique_families_and_explicit_unresolved_gaps():
     assert [f.id for f in runner.FAMILIES] == [f"{n:02}" for n in range(1, 17)]
     assert len({f.name for f in runner.FAMILIES}) == 16
-    assert {f.id for f in runner.FAMILIES if f.gap} == {"07", "09", "15"}
+    assert {f.id for f in runner.FAMILIES if f.gap} == {"15"}
+    for identity in ("07", "09"):
+        family = next(f for f in runner.FAMILIES if f.id == identity)
+        assert 'verified absent surface' in family.name
+        assert 'tests/security/test_parent_expansion.py' in family.checks
+        assert 'tests/integration/test_ui_api_boundary.py' in family.checks
     for family in runner.FAMILIES:
         assert family.checks
         for selector in family.checks:
@@ -110,7 +115,7 @@ def test_known_gap_stays_blocked_despite_passing_supporting_checks():
     assert result["status"] == result["families"][0]["status"] == "BLOCKED"
 
 
-@pytest.mark.parametrize("identity", ["07", "09", "15"])
+@pytest.mark.parametrize("identity", ["15"])
 def test_actual_feature_gap_remains_blocked_when_every_mapped_check_passes(identity):
     family = next(f for f in runner.FAMILIES if f.id == identity)
     evidence = runner.Evidence()
@@ -138,7 +143,27 @@ def test_surface_and_existing_parent_checks_are_selected_without_replacing_featu
     assert runner.check("integration/test_chunk_boundaries", "test_extraction_rejects_parent_with_acl_different_from_validated_metadata") in by_id["09"].checks
     assert runner.check("integration/test_chunk_boundaries", "test_real_policy_parents_cannot_be_reused_across_boundaries") in by_id["09"].checks
     assert runner.check("unit/test_evidence_hydration", "test_bounded_tuple_and_original_order") in by_id["09"].checks
-    assert all(by_id[i].gap for i in ("07", "09", "15"))
+    assert by_id['15'].gap
+    # Step 154/Phase 8 explicitly permits tested absence instead of invented
+    # source/expansion capabilities; all original boundary selectors remain.
+    assert all(not by_id[i].gap and 'verified absent surface' in by_id[i].name for i in ('07','09'))
+
+
+@pytest.mark.parametrize('identity',['07','09'])
+def test_absent_surface_family_requires_every_old_and_new_boundary_check(identity):
+    family = next(f for f in runner.FAMILIES if f.id == identity)
+    evidence = runner.Evidence()
+    for selector in family.checks:
+        node = selector if '::' in selector else selector+'::test_fixture_surface'
+        evidence.collected.append(node)
+        for phase in ('setup','call','teardown'):
+            evidence.pytest_runtest_logreport(observed(phase=phase,node=node))
+    assert runner.summarize(evidence,0,(family,),())['families'][0]['status'] == 'PASS'
+    node = evidence.collected[-1]
+    evidence.phases[node][1]['outcome'] = 'failed'
+    assert runner.summarize(evidence,1,(family,),())['families'][0]['status'] == 'FAIL'
+    evidence.collected.remove(node)
+    assert runner.summarize(evidence,0,(family,),())['families'][0]['status'] == 'BLOCKED'
 
 
 def test_supplemental_logging_failure_is_not_ignored():

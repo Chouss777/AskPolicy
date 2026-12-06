@@ -85,17 +85,7 @@ class RetrievalRuntime:
                 )["input_ids"]
                 if len(tokens) > encoder.max_input_tokens:
                     raise QueryLimitError("QUERY_TOO_LONG")
-                from ..storage.index_store import safe_path
-                from ..storage.publication import load_active_snapshot
-                from ..storage.snapshot import DraftSnapshotConfig
-
-                manifest = safe_path(self.config.manifest_path).read_bytes()
-                handle = load_active_snapshot(
-                    safe_path(self.config.release_root), manifest=manifest,
-                    snapshot_config=DraftSnapshotConfig(), validity_date=day, encoder=encoder,
-                )
-                if handle.status != "PUBLISHED":
-                    raise RetrievalUnavailable("RETRIEVAL_UNAVAILABLE")
+                handle = self._load_snapshot(day, encoder)
                 hits = handle.search(context, query=query, validity_date=day)
                 if any(h.active_role != context.active_role or
                        h.candidate_snapshot_id != handle.faiss.snapshot.candidate_snapshot_id for h in hits):
@@ -113,3 +103,18 @@ class RetrievalRuntime:
             raise
         except Exception:
             raise RetrievalUnavailable("RETRIEVAL_UNAVAILABLE") from None
+
+    def _load_snapshot(self, day, encoder=None):
+        """Shared trusted loader; caller holds this runtime's serialization lock."""
+        from ..storage.index_store import safe_path
+        from ..storage.publication import load_active_snapshot
+        from ..storage.snapshot import DraftSnapshotConfig
+        if type(self.config) is not RetrievalConfig or type(day) is not date:
+            raise RetrievalUnavailable('RETRIEVAL_UNAVAILABLE')
+        encoder = self._load_encoder() if encoder is None else encoder
+        manifest = safe_path(self.config.manifest_path).read_bytes()
+        handle = load_active_snapshot(safe_path(self.config.release_root), manifest=manifest,
+            snapshot_config=DraftSnapshotConfig(), validity_date=day, encoder=encoder)
+        if handle.status != 'PUBLISHED':
+            raise RetrievalUnavailable('RETRIEVAL_UNAVAILABLE')
+        return handle

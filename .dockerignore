@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!src/
+!src/**
+!ui/
+!ui/**
+!.streamlit/
+!.streamlit/config.toml
+**/__pycache__/
+**/*.pyc

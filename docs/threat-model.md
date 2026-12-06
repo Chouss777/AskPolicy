@@ -105,3 +105,50 @@ Phase 7. Missing production eligibility and live positive RAG validation remain
 separate gaps. Runtime publication validity must be checked at its actual UTC
 execution date for any future live evaluation. Source endpoint, parent expansion
 and UI cache protections require separately authorized implementation and tests.
+
+## Phase 8 current-surface update
+
+The Step 154 owner sequencing decision and Phase 8 request explicitly permit
+verified absence for source access and parent expansion. Their historical
+BLOCKED results above are preserved. The new evaluation retains all original
+boundary tests and adds `test_parent_expansion.py` for the exact two-route
+inventory (no mounts), method/role-negative probes and rejection of expansion
+flags before data access. `test_ui_api_boundary.py` rejects any UI source/parent
+request or direct storage/model import. A new family 07/09 PASS means only that
+these absent exposure paths were checked, never that an endpoint or expansion
+feature exists. Future exposure requires full authenticated ACL/version/release/
+snapshot checks. No endpoint is invented to satisfy a test.
+
+The Streamlit interface now has real script-level role/user/logout/expiry and
+stale-response tests using controlled HTTP responses, with safe text rendering
+and no global user caches. Local browser observations cover sign-in, Arabic RTL,
+mobile layout, keyboard access and independent anonymous tab state. They do not
+establish authenticated deployed answer/evidence isolation. Family 15 therefore
+remains BLOCKED; no complete UI security closure is claimed from simulated HTTP
+alone. Connected sessions recheck backend authority every two seconds, plus each
+render/request; suspended/disconnected browsers are not claimed to clear at the
+exact instant of token expiry, and logout does not revoke an existing JWT.
+
+Normal UI consumes only token verification and ranked retrieval metadata. No
+generation/source endpoint, source text reconstruction, parent expansion or
+production eligibility is activated. Synthetic positive cards come only from
+isolated tests after the real backend guard; they are explicitly labeled fixtures.
+Step 152's one real pilot and Step 154's owner semantic PASS do not complete the
+broader generation/semantic/latency release evaluation. Docker build/runtime
+verification is separately required; see `docs/phase8-ui-acceptance.md`.
+
+
+## Phase 8B current-surface evidence
+
+The Phase 8 statements immediately above remain historical. The authorized
+generation response now projects guarded canonical citations and verified JWT
+subject through the same two routes; it does not create source-ID access or
+parent expansion. Authenticated cache acceptance now has nine recorded browser
+checks against real isolated UI/API containers (including expiry, multi-session,
+logout/role changes while requests are pending). The evaluator requires current
+source/image/fixture bindings and successful preserving cleanup before closing
+family 15. Synthetic publication/model transport in this deployment is explicitly
+separate from real inference, production eligibility and semantic certification.
+The complete three-service smoke remains blocked by occupied host port 11434.
+See docs/phase8-ui-acceptance.md Phase 8B and phase8b_verification.json for actual
+counts and limitations; no universal zero-exposure or production readiness claim.

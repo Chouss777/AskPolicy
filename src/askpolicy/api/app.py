@@ -15,10 +15,13 @@ from ..auth.jwt import JWTConfig, JWTVerifier
 from ..config import load_jwt_config
 from .retrieval import register_retrieval
 from .retrieval_runtime import RetrievalConfig, RetrievalRuntime, load_retrieval_config, utc_today
+from .generation_response import LegacySession, SessionResponse
+from .generation_runtime import GenerationRuntime
 
 
 def create_app(*, jwt_config: JWTConfig | None = None,
-               retrieval_config: RetrievalConfig | None = None, clock=utc_today) -> FastAPI:
+               retrieval_config: RetrievalConfig | None = None, clock=utc_today,
+               generation_pipeline=None) -> FastAPI:
     """Validate security configuration before constructing any routes.
 
     The zero-argument Uvicorn entry point uses the process environment.
@@ -34,12 +37,15 @@ def create_app(*, jwt_config: JWTConfig | None = None,
     runtime = RetrievalRuntime(retrieval_config, clock=clock)
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None, redirect_slashes=False)
 
-    @app.get("/auth/verify")
+    @app.get("/auth/verify", response_model=SessionResponse | LegacySession)
     async def verify(
         response: Response, context: AuthenticatedContext = Depends(require_context),
-    ) -> dict[str, bool | str]:
+        display_identity: bool = False,
+    ) -> SessionResponse | LegacySession:
         response.headers["Cache-Control"] = "no-store"
-        return {"authenticated": True, "active_role": context.active_role}
+        if display_identity:
+            return SessionResponse(authenticated=True,active_role=context.active_role,display_identity=context.subject)
+        return LegacySession(authenticated=True,active_role=context.active_role)
 
-    register_retrieval(app, require_context, runtime)
+    register_retrieval(app, require_context, runtime, GenerationRuntime(runtime,generation_pipeline))
     return app

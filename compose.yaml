@@ -1,23 +1,55 @@
-services: # Phase 8 service stubs
-  api: # Phase 8 API service stub
-    image: askpolicy-api:phase8-placeholder # Phase 8 API image stub
+services:
+  api:
+    build: .
+    image: askpolicy-local:phase8
     ports:
-      - "8000:8000" # Phase 8 API port wiring stub
+      - "127.0.0.1:8000:8000"
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Set a strong JWT_SECRET in the local environment}
+      JWT_ISSUER: ${JWT_ISSUER:?Set JWT_ISSUER}
+      JWT_AUDIENCE: ${JWT_AUDIENCE:?Set JWT_AUDIENCE}
+    command: ["uvicorn", "askpolicy.api.app:create_app", "--factory", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
     volumes:
-      - app_data:/app/data # Phase 8 application data wiring stub
-      - indexes:/app/indexes # Phase 8 index storage wiring stub
-  ui: # Phase 8 UI service stub
-    image: askpolicy-ui:phase8-placeholder # Phase 8 UI image stub
+      - app_data:/app/data
+      - indexes:/app/indexes
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import http.client,sys;c=http.client.HTTPConnection('127.0.0.1',8000,timeout=2);c.request('GET','/auth/verify');sys.exit(c.getresponse().status!=401)"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  ui:
+    build: .
+    image: askpolicy-local:phase8
+    command: ["streamlit", "run", "ui/app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    environment:
+      ASKPOLICY_API_URL: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
     ports:
-      - "8501:8501" # Phase 8 UI port wiring stub
-  ollama: # Phase 8 Ollama service stub
-    image: ollama/ollama:phase8-placeholder # Phase 8 Ollama image stub
+      - "127.0.0.1:8501:8501"
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import http.client,sys;c=http.client.HTTPConnection('127.0.0.1',8501,timeout=2);c.request('GET','/_stcore/health');sys.exit(c.getresponse().status!=200)"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  ollama:
+    image: ollama/ollama:0.40.21
+    environment:
+      OLLAMA_NO_CLOUD: "1"
     ports:
-      - "11434:11434" # Phase 8 Ollama port wiring stub
+      - "127.0.0.1:11434:11434"
     volumes:
-      - ollama_models:/root/.ollama # Phase 8 model storage wiring stub
+      - ollama_models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
 
-volumes: # Phase 8 named volume declarations
-  app_data: # Phase 8 application data volume stub
-  indexes: # Phase 8 index volume stub
-  ollama_models: # Phase 8 model volume stub
+volumes:
+  app_data:
+  indexes:
+  ollama_models:

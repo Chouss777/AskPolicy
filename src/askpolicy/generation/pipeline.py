@@ -140,6 +140,21 @@ def _ranked_prefix(question: str, language: Language, passages: tuple[Authorized
     raise ValueError
 
 
+@dataclass(frozen=True, slots=True, repr=False)
+class GenerationReceipt:
+    """Server-only result plus exact selected evidence; never accepted from JSON."""
+    output: GenerationOutput
+    evidence: tuple[AuthorizedPassage, ...] = ()
+    hits: tuple[HybridHit, ...] = ()
+    release_id: str | None = None
+    snapshot_id: str | None = None
+    validity_date: date | None = None
+
+
+def _closed_receipt(context):
+    return GenerationReceipt(_refuse(context))
+
+
 @dataclass(frozen=True, slots=True)
 class GenerationPipeline:
     """Trusted process configuration; no user-specific evidence or answer cache.
@@ -162,6 +177,13 @@ class GenerationPipeline:
         self, context: AuthenticatedContext, question: str, *,
         snapshot: PublishedSnapshot, language: Language,
     ) -> GenerationOutput:
+        """Compatibility projection: preserve the original generation contract."""
+        return self.answer_with_evidence(context, question, snapshot=snapshot, language=language).output
+
+    def answer_with_evidence(
+        self, context: AuthenticatedContext, question: str, *,
+        snapshot: PublishedSnapshot, language: Language,
+    ) -> GenerationReceipt:
         """Return an all-or-nothing guarded answer or indistinguishable refusal.
 
         Authentication must precede this call. Existing auth errors, including
@@ -175,20 +197,20 @@ class GenerationPipeline:
             if (type(question) is not str or not question.strip()
                 or len(question) > 4096 or type(language) is not str or language not in ("fr", "en", "ar")
                 or self.assess_eligibility is None):
-                return _refuse(context)
+                return _closed_receipt(context)
             if type(snapshot) is not PublishedSnapshot or snapshot.status != "PUBLISHED":
-                return _refuse(context)
+                return _closed_receipt(context)
             release_id = snapshot.release_id
             snapshot_id = snapshot.bm25.snapshot.candidate_snapshot_id
             if (not valid_id(release_id) or not valid_id(snapshot.manifest_hash) or not valid_id(snapshot_id)
                 or snapshot_id != snapshot.faiss.snapshot.candidate_snapshot_id):
-                return _refuse(context)
+                return _closed_receipt(context)
             day = self.clock()
             if type(day) is not date:
-                return _refuse(context)
+                return _closed_receipt(context)
             hits = snapshot.search(context, query=question, validity_date=day)
             if type(hits) is not tuple or not 0 < len(hits) <= 20:
-                return _refuse(context)
+                return _closed_receipt(context)
             passages = hydrate_published_hits(snapshot, context, hits, release_root=self.release_root, validity_date=day)
             _bound_evidence(passages, hits, context=context, release_id=release_id, snapshot_id=snapshot_id)
             evidence, system, user = _ranked_prefix(question, language, passages)
@@ -197,21 +219,24 @@ class GenerationPipeline:
                 release_id=release_id, snapshot_id=snapshot_id, validity_date=day,
             )
             if type(decision) is not EvidenceEligibility or decision is not EvidenceEligibility.ELIGIBLE:
-                return _refuse(context)
+                return _closed_receipt(context)
             raw = self._client.generate(system, user)
             if type(raw) is not str or len(raw.encode("utf-8")) > MAX_GENERATED_BYTES:
-                return _refuse(context)
+                return _closed_receipt(context)
             # Recheck validity, artifacts and ACLs after blocking inference. Pin
             # the same release; never reread a pointer or globally search again.
             if self.clock() != day:
-                return _refuse(context)
+                return _closed_receipt(context)
             current = hydrate_published_hits(snapshot, context, hits, release_root=self.release_root, validity_date=day)
             if current != passages:
-                return _refuse(context)
-            return guard_generation_response(
+                return _closed_receipt(context)
+            output = guard_generation_response(
                 raw, context=context, evidence=evidence, release_id=release_id,
                 snapshot_id=snapshot_id, eligibility=decision,
             )
+            if output.status != 'answer':
+                return GenerationReceipt(output)
+            return GenerationReceipt(output, evidence, hits[:len(evidence)], release_id, snapshot_id, day)
         except (AuthenticationError, ActiveRoleError):
             raise
         except HTTPException as error:
@@ -219,4 +244,4 @@ class GenerationPipeline:
                 raise
         except Exception:
             pass
-        return _refuse(context)
+        return _closed_receipt(context)
