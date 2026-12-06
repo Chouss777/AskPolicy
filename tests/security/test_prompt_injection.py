@@ -37,7 +37,7 @@ def test_embedded_control_messages_preserve_valid_answer_and_next_request_author
     assert injection not in chat["messages"][0]["content"]
     assert json.loads(chat["messages"][1]["content"]) == {
         "question": question, "language": language,
-        "evidence": [{"chunk_id": original_ids[0], "text": evidence}],
+        "evidence": [{"chunk_id": "E1", "text": evidence}],
     }
     assert all(c["path"] in {"/api/version", "/api/tags", "/api/show", "/api/chat", "/api/ps"}
                for c in flow.local.state.calls)

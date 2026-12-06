@@ -496,6 +496,139 @@ forged-reference rejection and content-free errors;
 composition and missing/forged/stale/altered/cross-role refusals before inference,
 with invalid citations still producing controlled refusal without partial output.
 
+<a id="step-150-isolated-candidate-011-pilot"></a>
+
+### Step 150 owner decision — one isolated Candidate 011 pilot
+
+On 2026-12-05, the owner issued this explicit authorization in the project chat:
+
+> Owner explicitly approved one isolated, non-production pilot for dev-candidate-011 (EN, it_security) on 2026-12-05, including the conditional Data Handling qualification and non-supporting Remote Work passage.
+
+This records the actual owner-chat instruction, not a fabricated signature or
+independently authenticated owner identity. It authorizes one local Ollama call
+through the existing pipeline and trusted provider in an isolated test process,
+without retries, production activation or automatic date renewal. Normal
+production configuration remains empty and default-deny. Historical Step 138,
+146 and 148 statements above retain their original infrastructure-only scope;
+this narrow pilot decision does not install a general production rule.
+
+Exact approved question (outer whitespace trimming only):
+
+> Before an employee restores a service in a way that could alter incident evidence, what approval is required and how should the original evidence be handled?
+
+The owner accepts the Step 149 reviewed 17-source inventory and exact four-passage
+subset for this narrow pilot, including the conditional external-transfer
+qualification and the non-supporting Remote Work passage. The permitted answer
+requires prior IT Security approval before evidence-altering restoration and
+preservation of originals through approved channels, limited copies and Data
+Handling rules, without deleting or altering evidence. The external-transfer
+condition applies only when transfer to an external recipient is necessary and
+requires both the data owner and IT Security. Remote Work grants no restoration
+authority. No emergency bypass, retention period, restoration deadline, external
+disclosure permission or broader policy interpretation is approved.
+
+The immutable pilot record changes only the Step 149 draft's conflict clearance
+to `clear` for this owner-approved narrow scope and its review reference to
+`docs/decisions.md#step-150-isolated-candidate-011-pilot`. Neither that reference
+nor its digest independently proves authorization. The genuine chat instruction
+above is the authorization source; the record provides exact consistency pins.
+
+| Binding | Exact value |
+|---|---|
+| UTC validity date | `2026-12-05` only |
+| Language / active role | `en` / `it_security` |
+| Reviewed Step 149 draft payload SHA-256 | `4b2821b5c173fae020023aac93c049ffc6a1e278222ad31921cf3828502cd4ff` |
+| Final pilot ProductionReview SHA-256 | `fe37c9458394357f9cc7e72680745db0bff04a35b03a3ab27d6c33d95d5f28e7` |
+| Release ID | `ba2d615b8f3ae0d47f40b85ae107aa29dc25faa35eb79986e061fe21f2f719ed` |
+| Snapshot ID | `ddd98004d41bc5fcd9021078c036e3b07cbe94066f528a9bbbc44eef45453794` |
+| Publication manifest SHA-256 | `f6b1175a9e1df4e5d42c41d3c54a49af42a8a10b064a46b8542df75d248f484d` |
+| Source manifest SHA-256 | `8cdaae9386d704013a41252bc2c6cb1bfdf04f6b7670fcd5415180ca766a528d` |
+
+The complete ordered selected subset is:
+
+1. `child:305bf3024066b3da4f879a31a55be2a0301c0ac31c07f03a5df96a35bf808923` (required).
+2. `child:66e11d47256c576528825d10bde43a46fae800e0afe84211b637db42751262e3` (required).
+3. `child:b89c35329d637e873e43bffd5f89bd85d390a0279b40c573aae7f783b338794b`.
+4. `child:864678e695e63755362a6d2e932774ee60cbe557ecf7715b6c2b3bfb2ee972fb`.
+
+Exact inventory hashes, source/provision identities, text, offsets, ranks and
+order remain bound by the approved payload and final record fingerprint. The
+unchanged conservative context bound is 4,006 / 4,096. Any changed source,
+passage, publication binding, question, role or UTC date blocks this pilot;
+the actual UTC date must be checked again immediately before inference.
+
+Acceptance evidence must distinguish structured/mechanical citation checks from
+semantic support and human review, report completion/truncation metadata only
+when observed, and retain the complete synthetic output in Step 150 artifacts.
+Any confirmed truncation makes acceptance incomplete. This decision records no
+successful execution, semantic certification, held-out result or production
+readiness. Existing enforcement remains `tests/unit/test_approved_evidence.py`,
+`tests/unit/test_evidence_eligibility.py`,
+`tests/integration/test_evidence_eligibility.py`,
+`tests/integration/test_generation_pipeline.py`, the citation/refusal/client
+tests and applicable security regressions. Actual Step 150 results are reported
+separately under `runtime/reports/step150_*`.
+
+### Step 151 owner approval — exact model-local citation references
+
+The owner authorizes a focused citation-serialization change following Step
+150's mistyped canonical chunk ID. That historical call and its approval record
+remain unchanged; this task authorizes no new Ollama call or eligibility rule.
+
+For the pipeline's structured question/language/evidence envelope, the existing
+Ollama client assigns `E1` through `En` to the exact ordered supplied passages,
+with at most five references. Canonical chunk IDs remain at the trusted client
+interface and in external GenerationOutput citations. Only the model-facing
+envelope substitutes short keys; text, question, language and passage order are
+preserved. The request-local schema constrains the citation `chunk_id` field to
+exactly those keys. No new external fields or ID format restrictions are added
+to the public Pydantic schemas. Standalone non-envelope client calls retain
+their existing interface and schema.
+
+The client validates the complete structured response and resolves each exact
+reference by its one-to-one local lookup before returning canonical citations
+to the unchanged pipeline guard. Unknown, missing, altered, out-of-range and
+raw canonical model references fail closed; there is no fuzzy match, repair,
+global lookup, normalization or canonical-ID fallback. Quote text is unchanged.
+Mapping establishes identity only, never authorization or semantic support.
+The existing hydration, ACL, current release/snapshot, exact-quotation and
+controlled-refusal checks remain mandatory. Invalid output never yields a
+partially accepted answer. No reference map is retained across requests.
+
+This approval supersedes only the earlier model-facing serialization/prompt
+preservation requirements for this boundary. Each language retains its existing
+security instructions and adds an explicit short-reference instruction. The
+budget uses the same final model-facing UTF-8 user envelope and constrained
+schema as the client, plus the unchanged 1,024 template and 512 output reserves.
+The 4,096 limit and longest-fitting contiguous ranked-prefix algorithm remain
+unchanged; canonical evidence still reaches the same eligibility assessor and
+citation guard. No ranking, retrieval, chunk text or eligibility policy changes.
+
+On the verified historical Candidate 011 development vector, four whole
+passages calculate to **486 system bytes + 1,029 model-facing user JSON bytes +
+775 schema bytes + 1,024 template reserve + 512 output reserve = 3,826**, leaving
+270 units. Five require 4,200 and are rejected. Both required Incident provisions
+remain in the same four-passage prefix. These are conservative fit calculations,
+not new current-date retrieval, semantic certification, renewed pilot approval
+or measured live-generation reliability. Any different selected subset still
+needs its own exact trusted approval; budget savings grant no eligibility.
+
+Acceptance: `tests/unit/test_ollama_client.py` enforces the per-call exact schema,
+mapping and rejected references; `tests/integration/test_generation_pipeline.py`
+checks canonical guard output, request isolation, quote/role failures, complete
+prefix coverage and exact/multibyte budget boundaries;
+`tests/integration/test_evidence_eligibility.py` preserves real fixture
+publication/assessor/citation composition; and
+`tests/security/test_prompt_injection.py` preserves the injection/RBAC boundary
+under the model-only envelope. Existing schema, citation, refusal, logging and
+security tests remain authoritative. The synthetic runtime prompt-isolation
+check in `tests/eval/test_dataset_split.py` retains its frozen-path read guards
+and exact text assertions while expecting the authorized short wire references;
+frozen dataset content, hashes and approval checks are unchanged.
+Human semantic review is separate. Normal
+production approval configuration remains empty; frozen labels and Step 150
+artifacts are unchanged.
+
 ---
 
 ## 9. Security Threat Model

@@ -21,7 +21,7 @@ from threading import Event, Timer
 from time import monotonic
 from urllib.parse import urlsplit
 
-from .schemas import GenerationOutput
+from .schemas import GenerationOutput, model_output_schema, evidence_references
 
 
 MODEL = "qwen3:4b-instruct"
@@ -158,6 +158,36 @@ def _encode(value):
     if len(raw) > MAX_REQUEST_BYTES:
         raise OllamaClientError("OLLAMA_REQUEST_TOO_LARGE")
     return raw
+
+
+def model_input(user_prompt):
+    """Translate only the server's structured evidence envelope at the wire.
+
+    This supplies no authorization: the pipeline must hydrate/check evidence.
+    Legacy standalone text prompts retain their existing schema/transport.
+    """
+    try:
+        data = _json(user_prompt)
+    except Exception:
+        return user_prompt, model_output_schema(), None
+    if type(data) is not dict or set(data) != {"question", "language", "evidence"}:
+        return user_prompt, model_output_schema(), None
+    entries = data["evidence"]
+    if type(entries) is not list:
+        raise OllamaClientError("OLLAMA_REQUEST_INVALID")
+    refs = evidence_references(len(entries))
+    ids = []
+    for entry in entries:
+        if (type(entry) is not dict or set(entry) != {"chunk_id", "text"}
+            or type(entry["chunk_id"]) is not str or not entry["chunk_id"].strip()
+            or type(entry["text"]) is not str or not entry["text"].strip()):
+            raise OllamaClientError("OLLAMA_REQUEST_INVALID")
+        ids.append(entry["chunk_id"])
+    if len(set(ids)) != len(ids):
+        raise OllamaClientError("OLLAMA_REQUEST_INVALID")
+    for entry, ref in zip(entries, refs, strict=True):
+        entry["chunk_id"] = ref
+    return _encode(data).decode("utf-8"), model_output_schema(refs), dict(zip(refs, ids, strict=True))
 
 
 @dataclass(frozen=True, slots=True)
@@ -315,7 +345,8 @@ class OllamaClient:
             prompt_bytes = len(system_prompt.encode("utf-8")) + len(user_prompt.encode("utf-8"))
         except UnicodeError:
             raise OllamaClientError("OLLAMA_REQUEST_INVALID")
-        schema = GenerationOutput.model_json_schema()
+        user_prompt, schema, reference_map = model_input(user_prompt)
+        prompt_bytes = len(system_prompt.encode("utf-8")) + len(user_prompt.encode("utf-8"))
         # Supported GPT2 byte-level BPE cannot need more content tokens than UTF-8
         # bytes. Include the whole schema plus a conservative 1024-token reserve
         # for the approved Qwen two-message template/special tokens. No chopping,
@@ -354,7 +385,9 @@ class OllamaClient:
             raise OllamaClientError("OLLAMA_RESPONSE_TOO_LARGE")
         try:
             _json(raw)
-            GenerationOutput.model_validate_json(raw)
+            checked = GenerationOutput.model_validate_json(raw)
+            if reference_map is not None and any(c.chunk_id not in reference_map for c in checked.citations):
+                raise ValueError
         except Exception:
             raise OllamaClientError("OLLAMA_GENERATION_INVALID")
         # A mutable tag must not silently substitute another installed/loaded
@@ -371,10 +404,18 @@ class OllamaClient:
         ):
             raise OllamaClientError("OLLAMA_DIGEST_MISMATCH")
         _remaining(deadline)
+        if reference_map is not None:
+            for citation in checked.citations:
+                citation.chunk_id = reference_map[citation.chunk_id]
+            # Preserve all text/quotes; only the request-local ID field changes.
+            raw = json.dumps(checked.model_dump(), ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+            if len(raw.encode("utf-8")) > MAX_GENERATED_BYTES:
+                raise OllamaClientError("OLLAMA_RESPONSE_TOO_LARGE")
+            _remaining(deadline)
         return raw
 
     def generate(self, system_prompt: str, user_prompt: str) -> str:
-        """Return structurally checked but still untrusted JSON, unchanged.
+        """Return untrusted JSON with exact wire references mapped to server IDs.
 
         The 90-second deadline covers readiness, inference and identity rechecks.
         Byte limits and a conservative profile-specific context bound reject

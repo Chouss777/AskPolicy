@@ -47,3 +47,20 @@ class GenerationOutput(BaseModel):
         elif self.answer is not None or self.citations:
             raise ValueError("Refusal requires a null answer and empty citations")
         return self
+
+
+def evidence_references(count: int) -> tuple[str, ...]:
+    """Ordered request-local names, never document identities or permissions."""
+    if type(count) is not int or not 1 <= count <= 5:
+        raise ValueError("INVALID_EVIDENCE_REFERENCES")
+    return tuple(f"E{i}" for i in range(1, count + 1))
+
+
+def model_output_schema(references: tuple[str, ...] | None = None) -> dict:
+    """Fresh model-facing schema; the public GenerationOutput is unchanged."""
+    schema = GenerationOutput.model_json_schema()
+    if references is not None:
+        if type(references) is not tuple or references != evidence_references(len(references)):
+            raise ValueError("INVALID_EVIDENCE_REFERENCES")
+        schema["$defs"]["Citation"]["properties"]["chunk_id"]["enum"] = list(references)
+    return schema

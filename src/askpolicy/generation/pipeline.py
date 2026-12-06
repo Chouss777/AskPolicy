@@ -32,8 +32,9 @@ from .approved_model import get_generator_approval
 from .ollama_client import (
     MAX_GENERATED_BYTES, MAX_REQUEST_BYTES, NUM_CTX, NUM_PREDICT,
     TEMPLATE_TOKEN_RESERVE, OllamaClient,
+    model_input,
 )
-from .schemas import GenerationOutput
+from .schemas import GenerationOutput, evidence_references, model_output_schema
 
 
 class EligibilityAssessor(Protocol):
@@ -109,13 +110,15 @@ def _prompts(question: str, language: Language, evidence: tuple[AuthorizedPassag
             "cite supplied chunk_id values and exact verbatim quotes. Do not invent facts. "
             "If unable to answer, return status refusal, answer null and citations []."
         )
+    system += " Use E1..En evidence keys in chunk_id; never invent references."
     user = _json({"question": question, "language": language, "evidence": [
         {"chunk_id": passage.child_id, "text": passage.text} for passage in evidence
     ]})
     # Use the client's existing conservative UTF-8/token bound, including schema,
     # template reserve and output budget. Select whole passages; never clip text.
-    schema_bytes = len(_json(GenerationOutput.model_json_schema()).encode("utf-8"))
-    content_bytes = len(system.encode("utf-8")) + len(user.encode("utf-8"))
+    wire_user, schema, _ = model_input(user)
+    schema_bytes = len(_json(schema).encode("utf-8"))
+    content_bytes = len(system.encode("utf-8")) + len(wire_user.encode("utf-8"))
     if content_bytes + schema_bytes + TEMPLATE_TOKEN_RESERVE + NUM_PREDICT > NUM_CTX:
         raise ValueError
     if content_bytes > MAX_REQUEST_BYTES:

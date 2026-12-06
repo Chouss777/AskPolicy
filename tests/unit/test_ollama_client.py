@@ -13,6 +13,31 @@ ROOT = Path(__file__).resolve().parents[2]
 PIN = "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0"
 
 
+@pytest.mark.parametrize("reference", ["E1", "E2", "E3", "e1", "E01", " E1", "child:"+"a"*64])
+def test_request_schema_constrains_exact_evidence_references(local, reference):
+    response = copy.deepcopy(local.response)
+    response["message"]["content"] = json.dumps({"status":"answer","answer":"Synthetic assertion.",
+        "citations":[{"chunk_id":reference,"quote":"Synthetic quote."}]})
+    local.generation(result=response)
+    user=json.dumps(dict(question="Synthetic?",language="en",evidence=[dict(chunk_id="child:"+str(i)*64,text="Synthetic quote.") for i in (1,2)]))
+    if reference in ("E1","E2"):
+        result=json.loads(local.client.generate("Synthetic system",user))
+        assert result["citations"][0] == dict(chunk_id="child:"+reference[1]*64,quote="Synthetic quote.")
+    else:
+        with pytest.raises(local.module.OllamaClientError,match="OLLAMA_GENERATION_INVALID"):
+            local.client.generate("Synthetic system",user)
+    chat = json.loads(next(c["body"] for c in local.state.calls if c["path"]=="/api/chat"))
+    assert chat["format"]["$defs"]["Citation"]["properties"]["chunk_id"]["enum"] == ["E1","E2"]
+    assert "enum" not in local.module.GenerationOutput.model_json_schema()["$defs"]["Citation"]["properties"]["chunk_id"]
+
+
+@pytest.mark.parametrize("refs", [(), ("E2",), ("E1","E1"), ["E1"], ("E1","E2","E3","E4","E5","E6")])
+def test_invalid_reference_configuration_never_reaches_http(local, refs):
+    with pytest.raises(ValueError):
+        local.module.model_output_schema(refs)
+    assert local.state.calls == []
+
+
 class Reply:
     def __init__(self, value=None, *, raw=None, status=200, headers=None, read_error=None):
         self.raw = json.dumps(value, ensure_ascii=True, separators=(",", ":")).encode() if raw is None else raw

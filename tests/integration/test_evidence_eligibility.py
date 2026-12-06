@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from unit.test_evidence_eligibility import fixture_publication, eligibility_case, production_case, dense_env, secured, module, DAY
 from unit.test_approved_evidence import configured_evidence
 from unit.test_ollama_client import local
+from integration.test_generation_pipeline import wire_reply
 
 REFUSAL = {"status": "refusal", "answer": None, "citations": []}
 
@@ -29,7 +30,7 @@ def composed(eligibility_case, local):
 
     def run(*, configured=pipeline, question=case.rule.question, authority=case.context, output=payload):
         response = dict(local.response)
-        response["message"] = {"role": "assistant", "content": json.dumps(output)}
+        response["message"] = {"role": "assistant", "content": wire_reply(json.dumps(output), case.evidence)}
         local.generation(result=response)
         return configured.answer(authority, question, snapshot=case.env.handle, language="en")
 
@@ -42,7 +43,7 @@ def test_synthetic_positive_uses_real_publication_assessor_and_citation_guard(co
     assert result.model_dump() == payload and len(result.citations) == 2
     chat, = [c for c in local.state.calls if c["path"] == "/api/chat"]
     wire = json.loads(json.loads(chat["body"])["messages"][1]["content"])
-    assert wire["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in case.evidence]
+    assert wire["evidence"] == [{"chunk_id": f"E{i}", "text": p.text} for i, p in enumerate(case.evidence, 1)]
     assert pipeline.assess_eligibility is case.assessor
 
 
@@ -155,8 +156,8 @@ def test_budget_prefix_preserves_real_review_and_citation_boundary(composed, mon
     assert set(case.rule.required_child_ids) <= {p.child_id for p in case.evidence[:4]}
     question = case.rule.question
     system, user = generation._prompts(question, "en", case.evidence[:4])
-    bound = (len(system.encode()) + len(user.encode())
-             + len(generation._json(generation.GenerationOutput.model_json_schema()).encode())
+    bound = (len(system.encode()) + len(generation.model_input(user)[0].encode())
+             + len(generation._json(generation.model_output_schema(generation.evidence_references(4))).encode())
              + generation.TEMPLATE_TOKEN_RESERVE + generation.NUM_PREDICT)
     question += "q" * (generation.NUM_CTX - bound)
     generation._prompts(question, "en", case.evidence[:4])
@@ -200,7 +201,7 @@ def test_budget_prefix_preserves_real_review_and_citation_boundary(composed, mon
             assert decisions[0][1] is module.Decision.ELIGIBLE
             chat, = [c for c in local.state.calls if c["path"] == "/api/chat"]
             wire = json.loads(json.loads(chat["body"])["messages"][1]["content"])
-            assert wire["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in case.evidence[:4]]
+            assert wire["evidence"] == [{"chunk_id": f"E{i}", "text": p.text} for i, p in enumerate(case.evidence[:4], 1)]
     if defect is None:
         assert result.model_dump() == payload
     else:
@@ -231,7 +232,7 @@ def test_opt_in_production_provider_preserves_pipeline_guards(composed, producti
         assert result.model_dump() == payload
         chat, = [c for c in local.state.calls if c["path"] == "/api/chat"]
         wire = json.loads(json.loads(chat["body"])["messages"][1]["content"])
-        assert wire["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in case.evidence]
+        assert wire["evidence"] == [{"chunk_id": f"E{i}", "text": p.text} for i, p in enumerate(case.evidence, 1)]
     else:
         assert result.model_dump() == REFUSAL
         assert len([c for c in local.state.calls if c["path"] == "/api/chat"]) == (1 if defect == "invalid_citation" else 0)
@@ -245,7 +246,7 @@ def test_production_approval_binds_exact_budget_selected_prefix(composed, produc
     case, local, pipeline, payload, run = composed
     assert set(case.rule.required_child_ids) <= {p.child_id for p in case.evidence[:4]}
     system, user = generation._prompts(case.rule.question, "en", case.evidence[:4])
-    bound = len(system.encode()) + len(user.encode()) + len(generation._json(generation.GenerationOutput.model_json_schema()).encode()) + generation.TEMPLATE_TOKEN_RESERVE + generation.NUM_PREDICT
+    bound = len(system.encode()) + len(generation.model_input(user)[0].encode()) + len(generation._json(generation.model_output_schema(generation.evidence_references(4))).encode()) + generation.TEMPLATE_TOKEN_RESERVE + generation.NUM_PREDICT
     question = case.rule.question + "q" * (4096 - bound)
     review = replace(production_case.review, question=question)
     if approve_selected_prefix:
@@ -257,7 +258,7 @@ def test_production_approval_binds_exact_budget_selected_prefix(composed, produc
         assert result.model_dump() == payload
         chat, = [c for c in local.state.calls if c["path"] == "/api/chat"]
         wire = json.loads(json.loads(chat["body"])["messages"][1]["content"])
-        assert wire["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in case.evidence[:4]]
+        assert wire["evidence"] == [{"chunk_id": f"E{i}", "text": p.text} for i, p in enumerate(case.evidence[:4], 1)]
     else:
         # Retaining every required fact is not permission to alter the complete
         # selected subset bound by a different trusted owner approval record.
@@ -315,7 +316,7 @@ def test_trusted_configuration_connects_provider_to_unchanged_pipeline(composed,
         assert result.model_dump() == payload
         chat, = [c for c in local.state.calls if c["path"] == "/api/chat"]
         wire = json.loads(json.loads(chat["body"])["messages"][1]["content"])
-        assert wire["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in case.evidence]
+        assert wire["evidence"] == [{"chunk_id": f"E{i}", "text": p.text} for i, p in enumerate(case.evidence, 1)]
         assert provider.reviews is configuration.records
     else:
         assert result.model_dump() == REFUSAL

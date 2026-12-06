@@ -290,7 +290,7 @@ def test_runtime_prompt_path_cannot_read_heldout_gold(flow, monkeypatch, languag
     user = json.loads(chat["messages"][1]["content"])
     assert set(user) == {"question", "language", "evidence"}
     assert user["question"] == "Explain this synthetic authorized fact."
-    assert user["evidence"] == [{"chunk_id": p.child_id, "text": p.text} for p in flow.state.passages]
+    assert user["evidence"] == [{"chunk_id": f"E{i}", "text": p.text} for i, p in enumerate(flow.state.passages, 1)]
     assert all(set(item) == {"chunk_id", "text"} for item in user["evidence"])
 
 
