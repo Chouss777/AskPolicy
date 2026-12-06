@@ -629,6 +629,69 @@ Human semantic review is separate. Normal
 production approval configuration remains empty; frozen labels and Step 150
 artifacts are unchanged.
 
+<a id="step-152-isolated-candidate-011-pilot"></a>
+
+### Step 152 owner decision — one December 6 isolated live retry
+
+The owner issued the following explicit project-chat authorization (Markdown
+emphasis removed) on 2026-12-06:
+
+> The project owner explicitly authorized one isolated, non-production retry on December 6, 2026 UTC for dev-candidate-011 (EN, it_security), using the previously reviewed 17-source inventory and four ordered passages. Normal production remains default-deny.
+
+This records the genuine owner-chat instruction, not a signature or independent
+authentication of the owner's identity. It authorizes exactly one local Ollama
+call through the existing Step 151 short-reference client, pipeline and trusted
+eligibility provider in an isolated test configuration. It is a new dated
+decision, not reuse or automatic renewal of the spent Step 150 authorization.
+No second attempt, model-setting change, production activation or general
+eligibility approval is authorized. Normal production configuration stays empty.
+
+The exact question, `en` language, `it_security` read role, reviewed 17-source
+inventory, both required Incident section 4 provisions and four ordered passages
+remain those recorded in Step 150 and the preserved Steps 145/149 evidence.
+The owner-approved narrow answer scope and exclusions remain unchanged:
+IT Security approval precedes evidence-altering restoration; original evidence
+is preserved through approved channels with limited copies, Data Handling rules
+and no deletion/alteration. Data-owner plus IT Security approval applies only
+when transfer to an external recipient is necessary. The Remote Work passage
+is non-supporting and grants no incident-restoration authority.
+
+The fresh isolated publication and immutable pilot review bind:
+
+| Binding | Exact value |
+|---|---|
+| UTC validity date | `2026-12-06` only |
+| Baseline | `99a12e89c5778cf5b4f1de52dcf6ed714060eead` |
+| Isolated publication root | `runtime/step152-2026-12-06-b46f169298eb` |
+| Release ID | `4b0ced477faf370cf57f4090f80df33e8f3680009c7068f82d277e193f07a1c2` |
+| Snapshot ID | `ddd98004d41bc5fcd9021078c036e3b07cbe94066f528a9bbbc44eef45453794` |
+| Publication manifest SHA-256 | `b59ffb08298a4d1db8bb4866512104ed0f782a9b57c8a61534093cf67bd4a260` |
+| Source manifest SHA-256 | `8cdaae9386d704013a41252bc2c6cb1bfdf04f6b7670fcd5415180ca766a528d` |
+| Pilot ProductionReview SHA-256 | `e8996b5f2837339560564345f05c27b49ee1f3c851cb21a5eb97100922e1b6ca` |
+| Approval reference | `docs/decisions.md#step-152-isolated-candidate-011-pilot` |
+
+The fingerprint covers the exact inventory, source hashes, provisions, ordered
+selected evidence and new release/date/manifest bindings; neither it nor this
+reference substitutes for the owner-chat decision. Source and model hashes,
+four-passage selection and required coverage must be verified against the
+preserved review before inference. The unchanged production calculation is
+486 system UTF-8 bytes + 1,029 model-facing user JSON bytes + 775 constrained
+schema bytes + 1,024 template reserve + 512 output reserve = 3,826 / 4,096.
+The actual UTC date must be rechecked immediately before the one call. Any
+binding or date mismatch blocks execution; no expired approval may be renewed
+implicitly. The isolated root's pointer is not application activation.
+
+Acceptance requires strict structured output, exact E1–E4 resolution to the
+original canonical IDs, existing quotation/ACL/snapshot validation and safe
+refusal on any failure, with no repaired citations. Completion metadata,
+truncation and complete synthetic raw output must be recorded honestly. Any
+confirmed truncation makes positive acceptance incomplete. Semantic assessment
+remains `PENDING_HUMAN_REVIEW` until independently accepted. This decision claims
+no successful pilot, semantic certification or production readiness; actual
+execution and targeted regression evidence belong under
+`runtime/reports/step152_*`. Existing client, pipeline, eligibility, schema,
+citation, refusal, injection and logging regressions remain authoritative.
+
 ---
 
 ## 9. Security Threat Model
