@@ -694,6 +694,137 @@ citation, refusal, injection and logging regressions remain authoritative.
 
 ---
 
+### Step 153 factual status — Phase 7 remains open
+
+At baseline `9545ead7abe95961b154e3615664a51aebdbf14c`, Step 152's
+authorization entry was already committed, rather than uncommitted. It is
+preserved unchanged. This status record grants no closure, phase-sequencing
+waiver, production eligibility, additional inference or Phase 8 authorization.
+
+The fresh Step 153 security evaluation reports **13 PASS / 0 FAIL / 3 BLOCKED
+families**, with **179 PASS / 0 FAIL / 0 SKIP / 0 XFAIL** deterministic checks.
+`make eval-security` correctly exits **2** because complete source-access,
+parent-expansion and Streamlit cache-isolation behavior remains unimplemented.
+Its global exposure/citation counters remain null, not an inferred measured
+zero. A process-only output redirection preserved the canonical security report
+and wrote the fresh result to `runtime/reports/step153_security_report.json`;
+neither evaluator logic nor exit classification changed.
+
+An additional targeted boundary/evaluator regression run produced **263 PASS /
+0 FAIL / 0 SKIP / 0 XFAIL**, exit 0. These counts overlap existing coverage and
+must not be summed as unique tests. Current source-ID probes establish uniform
+404/no disclosure, not authenticated source-text access. Hydration and chunk
+tests establish child/document/version/ACL/release/snapshot boundaries, not a
+parent-expansion operation. Backend session/role isolation passes its tested
+surface; absent Streamlit cache behavior remains BLOCKED and depends on Phase 8.
+The full requirements remain authoritative under AGENTS.md §§5, 8, 9, 12 and
+18 and this document's §§6, 11, 12 (scenarios 7, 9 and 15), and 15. No endpoint,
+expansion feature, UI or security-rule change was introduced to obtain a PASS.
+
+The existing Step 135 report records the real **60-case, four-mode retrieval
+ablation** (240 mode-executions) on `2026-12-03`, with per-language metrics,
+timings and provenance. Step 153 verifies its deterministic report identity and
+unchanged evaluator/lockfile hashes; it does not rerun the benchmark, inspect
+frozen labels, select configurations or imply current application publication
+validity. Hybrid remains selected and production Cross-Encoder remains disabled.
+
+Step 152 supplies one real isolated technical positive for Candidate 011:
+canonical citation resolution and quotations passed, completion stopped at
+233/512 output tokens without truncation, and pipeline wall time was
+64.7203062 seconds. Semantic acceptance remains `PENDING_HUMAN_REVIEW`.
+This is not full positive-generation evaluation, multilingual semantic accuracy,
+refusal accuracy or an end-to-end latency distribution. Production approvals
+remain empty; independent source-based eligibility coverage and trusted evaluator
+wiring are still required before full generation evaluation. Frozen labels must
+never supply runtime authority. No `eval/generation_report.json` exists.
+
+`uv lock --check` passed, exit 0. The requested final `make test` is **not
+executed / BLOCKED pending scope clarification**: existing integrity tests read
+frozen files, while this task prohibits held-out access. No new full-suite count
+is claimed and no permission is inferred. Historical passing suites do not
+replace this verification. Final whitespace and preservation checks are recorded
+in `runtime/reports/step153_verification.json`.
+
+The complete requirement/status/evidence matrix, historical metrics, executed
+commands and unresolved owner decisions are in
+`runtime/reports/step153_phase7_report.md` and
+`runtime/reports/step153_phase7_summary.json`. Phase 7 remains **OPEN / BLOCKED**.
+Owner decisions are still needed on source/parent feature scope, the Phase 7/8
+UI gate dependency, independent eligibility coverage/evaluator wiring, human
+semantic acceptance, and permission for the full suite's read-only integrity
+checks. This record does not amend any acceptance criterion or authorize those
+implementation branches. Existing enforcing tests include
+`tests/security/test_source_access.py`, `tests/security/test_role_switch.py`,
+`tests/security/test_published_evidence_hydration.py`,
+`tests/security/test_retrieval_api_scoping.py`,
+`tests/integration/test_chunk_boundaries.py`,
+`tests/integration/test_snapshot_publication.py` and
+`tests/eval/test_security_evaluation.py`; exact executed commands and node IDs
+are retained in the Step 153 artifacts.
+
+---
+
+<a id="step-154-conditional-phase7-acceptance"></a>
+
+### Step 154 owner decisions — conditional Phase 7 acceptance
+
+On 2026-12-06, the project owner explicitly issued the following decisions in
+the project chat. This records genuine owner-chat authorization, not a fabricated
+signature or independent identity authentication. Steps 152–153 above remain
+historical evidence and are preserved unchanged.
+
+1. **Candidate 011 semantic acceptance: PASS.** The owner formally accepts the
+   Step 152 `dev-candidate-011` output based on Incident §4, verified E1/E2
+   citations, the conditional Data Handling interpretation and exclusion of
+   Remote Work authority. This supersedes the pilot's pending semantic-review
+   status for this output only; original artifacts retain their historical
+   `PENDING_HUMAN_REVIEW` values. It grants no new inference, general runtime
+   eligibility, renewed dated authorization or evaluation-wide semantic score.
+2. **Security sequencing amendment: DEFERRED to Phase 8, not waived.** Full
+   direct-source access, runtime parent expansion and Streamlit cache-isolation
+   coverage move to the Phase 8 closure gate. Before Phase 8 closes, test any
+   exposed source/expansion capability against its complete authentication,
+   role/ACL, document/version, release/snapshot and fail-closed contracts. If
+   source access or parent expansion remains absent, verify and document that
+   no accessible route exposes it; do not invent features solely to obtain PASS.
+   Streamlit session/role cache isolation remains mandatory for the implemented
+   UI. Existing source/child-only/backend checks are bounded evidence, not full
+   feature acceptance. The Step 153 security report remains **13 PASS / 3 BLOCKED**
+   and its exit 2 is preserved, never relabeled PASS. This expressly changes
+   sequencing under AGENTS.md §18 and this document's §§11–12, 15 and 17; all
+   substantive security safeguards and release obligations remain in force.
+3. **Conditional Phase 7 acceptance, not all-gates acceptance.** The owner accepts
+   Phase 7 conditionally on its 13 passing backend security families, completed
+   60×4 frozen retrieval evaluation, fail-closed citation/refusal safeguards and
+   successful development pilot. Multi-case positive generation evaluation,
+   broader semantic/refusal/multilingual measurements and representative
+   end-to-end latency remain incomplete limitations; deferred security coverage
+   remains outstanding. This is an explicit exception to requiring every
+   original Phase 7 exit gate to pass before conditional acceptance, not a claim
+   that it did. Full 80-case scope, all four retrieval modes, Hybrid selection,
+   disabled production reranking, pins, default-deny and frozen labels remain
+   unchanged. Portfolio-release readiness under §23 is **not certified**.
+   This task authorizes no Phase 8 implementation or runtime approval activation.
+4. **Integrity-only permission.** Existing `make test` checks may perform
+   read-only frozen-file hashing and manifest verification. No held-out content
+   may be inspected for model development, exposed, tuned against, used as
+   runtime authority or passed to inference. This resolves Step 153's pending
+   full-suite scope question without authorizing benchmark execution.
+
+Step 154 final verification: `make test` executed its actual pytest recipe and
+reported **2,653 PASS / 0 FAIL / 0 SKIP / 0 XFAIL**, exit **0**, in 1,328.46 seconds.
+`uv lock --check` passed offline with the external test cache, exit **0**;
+the initial default-cache access error and successful environment-only retry
+are both retained in the evidence. `git diff --check` passed, exit **0**.
+**Conditional Phase 7 acceptance is verified within the owner-approved scope**;
+all-original-gates acceptance and portfolio-release readiness are not claimed.
+The result, PASS/BLOCKED/DEFERRED matrix,
+retained limitations and exact execution evidence are recorded in
+`runtime/reports/step154_phase7_closure.md`. No original gate, historical report
+or assertion is rewritten to create a passing result.
+
+---
+
 ## 9. Security Threat Model
 
 | Threat | Enforced safeguard |
