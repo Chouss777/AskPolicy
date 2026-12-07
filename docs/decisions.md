@@ -1039,6 +1039,46 @@ delivery and future live-client integration obligations are not silently waived.
 Exact commands, evidence scope and unresolved issues are recorded in
 runtime/reports/phase8d_verification.json and the Phase 8D acceptance section.
 
+### Phase 8 Final Closeout A — documentation and acceptance preparation
+
+At clean main 440d066bd818590a614635b2a88499d92cac2566, the owner requested
+Phase 8 delivery documentation and a contract/evaluation-readiness audit only.
+The project still has exactly eight phases; no additional phase is introduced.
+Historical Steps 150–154 and Phase 8/8B/8C/8D records remain unchanged.
+
+Existing evidence supports a technical/security component PASS recommendation:
+2815 deterministic tests, 327 security checks/16 passing families within documented
+scope, Phase 8B nine authenticated isolation scenarios and Phase 8D three-service
+exact-pin/isolated fixture smoke. This records their observed historical scope;
+it does not fabricate formal owner sign-off or newly executed tests. The proposed
+closure statement remains DRAFT — OWNER APPROVAL REQUIRED. Full Phase 8/project
+acceptance and portfolio readiness are not established.
+
+README.md and docs/reproducible-demo.md document the existing architecture,
+security/default-deny behavior, manual workflows, isolated fixtures and limits.
+Required architecture/methodology/evaluation report documents, CI, functional
+setup/ingest/run targets with enforcing tests, portable demo packaging and the
+actual demonstration video remain unfinished. Core implementations are not
+reopened or rewritten to address documentation gaps.
+
+Only Candidate 011 has an owner-accepted historical source-bound positive pilot;
+its single-call permission is spent. All 20 development annotations remain
+unchanged and confer no runtime authority. Production configuration still has
+zero approvals. No currently executable positive or multilingual inference batch
+is approved. Proposed Closeout B is an inference-free Candidate 011 binding/renewal-readiness
+packet, with exact proposed paths in runtime/reports/phase8_closeout_a.json.
+A later separately authorized two-execution EN observation could contain at most
+one real call and one pre-inference default-deny refusal; roughly 65 s for that one
+call is an estimate from the 64.72 s pilot, not a percentile or time guarantee.
+
+Broader generation/refusal/semantic/multilingual and representative end-to-end
+latency obligations remain incomplete under the limited Step 154 conditional
+acceptance. Nothing waives the original release criteria or uses held-out labels
+as runtime truth. No inference, new approval, publication, frozen-data access,
+runtime behavior change, commit or push is authorized by this factual record.
+Complete PASS/INCOMPLETE/BLOCKED evidence and owner decisions are recorded in
+runtime/reports/phase8_closeout_a.md and runtime/reports/phase8_closeout_a.json.
+
 ## 9. Security Threat Model
 
 | Threat | Enforced safeguard |
