@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "execution_kind": "actual_deployed_browser",
+  "observed_utc": "2026-12-06T17:34:12.404Z",
+  "project": "askpolicy-phase8b-5f76b70f93",
+  "container_ids": {
+    "api": "dade0eef9b2786855605e39927f070f79c54308427cefc7e7557d596d32d3801",
+    "ui": "c50499239b3c289b43e9a92f43786801ccdbac6ad328347e6c0994c9482b8283"
+  },
+  "source_sha256": {
+    ".streamlit/config.toml": "28aefee5cdbb7abbad8c004f5953c08da02f3c9924e58fc8e8f61b7c4c092452",
+    "src/askpolicy/__init__.py": "da3ba3081709a6016e18261d699d455d975711677e278cd226d49f87e57e3f78",
+    "src/askpolicy/api/__init__.py": "c5e79b75137811726e30acef2fa5cfc649514fce1c86da771535b368f43238c0",
+    "src/askpolicy/api/app.py": "e07db8709486b3ab7ab942dd29f1abfb8870c9842bdfd5c5debd1798772a4062",
+    "src/askpolicy/api/generation_response.py": "7811809a1c7c8c84cc58112b53476ff8255024175e232f3994c5ba79c4450a7e",
+    "src/askpolicy/api/generation_runtime.py": "820913d4df9d5a6a46cf8ddd50e0d33cc2211b1e525f3774f56b1cde590024fd",
+    "src/askpolicy/api/retrieval.py": "ac28c53e109030a1c9b4f6f07c0ef162eace69b02da05916946b6cc4c9bfa2ac",
+    "src/askpolicy/api/retrieval_runtime.py": "20b5ba3da7d8e59fba9773709a7442ea1bc6859c4c867204520e3697a8d64137",
+    "src/askpolicy/auth/__init__.py": "da5263847d4629539da2cfadb172062765b262ba634e93f5960b94a5d440861a",
+    "src/askpolicy/auth/context.py": "46a28e3911685fc8dfd77a3fb2d89eb50494a32a27c4849d76115bc8e48f7336",
+    "src/askpolicy/auth/jwt.py": "25598efd463146144daa9004a0ef603431af8218122af22e400675e6b8c26d78",
+    "src/askpolicy/config.py": "ef285bde6cf79cb4f1a5f0d4a6aeea18da26981f924a6307f08abb9448ff3315",
+    "src/askpolicy/generation/__init__.py": "9d67fa67ff9f25892972f3f5eb10650a21244852d23da8c7d5ddbd42a3334db8",
+    "src/askpolicy/generation/approval_provider.py": "86e2ce24ddb5ac389ffaa17da81268fbc249641bf5606a16beb118f17eca4b2e",
+    "src/askpolicy/generation/approved_evidence.py": "1214cf967e8f35f6d0657283bcbe35c30c10db9aa49caea0c923647e64cf9fd8",
+    "src/askpolicy/generation/approved_model.py": "8f1bba203f8293eacc60b54280d0297fce3b7636c4b79b45cad20d1078b9dc55",
+    "src/askpolicy/generation/eligibility.py": "4795f4a43fd3f6ddf770ae4f7d6a83f50db75d1fe31f871e3c8e1b45df9a364b",
+    "src/askpolicy/generation/ollama_client.py": "ec792a731b0ea072e9ee9f6cbad732b283448a00537c5cbbb92d2a8a9fb1ec80",
+    "src/askpolicy/generation/pipeline.py": "e9bba871830cda99af8cd6506c526b4487a3c64a334300da12f7636264b87a62",
+    "src/askpolicy/generation/schemas.py": "1d3abf2fcd0274c20b2dacff56dbd03383d8806fdae1e065b8951409888b0f6d",
+    "src/askpolicy/ingestion/__init__.py": "b9c9c8488080c111be2dc49757d595e5bbd966caa8b9c0dc2ff005a2b40baf21",
+    "src/askpolicy/ingestion/chunking.py": "e3b95c3c336380beba75c2ef7e71fc814f75eaa3e763cc8fd1bf16d907f5bcd3",
+    "src/askpolicy/ingestion/coordinator.py": "595fd398b769a0658fec2512d538ff60c3746a2c916c85b1c4aa9a249dedc1c6",
+    "src/askpolicy/ingestion/metadata.py": "7d7c834941b4e0e0688b4616a6cfdd18ebecf0666139352047a542e8449b61a9",
+    "src/askpolicy/observability/__init__.py": "205e87b835fd32c1ae069f1602b06094eb651439fb8d493d9fbe0309f3523216",
+    "src/askpolicy/retrieval/__init__.py": "b15c492407cb4df01222efce85eaeb8b7e85ef6801bec32d0d867824833127ee",
+    "src/askpolicy/retrieval/bm25_core.py": "cacb332a92d6856817f3ad0d3c76f7ff2f5b7bda9c3f38cb5996aebd4d83c912",
+    "src/askpolicy/retrieval/bm25_smoke.py": "1dca7a4b052c561c55f4988290bfb9ce9623e0d32097c471bb62806697b5b8b5",
+    "src/askpolicy/retrieval/cross_encoder.py": "b8d3ce6663e161d090c5b54741010991c64dadc2238e3503b1e011f3a224d082",
+    "src/askpolicy/retrieval/e5_encoder.py": "507f88d89ecdb8f6722da46368a59085266805de4d030858bcbb24279fa8396e",
+    "src/askpolicy/retrieval/e5_passage_split.py": "1fd4628991d5591c5b9eb14ca27422442e894866c845988db1c81bc50455560e",
+    "src/askpolicy/retrieval/evidence_hydration.py": "e3165c57cbc812f2faeac7ecce9ce32385d9206f84ad411f98cf6ebc7dcb7924",
+    "src/askpolicy/retrieval/hybrid.py": "a3af67b1d49f1f81c16ed39bfd7566be77eaa5471f01e16969d105ae7cd7507a",
+    "src/askpolicy/retrieval/offline_reranking.py": "b3f80b52d3f79f98ce62df9002e76aebadaa4b250531350bd7c3a5d0724bb864",
+    "src/askpolicy/retrieval/role_bm25.py": "bdb0f9aa1e85f8633f49e831bcb75f8fb06ff74843904d292a943408fd4590c9",
+    "src/askpolicy/retrieval/role_faiss.py": "d7387796952620d430315e2968a2c589d28d947e7b9ef5750159c402391c6be2",
+    "src/askpolicy/retrieval/rrf.py": "8851bf08f7cb13ba7de7d6ba0e2d26c2a1791c2e31ce5a0608b06a65883201b9",
+    "src/askpolicy/security/__init__.py": "90a95160bdecc52a2a5a1ba32418396bb9788e7e42dfd0691c4ea1c84815d344",
+    "src/askpolicy/security/acl.py": "ccbec80d646dc9c8a94b0f86c83dc710f0f73e50039cdbfd73a2f52e339bde62",
+    "src/askpolicy/security/citation_validator.py": "ea5d60c53c887f1044cf61508a3112da2760024eacb4e6f8c2b95663394dd010",
+    "src/askpolicy/security/index_selection.py": "e27f57fbefacbabe76eed0c33303fb51993ef68e16d30545fec6f08ec85878da",
+    "src/askpolicy/security/refusal.py": "3210cbfe5072d3a7d8272cd36e63a0dba015be2ebfb06f20276f1a47205ed6ce",
+    "src/askpolicy/storage/__init__.py": "0821ed1b16e9119181f012e07442f319a15e56f819208969067948993a05f9f0",
+    "src/askpolicy/storage/eligibility.py": "6bd4df63495da378fdb8e446abe2471994731ed0abd2ea06462b35d6359f368a",
+    "src/askpolicy/storage/index_store.py": "f0c588f11749fc2db7a1d261267b2f1deb5552723ece53267e182ce9c53b24f8",
+    "src/askpolicy/storage/publication.py": "0b4e28c3a1029c5e7e93333c955da44d8e4bfbb767863751b67c76a74e341f51",
+    "src/askpolicy/storage/snapshot.py": "85bd6f6c11df24b25ab6359b91b4efe47e80c68f0120db6f3a46975e8a39852b",
+    "src/askpolicy/storage/sqlite.py": "294d0325ba3494e14c0829a2260d623b51ac6e253469f877d9764d08a07fc743",
+    "ui/__init__.py": "a1bd96b65403af1392fe1a1c6d24d6cb04ddce68ddbc1412b989da8a5966ccbe",
+    "ui/app.py": "389853be9161de5762a7fb0bedc9e524d62a7f762e8a86cbb5e47856d33f9eaf",
+    "ui/client.py": "0f07cffb278b25ab4d0108f37f71eb59da0555fb34dd0b38c935dd3ea1118652",
+    "ui/session.py": "056cc6c64a15871280b5792fe093a255246c7d8642ec074728efa6a672b3e73c",
+    "ui/styles.css": "a06574a8229ca9c21c6e45e9d5fa3ac788905e68eaf3de1614412aad722a138a",
+    "ui/views.py": "68ea5ae88b6d08be6f59cc279c313ae672d002d4285913e82b61cf79254b3585"
+  },
+  "fixture_sha256": "0b82c6f6501f46ac4e6a542c5aa717ea17134ee1dbf77e6d2a7962d681675050",
+  "cases": {
+    "login": {
+      "status": "PASS",
+      "checks": {
+        "identity": true,
+        "noSource": true,
+        "role": true
+      }
+    },
+    "multi_session": {
+      "status": "PASS",
+      "checks": {
+        "employee": true,
+        "identity": true,
+        "noA": true,
+        "noHr": true,
+        "aSeparate": true
+      }
+    },
+    "role_switch": {
+      "status": "PASS",
+      "checks": {
+        "clearedEmployee": true,
+        "hrOk": true,
+        "hrCleared": true,
+        "employeeOnly": true
+      }
+    },
+    "logout": {
+      "status": "PASS",
+      "checks": {
+        "cleared": true
+      }
+    },
+    "cross_user": {
+      "status": "PASS",
+      "checks": {
+        "switchedUser": true,
+        "noHR": true
+      }
+    },
+    "stale_after_logout": {
+      "status": "PASS",
+      "checks": {
+        "pendingObserved": true,
+        "gateAfterCompletion": true
+      }
+    },
+    "stale_after_role_switch": {
+      "status": "PASS",
+      "checks": {
+        "pendingRoleObserved": true,
+        "employeeOnly": true
+      }
+    },
+    "expiry": {
+      "status": "PASS",
+      "checks": {
+        "expiryIdentity": true,
+        "expiryWarm": true,
+        "cleared": true
+      }
+    },
+    "invalid_citation_refusal": {
+      "status": "PASS",
+      "checks": {
+        "genericRefusal": true
+      }
+    }
+  },
+  "scope": "Real deployed Streamlit and FastAPI browser transitions; synthetic isolated JWT subjects, evidence and model transport; no Ollama inference. Initial pending-state probes did not establish an in-flight request and were not counted; subsequent probes observed disabled submission before logout/role switch."
+}

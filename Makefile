@@ -5,12 +5,10 @@ help:
 	@echo Available targets: setup ingest test eval-retrieval eval-security eval-generation run
 
 setup:
-	@echo Not implemented yet — Phase 8
-	@exit 1
+	uv run --no-project --python 3.11 python scripts/operations.py setup
 
 ingest:
-	@echo Not implemented yet — Phase 3
-	@exit 1
+	uv run --locked --no-sync python scripts/operations.py ingest
 
 test:
 	uv run --locked python -m pytest -v
@@ -25,5 +23,4 @@ eval-generation:
 	uv run --locked --no-sync python -B eval/frozen_generation.py
 
 run:
-	@echo Not implemented yet — Phase 8
-	@exit 1
+	uv run --locked --no-sync python scripts/operations.py run

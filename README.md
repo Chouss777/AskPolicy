@@ -71,7 +71,7 @@ flowchart LR
 | Conditional reranker | `cross-encoder/mmarco-mMiniLMv2-L12-H384-v1`, revision `1427fd652930e4ba29e8149678df786c240d8825` |
 | Generator | Local Ollama `qwen3:4b-instruct` |
 | UI / deployment | Streamlit over FastAPI HTTP, Docker Compose and named volumes |
-| Automation | Makefile; GitHub Actions is required but not yet delivered |
+| Automation | Makefile; pinned GitHub Actions workflow (hosted execution not yet observed) |
 
 Approved generator SHA-256:
 
@@ -102,12 +102,26 @@ This installs locked Python dependencies, not model checkpoints. Never commit
 `.env`, tokens, signing keys, runtime databases, indexes or model files.
 `.env.example` currently contains nonfunctional placeholders.
 
-**`make setup`, `make ingest` and `make run` currently exit with placeholders.**
-Their documented idempotent bootstrap/publication/startup behavior and enforcing
-`tests/integration/test_make_targets.py` still need an authorized implementation.
-Manual commands are a documented interim path, not completed clean-install
-acceptance. [The demo guide](docs/reproducible-demo.md) supplies exact bounded
-commands, external test directories, isolated fixture steps and safe teardown.
+Operational targets now delegate to the portable `scripts/operations.py` helper.
+A compatible GNU Make executable is also required on Windows.
+
+- `make setup`: locked Python 3.11 uv sync; exclusive `.env` copy when absent;
+  quiet Compose validation; daemon and exact-pin readiness; pull **only if missing**,
+  never silently replace a mismatch. Requires configured JWT values and an already
+  reachable local daemon. Closeout B tests provisioning with mocks, not a download.
+- `make ingest`: requires absolute `ASKPOLICY_E5_DIR` and a **new**, explicit
+  `ASKPOLICY_INGEST_ROOT`. Reuses canonical ingestion and atomic publication under
+  that new output; never overwrites an existing release or activates the app.
+  Actual execution performs E5 passage inference; it was not run on the production
+  corpus merely to test this wrapper.
+- `make run`: validates Compose, starts exactly api/ui/ollama with health waiting,
+  then checks the approved model through metadata only. It never pulls or infers.
+  A missing/mismatched model fails; keep JWT settings available for safe shutdown.
+
+The [demo/operations guide](docs/reproducible-demo.md) documents bootstrap ordering,
+recovery, external test directories and remaining clean-install/live-routing limits.
+These implementations and deterministic tests do not claim a newly executed
+clean-machine installation, hosted CI pass or general positive RAG readiness.
 
 ```powershell
 # Synthetic deterministic checks; no model inference or real publication needed.
@@ -120,7 +134,17 @@ make eval-security
 it is not a held-out generation run. `make eval-security` writes a new actual
 security report; preserve prior reports before a separately authorized rerun.
 Current security evaluation distinguishes deterministic components from recorded
-deployed-browser evidence; missing/stale browser evidence leaves that gate BLOCKED.
+deployed-browser evidence. On a clean checkout, first run:
+
+```powershell
+uv run --locked --no-sync python scripts/operations.py security-evidence
+make eval-security
+```
+
+This prepares genuine hash-bound historical observations from
+`docs/evidence/phase8b`, without overwriting conflicting local history. It is not
+fresh CI/browser certification or runtime approval. Stale evidence fails closed;
+never edit hashes/outcomes to force PASS. The eval-security recipe is unchanged.
 
 For Docker, use the guide's process-only JWT configuration. Locked loopback host
 ports are API **8000**, UI **8501**, Ollama **11434**. Keep JWT variables set through
@@ -172,12 +196,39 @@ Evaluation targets exist:
   source/publication/date bindings, call budget and independent semantic review.
   Step 152's single-call permission is spent, even on the same UTC date.
 
-## Remaining delivery work
+## Delivery, portable demo and remaining acceptance
 
-This README and the demo guide are documentation, not final acceptance. Missing
-contract artifacts include `docs/architecture.md`,
-`docs/evaluation-methodology.md`, `docs/evaluation-report.md`, a tested CI workflow,
-functional setup/ingest/run targets and their tests, and the actual three-minute
-demonstration video. The closeout audit identifies completed versus missing gates
-without waiving them. No Phase 9 is introduced. Final owner review, retained
-evaluation limitations and the release criteria remain mandatory.
+The architecture diagram/boundaries are detailed in
+[architecture](docs/architecture.md); [methodology](docs/evaluation-methodology.md)
+and [results](docs/evaluation-report.md) distinguish measured evidence from missing
+semantic/refusal/latency coverage. [Storyboard/checklist](docs/demo-storyboard.md)
+is preparation, not a recorded three-minute video.
+
+For a fully synthetic portable offline demo, after installing the locked Python
+packages and freeing ports 8000/8501:
+
+```powershell
+uv run --locked --no-sync python scripts/operations.py demo --smoke
+uv run --locked --no-sync python scripts/operations.py demo
+```
+
+The first starts/checks/stops owned test servers; the second runs until Ctrl+C.
+Explicit entrypoints in `tests/demo` use real JWT/guard interfaces with mocked
+publication/model transport, fixed synthetic profiles and in-memory login fields.
+They are excluded from normal production images/configuration. No model weights,
+corpus ingestion, Ollama service, clipboard or generation call is required. UI
+EN/FR/AR/RTL behavior is distinct from multilingual LLM accuracy.
+
+The workflow `.github/workflows/ci.yml` uses locked Python 3.11/uv, `make test`,
+source-bound recorded-browser preparation and the same `make eval-security`
+command tested locally, without swallowing failures. It has no live inference,
+model downloads or production secrets. **Hosted CI remains NOT RUN** until an
+actual run is observed. No commit/push is performed by this task.
+
+Remaining acceptance includes actual hosted CI, real clean-install/operational
+verification, the video, independent positive eligibility coverage and broader
+semantic/refusal/representative end-to-end latency evaluation. Default-deny and
+existing loopback-only Ollama client constraints remain. No Phase 9, new model,
+retrieval redesign, automatic closure or portfolio-release certification is
+introduced. Current detailed outcomes and the updated 30-row matrix are in
+`runtime/reports/phase8_closeout_b.md` and `.json`.

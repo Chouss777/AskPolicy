@@ -1,0 +1,10 @@
+{
+  "project": "askpolicy-phase8b-5f76b70f93",
+  "status": "COMPLETED_ISOLATED_BROWSER_RUN",
+  "browser_session_finished": true,
+  "cleanup_exit": 0,
+  "existing_volumes_preserved": true,
+  "ended_utc": "2026-12-06T17:35:49.047686+00:00",
+  "projection_source_sha256": "79f7af7d5005a8ab97c39230575bb33e3c67bc2b9f7109c190fb071de3a8f30a",
+  "scope": "Projection of actual completed Phase8B run; private host volume inventory omitted. Historical synthetic deployment, not fresh CI or model inference."
+}

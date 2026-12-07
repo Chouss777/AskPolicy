@@ -1079,6 +1079,70 @@ runtime behavior change, commit or push is authorized by this factual record.
 Complete PASS/INCOMPLETE/BLOCKED evidence and owner decisions are recorded in
 runtime/reports/phase8_closeout_a.md and runtime/reports/phase8_closeout_a.json.
 
+### Phase 8 Final Closeout B — delivery implementation and approval readiness
+
+At clean main 6eaa793f2f598e0ab10c18772b403e79c34f17fe, the owner authorized
+completion of existing Phase 8 delivery artifacts, portable operational targets
+and deterministic CI. There are still exactly eight phases. Historical Steps
+150–154, Phase 8B–8D and Closeout A records are preserved as historical evidence.
+This is not final owner acceptance, a gate waiver or production-readiness approval.
+
+The setup/ingest/run targets delegate through scripts/operations.py. Setup uses
+locked Python 3.11 dependencies, exclusively creates .env only when absent,
+validates Compose quietly and provisions only a missing approved model; mismatched
+pins must fail, never be silently replaced. Ingest requires an explicit fresh
+absolute destination, canonical validated sources, checksum-pinned local E5 and
+same-UTC-date publication. It never activates or overwrites an existing runtime
+publication. Run uses only the locked api/ui/ollama Compose services, verifies
+metadata readiness and never provisions or infers. Direct enforcement is in
+tests/unit/test_operations.py and tests/integration/test_make_targets.py. Actual
+setup provisioning, new ingestion/publication and deployment are not executed
+merely to test these targets; deterministic fixtures verify their boundaries.
+
+.github/workflows/ci.yml uses Python 3.11, uv and uv.lock; make test and the
+unchanged make eval-security command retain actual failures. Structural enforcement
+is tests/integration/test_ci_contract.py. A separate security-evidence preparation
+step restores only genuine packaged historical synthetic Phase 8B browser
+observations, bound to their exact product-source and fixture hashes. A stale or
+conflicting record fails closed and requires real browser revalidation. This
+supports clean-clone artifact verification without claiming that a hosted job
+performed a new browser run. No hosted Actions result is claimed before a real
+run is observed. No live model, deployment, production secret or frozen benchmark
+execution is required by this deterministic workflow.
+
+README.md, docs/architecture.md, docs/evaluation-methodology.md,
+docs/evaluation-report.md and docs/reproducible-demo.md describe actual boundaries,
+measured results, recovery and remaining limitations. tests/demo contains only
+explicit isolated synthetic fixtures, excluded from the normal product image.
+The portable demonstration uses ephemeral in-memory test JWTs, backend validation
+and owned-process cleanup; no normal application fixture bypass is added.
+tests/integration/test_demo_contract.py enforces authenticated positive/refusal
+fixture behavior. A real host API/UI health smoke is distinct from the historical
+nine-case browser evidence. docs/demo-storyboard.md prepares recording; no actual
+video or clean-install/deployed-positive acceptance is claimed from these checks.
+
+runtime/reports/phase8_closeout_b_approval_packet.json inventories only the
+20 development cases: 14 answer-expected and six refusal-expected executions,
+FR8/EN6/AR6. Production approvals remain zero. Candidate 011's previous isolated
+permission is spent; its source review and accepted output cannot renew authority.
+The smallest proposed future observation is EN011 plus EN015: two pipeline
+executions, at most one separately authorized real call, zero automatic retries.
+About 64.72 seconds for that positive call is an n=1 historical estimate, excluding
+setup/refusal/review, not representative p50/p95 or a guarantee. Optional FR002/hr
+and AR019/hr first require independent source/conflict/coverage review and new
+owner authorization. No currently executable multilingual positive batch exists.
+
+Fresh source/release/snapshot/manifest/date bindings, exact selected evidence,
+model digest, owner authorization and independent semantic review remain required
+before any new positive observation. Default-deny refusals are not measurements
+of LLM semantic refusal accuracy. Broader generation, multilingual semantic support
+and representative end-to-end latency obligations remain incomplete. Hosted CI,
+real clean installation, the recorded demonstration video and final owner
+acceptance remain outstanding. Closeout B creates no eligibility rule, inference,
+publication, model substitution, held-out tuning, commit or push. Exact executed
+checks, the complete 30-row matrix and outstanding decisions are recorded in
+runtime/reports/phase8_closeout_b.md and runtime/reports/phase8_closeout_b.json.
+
 ## 9. Security Threat Model
 
 | Threat | Enforced safeguard |
